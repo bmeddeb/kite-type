@@ -19,12 +19,12 @@
       <point x="108" y="468"/>
       <point x="166" y="512"/>
       <point x="256" y="512" type="curve" smooth="yes"/>
-      <point x="372" y="512"/>
-      <point x="416" y="449"/>
-      <point x="424" y="379" type="curve"/>
-      <point x="455" y="385" type="line"/>
-      <point x="441" y="471"/>
-      <point x="386" y="542"/>
+      <point x="365" y="512"/>
+      <point x="410" y="457"/>
+      <point x="422" y="392" type="curve"/>
+      <point x="454" y="389" type="line"/>
+      <point x="439" y="473"/>
+      <point x="384" y="542"/>
       <point x="256" y="542" type="curve" smooth="yes"/>
       <point x="148" y="542"/>
       <point x="76" y="482"/>
@@ -38,12 +38,12 @@
       <point x="426" y="56"/>
       <point x="371" y="18"/>
       <point x="265" y="18" type="curve" smooth="yes"/>
-      <point x="149" y="18"/>
-      <point x="85" y="75"/>
-      <point x="81" y="159" type="curve"/>
-      <point x="50" y="155" type="line"/>
-      <point x="56" y="61"/>
-      <point x="129" y="-12"/>
+      <point x="155" y="18"/>
+      <point x="92" y="69"/>
+      <point x="82" y="146" type="curve"/>
+      <point x="50" y="151" type="line"/>
+      <point x="58" y="59"/>
+      <point x="131" y="-12"/>
     </contour>
   </outline>
   <lib>

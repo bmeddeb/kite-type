@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFDFC" format="2">
+  <advance height="3101" width="1340"/>
+  <unicode hex="FDFC"/>
+  <outline>
+    <component base="uni0644"/>
+    <component base="uniFE8E" xOffset="601"/>
+    <component base="uniFBE8" xOffset="855"/>
+    <component base="arabic_2dots" xOffset="771" yOffset="-190"/>
+    <component base="uni0631" xOffset="1022" yOffset="-30"/>
+  </outline>
+</glyph>

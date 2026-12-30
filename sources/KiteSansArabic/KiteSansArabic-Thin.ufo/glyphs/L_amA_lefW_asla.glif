@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="LamAlefWasla" format="2">
+  <advance height="3091" width="539"/>
+  <outline>
+    <component base="uniFEFB"/>
+    <component base="NameMe.65583" xOffset="-3" yOffset="40"/>
+  </outline>
+</glyph>

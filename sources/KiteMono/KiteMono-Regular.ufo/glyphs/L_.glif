@@ -10,7 +10,7 @@
     <contour>
       <point x="100" y="0" type="line"/>
       <point x="540" y="0" type="line"/>
-      <point x="540" y="84" type="line"/>
+      <point x="524" y="84" type="line"/>
       <point x="143" y="84" type="line"/>
       <point x="186" y="40" type="line"/>
       <point x="186" y="710" type="line"/>

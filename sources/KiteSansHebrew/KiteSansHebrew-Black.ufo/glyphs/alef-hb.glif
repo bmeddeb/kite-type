@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alef-hb" format="2">
+  <advance width="688"/>
+  <unicode hex="05D0"/>
+  <anchor x="345" y="0" name="bottom"/>
+  <anchor x="313" y="65" name="center"/>
+  <anchor x="347" y="591" name="top"/>
+  <anchor x="15" y="591" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="443" y="0" type="line"/>
+      <point x="649" y="0" type="line"/>
+      <point x="249" y="591" type="line"/>
+      <point x="42" y="591" type="line"/>
+    </contour>
+    <contour>
+      <point x="68" y="0" type="line"/>
+      <point x="246" y="0" type="line"/>
+      <point x="246" y="269" type="line" smooth="yes"/>
+      <point x="246" y="278"/>
+      <point x="247" y="285"/>
+      <point x="249" y="291" type="curve"/>
+      <point x="191" y="406" type="line"/>
+      <point x="102" y="370"/>
+      <point x="68" y="307"/>
+      <point x="68" y="187" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="657" y="591" type="line"/>
+      <point x="450" y="591" type="line"/>
+      <point x="347" y="356" type="line"/>
+      <point x="466" y="209" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

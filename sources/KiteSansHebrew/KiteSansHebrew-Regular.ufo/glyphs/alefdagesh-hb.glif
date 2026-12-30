@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alefdagesh-hb" format="2">
+  <advance width="642"/>
+  <unicode hex="FB30"/>
+  <anchor x="333" y="0" name="bottom"/>
+  <anchor x="285" y="108" name="center"/>
+  <anchor x="333" y="575" name="top"/>
+  <anchor x="20" y="575" name="topleft"/>
+  <outline>
+    <component base="alef-hb"/>
+    <component base="dagesh-hb" xOffset="130" yOffset="-184"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

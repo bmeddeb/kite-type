@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06D0.init.long" format="2">
+  <advance height="2834" width="360"/>
+  <outline>
+    <component base="uni06D0.dots" xOffset="48" yOffset="-260"/>
+    <component base="uni066E.init" xOffset="90"/>
+    <component base="extender" xScale="0.62" xOffset="-4"/>
+  </outline>
+</glyph>

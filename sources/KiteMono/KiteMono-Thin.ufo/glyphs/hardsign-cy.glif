@@ -5,7 +5,7 @@
   <anchor x="300" y="530" name="top"/>
   <outline>
     <contour>
-      <point x="40" y="502" type="line"/>
+      <point x="45" y="502" type="line"/>
       <point x="184" y="502" type="line"/>
       <point x="170" y="516" type="line"/>
       <point x="170" y="0" type="line"/>

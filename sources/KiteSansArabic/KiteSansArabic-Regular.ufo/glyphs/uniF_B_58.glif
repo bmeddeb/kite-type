@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFB58" format="2">
+  <advance height="3094" width="312"/>
+  <unicode hex="FB58"/>
+  <outline>
+    <component base="uni066E.init" xOffset="26"/>
+    <component base="extender" xScale="0.24" xOffset="-9"/>
+    <component base="arabic_3dots_a" xOffset="-42" yOffset="-193"/>
+  </outline>
+</glyph>

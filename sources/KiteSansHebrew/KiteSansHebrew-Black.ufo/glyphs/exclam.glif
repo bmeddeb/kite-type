@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclam" format="2">
+  <advance width="287"/>
+  <unicode hex="0021"/>
+  <outline>
+    <contour>
+      <point x="78" y="242" type="curve"/>
+      <point x="212" y="242" type="line"/>
+      <point x="224" y="308"/>
+      <point x="242" y="427"/>
+      <point x="242" y="507" type="curve" smooth="yes"/>
+      <point x="242" y="710" type="line"/>
+      <point x="47" y="710" type="line"/>
+      <point x="47" y="507" type="line" smooth="yes"/>
+      <point x="47" y="427"/>
+      <point x="66" y="308"/>
+    </contour>
+    <component base="period" xOffset="13"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>period</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=O+5</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=O+5</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

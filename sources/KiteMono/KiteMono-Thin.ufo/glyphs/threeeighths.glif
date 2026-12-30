@@ -3,8 +3,8 @@
   <advance width="600"/>
   <unicode hex="215C"/>
   <outline>
-    <component base="five.numr" xOffset="-148"/>
-    <component base="fraction"/>
+    <component base="three.numr" xOffset="-142"/>
+    <component base="fraction" xOffset="-4"/>
     <component base="eight.dnom" xOffset="139"/>
   </outline>
   <lib>

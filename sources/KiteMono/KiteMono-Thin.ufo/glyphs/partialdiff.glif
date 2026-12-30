@@ -6,14 +6,14 @@
   <guideline x="210" y="702" angle="270"/>
   <outline>
     <contour>
-      <point x="486" y="261" type="curve"/>
-      <point x="510" y="271" type="line"/>
-      <point x="510" y="487"/>
-      <point x="429" y="668"/>
-      <point x="152" y="726" type="curve"/>
-      <point x="144" y="696" type="line"/>
-      <point x="396" y="646"/>
-      <point x="486" y="481"/>
+      <point x="486" y="272" type="curve"/>
+      <point x="510" y="275" type="line"/>
+      <point x="509" y="488"/>
+      <point x="428" y="666"/>
+      <point x="156" y="725" type="curve"/>
+      <point x="157" y="693" type="line"/>
+      <point x="395" y="641"/>
+      <point x="483" y="483"/>
     </contour>
     <contour>
       <point x="290" y="-11" type="curve" smooth="yes"/>

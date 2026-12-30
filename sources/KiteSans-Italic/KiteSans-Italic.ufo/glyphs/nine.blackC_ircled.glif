@@ -14,12 +14,12 @@ uni277E
       <point x="595" y="298"/>
       <point x="538" y="152"/>
       <point x="383" y="152" type="curve" smooth="yes"/>
-      <point x="307" y="152"/>
-      <point x="275" y="186"/>
-      <point x="275" y="248" type="curve"/>
-      <point x="339" y="254" type="line"/>
-      <point x="339" y="224"/>
-      <point x="355" y="210"/>
+      <point x="311" y="152"/>
+      <point x="278" y="183"/>
+      <point x="275" y="239" type="curve"/>
+      <point x="344" y="230" type="line"/>
+      <point x="352" y="216"/>
+      <point x="367" y="210"/>
       <point x="393" y="210" type="curve" smooth="yes"/>
       <point x="456" y="210"/>
       <point x="505" y="264"/>

@@ -8,13 +8,10 @@ uni2776
   <outline>
     <contour>
       <point x="306" y="160" type="line"/>
-      <point x="306" y="446" type="line"/>
-      <point x="208" y="446" type="line"/>
-      <point x="208" y="468" type="line"/>
-      <point x="221" y="468" type="line" smooth="yes"/>
-      <point x="282" y="468"/>
-      <point x="312" y="494"/>
-      <point x="312" y="547" type="curve"/>
+      <point x="306" y="506" type="line"/>
+      <point x="208" y="407" type="line"/>
+      <point x="208" y="443" type="line"/>
+      <point x="312" y="547" type="line"/>
       <point x="334" y="547" type="line"/>
       <point x="334" y="160" type="line"/>
     </contour>

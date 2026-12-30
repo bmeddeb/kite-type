@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arabic_3dots" format="2">
+  <advance height="2805" width="258"/>
+  <outline>
+    <contour>
+      <point x="125" y="238" type="line"/>
+      <point x="205" y="157" type="line"/>
+      <point x="125" y="76" type="line"/>
+      <point x="44" y="157" type="line"/>
+    </contour>
+    <contour>
+      <point x="210" y="113" type="line"/>
+      <point x="291" y="32" type="line"/>
+      <point x="210" y="-49" type="line"/>
+      <point x="130" y="32" type="line"/>
+    </contour>
+    <contour>
+      <point x="39" y="113" type="line"/>
+      <point x="120" y="32" type="line"/>
+      <point x="39" y="-49" type="line"/>
+      <point x="-42" y="32" type="line"/>
+    </contour>
+  </outline>
+</glyph>

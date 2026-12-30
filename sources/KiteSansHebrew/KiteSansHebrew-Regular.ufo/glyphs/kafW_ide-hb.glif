@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kafWide-hb" format="2">
+  <advance width="763"/>
+  <unicode hex="FB24"/>
+  <anchor x="334" y="0" name="bottom"/>
+  <anchor x="323" y="294" name="center"/>
+  <anchor x="350" y="575" name="top"/>
+  <anchor x="2" y="575" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="334" y="-17" type="curve" smooth="yes"/>
+      <point x="551" y="-17"/>
+      <point x="674" y="63"/>
+      <point x="675" y="226" type="curve" smooth="yes"/>
+      <point x="675" y="575" type="line"/>
+      <point x="56" y="575" type="line"/>
+      <point x="70" y="502" type="line"/>
+      <point x="584" y="502" type="line"/>
+      <point x="584" y="227" type="line" smooth="yes"/>
+      <point x="584" y="117"/>
+      <point x="503" y="59"/>
+      <point x="331" y="59" type="curve" smooth="yes"/>
+      <point x="265" y="59"/>
+      <point x="179" y="68"/>
+      <point x="84" y="85" type="curve"/>
+      <point x="50" y="16" type="line"/>
+      <point x="154" y="-6"/>
+      <point x="255" y="-17"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

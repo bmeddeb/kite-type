@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="reshdagesh-hb" format="2">
+  <advance width="491"/>
+  <unicode hex="FB48"/>
+  <anchor x="372" y="0" name="bottom"/>
+  <anchor x="167" y="294" name="center"/>
+  <anchor x="223" y="575" name="top"/>
+  <anchor x="-5" y="575" name="topleft"/>
+  <outline>
+    <component base="resh-hb"/>
+    <component base="dagesh-hb" xOffset="12" yOffset="2"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFBD4" format="2">
+  <advance height="3094" width="905"/>
+  <unicode hex="FBD4"/>
+  <outline>
+    <component base="uniFEDA"/>
+    <component base="arabic_3dots" xOffset="311" yOffset="569"/>
+  </outline>
+</glyph>

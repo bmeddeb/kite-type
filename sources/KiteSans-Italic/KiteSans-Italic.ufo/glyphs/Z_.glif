@@ -8,12 +8,12 @@
     <contour>
       <point x="-31" y="0" type="line"/>
       <point x="440" y="0" type="line"/>
-      <point x="457" y="84" type="line"/>
+      <point x="441" y="84" type="line"/>
       <point x="84" y="84" type="line"/>
       <point x="561" y="622" type="line"/>
       <point x="579" y="710" type="line"/>
       <point x="117" y="710" type="line"/>
-      <point x="100" y="626" type="line"/>
+      <point x="116" y="626" type="line"/>
       <point x="464" y="626" type="line"/>
       <point x="-13" y="88" type="line"/>
     </contour>

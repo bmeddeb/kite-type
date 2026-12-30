@@ -8,16 +8,12 @@ uni277C
   <outline>
     <contour>
       <point x="330" y="159" type="line"/>
-      <point x="354" y="289"/>
-      <point x="420" y="393"/>
-      <point x="514" y="489" type="curve"/>
-      <point x="329" y="489" type="line"/>
+      <point x="514" y="489" type="line"/>
+      <point x="340" y="489" type="line"/>
       <point x="341" y="547" type="line"/>
       <point x="601" y="547" type="line"/>
       <point x="592" y="503" type="line"/>
-      <point x="493" y="403"/>
-      <point x="424" y="297"/>
-      <point x="394" y="159" type="curve"/>
+      <point x="394" y="159" type="line"/>
     </contour>
     <component base="blackCircled"/>
   </outline>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="W" format="2">
+  <advance width="945"/>
+  <unicode hex="0057"/>
+  <outline>
+    <contour>
+      <point x="225" y="0" type="line"/>
+      <point x="332" y="0" type="line"/>
+      <point x="472" y="550" type="line"/>
+      <point x="612" y="0" type="line"/>
+      <point x="720" y="0" type="line"/>
+      <point x="907" y="710" type="line"/>
+      <point x="812" y="710" type="line"/>
+      <point x="667" y="118" type="line"/>
+      <point x="521" y="710" type="line"/>
+      <point x="423" y="710" type="line"/>
+      <point x="278" y="118" type="line"/>
+      <point x="132" y="710" type="line"/>
+      <point x="38" y="710" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=V+18</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=V+18</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

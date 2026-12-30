@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06AF" format="2">
+  <advance height="3091" width="856"/>
+  <unicode hex="06AF"/>
+  <outline>
+    <component base="uni06A9"/>
+    <component base="arabic_gaf_bar" xOffset="488" yOffset="-197"/>
+  </outline>
+</glyph>

@@ -46,7 +46,7 @@
       <point x="389" y="-102"/>
       <point x="361" y="-122"/>
       <point x="311" y="-122" type="curve" smooth="yes"/>
-      <point x="294" y="-122" type="line"/>
+      <point x="302" y="-122" type="line"/>
     </contour>
   </outline>
   <lib>

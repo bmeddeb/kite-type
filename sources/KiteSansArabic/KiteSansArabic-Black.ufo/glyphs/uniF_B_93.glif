@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFB93" format="2">
+  <advance height="2834" width="957"/>
+  <unicode hex="FB93"/>
+  <outline>
+    <component base="uniFB8F"/>
+    <component base="arabic_gaf_bar" xOffset="501" yOffset="-177"/>
+  </outline>
+</glyph>

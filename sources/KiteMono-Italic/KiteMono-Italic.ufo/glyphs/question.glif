@@ -4,10 +4,10 @@
   <unicode hex="003F"/>
   <outline>
     <contour>
-      <point x="235" y="201" type="curve"/>
-      <point x="321" y="201" type="line"/>
-      <point x="336" y="271"/>
-      <point x="358" y="306"/>
+      <point x="238" y="213" type="curve"/>
+      <point x="330" y="237" type="line"/>
+      <point x="346" y="284"/>
+      <point x="369" y="312"/>
       <point x="419" y="338" type="curve" smooth="yes"/>
       <point x="527" y="394"/>
       <point x="586" y="444"/>
@@ -15,12 +15,12 @@
       <point x="586" y="656"/>
       <point x="531" y="726"/>
       <point x="401" y="726" type="curve" smooth="yes"/>
-      <point x="233" y="726"/>
-      <point x="154" y="632"/>
-      <point x="120" y="500" type="curve"/>
-      <point x="208" y="494" type="line"/>
-      <point x="233" y="590"/>
-      <point x="289" y="642"/>
+      <point x="238" y="726"/>
+      <point x="159" y="638"/>
+      <point x="123" y="513" type="curve"/>
+      <point x="220" y="531" type="line"/>
+      <point x="249" y="603"/>
+      <point x="303" y="642"/>
       <point x="389" y="642" type="curve" smooth="yes"/>
       <point x="463" y="642"/>
       <point x="496" y="609"/>
@@ -28,8 +28,8 @@
       <point x="496" y="470"/>
       <point x="469" y="442"/>
       <point x="371" y="392" type="curve" smooth="yes"/>
-      <point x="292" y="352"/>
-      <point x="255" y="297"/>
+      <point x="295" y="354"/>
+      <point x="258" y="302"/>
     </contour>
     <component base="period" xOffset="-8"/>
   </outline>

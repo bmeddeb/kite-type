@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06CD" format="2">
+  <advance height="3094" width="822"/>
+  <unicode hex="06CD"/>
+  <outline>
+    <contour>
+      <point x="150" y="159" type="line"/>
+      <point x="16" y="81" type="line"/>
+      <point x="49" y="237" type="line"/>
+      <point x="184" y="315" type="line"/>
+    </contour>
+    <component base="uni0649" xOffset="92"/>
+  </outline>
+</glyph>

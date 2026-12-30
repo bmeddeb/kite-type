@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alternativeplus-hb" format="2">
+  <advance width="533"/>
+  <unicode hex="FB29"/>
+  <outline>
+    <contour>
+      <point x="184" y="589" type="line"/>
+      <point x="184" y="410" type="line"/>
+      <point x="23" y="410" type="line"/>
+      <point x="23" y="257" type="line"/>
+      <point x="511" y="257" type="line"/>
+      <point x="511" y="410" type="line"/>
+      <point x="351" y="410" type="line"/>
+      <point x="351" y="589" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

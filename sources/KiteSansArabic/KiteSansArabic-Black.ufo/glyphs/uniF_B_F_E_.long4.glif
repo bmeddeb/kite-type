@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFBFE.long4" format="2">
+  <advance height="2834" width="463"/>
+  <outline>
+    <component base="uni066E.init" xOffset="163"/>
+    <component base="extender" xScale="1.06"/>
+    <component base="arabic_2dots" xOffset="96" yOffset="-195"/>
+  </outline>
+</glyph>

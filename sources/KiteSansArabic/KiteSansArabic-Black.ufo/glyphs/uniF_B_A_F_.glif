@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFBAF" format="2">
+  <advance height="3094" width="820"/>
+  <unicode hex="FBAF"/>
+  <outline>
+    <component base="uniFBAF.compact"/>
+    <component base="extender" xScale="1.21167" xOffset="641"/>
+  </outline>
+</glyph>

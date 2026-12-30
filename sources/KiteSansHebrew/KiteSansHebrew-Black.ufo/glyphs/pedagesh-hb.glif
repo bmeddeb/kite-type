@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pedagesh-hb" format="2">
+  <advance width="683"/>
+  <unicode hex="FB44"/>
+  <anchor x="332" y="0" name="bottom"/>
+  <anchor x="347" y="380" name="center"/>
+  <anchor x="326" y="591" name="top"/>
+  <anchor x="14" y="591" name="topleft"/>
+  <outline>
+    <component base="pe-hb"/>
+    <component base="dagesh-hb" xOffset="180" yOffset="85"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -5,6 +5,7 @@ import ufoLib2
 from fontTools.designspaceLib import DesignSpaceDocument
 sys.path.insert(0, str(Path(__file__).parent))
 import draw
+import language
 
 SRC, OUT = Path(sys.argv[1]), Path(sys.argv[2])
 CHANGED = "a g l t y G K Q R I zero one four seven ampersand".split()
@@ -132,6 +133,44 @@ def edit(u, f, m, it=False, slant=0.0):
                 an.x += dx
 
 
+
+def spread(fonts, mid, f, it):
+    """Carry the design language to every other character."""
+    names = [g.name for g in fonts[mid] if len(g.contours)]
+    lean = {}
+    for m, u in fonts.items():
+        k = math.tan(math.radians(-u.info.italicAngle)) if it else 0.0
+        lean[m] = k
+        if k:
+            shear(u, names, -k, 0)
+    stem = 86
+    jobs = language.plan(fonts[mid], stem)
+    for m, u in fonts.items():
+        done = set(language.follow(u, f, it))
+        for n, job in jobs.items():
+            if n not in done:
+                language.apply(u[n], job)
+        for layer in u.layers:                      # in-between drawings follow along
+            if layer.name.startswith("{"):
+                for n in [n for n in (*jobs, *done, *CHANGED) if n in layer]:
+                    if n in jobs and n not in done:
+                        if lean[m]:
+                            shear(layer, [n], -lean[m], 0)
+                        language.apply(layer[n], jobs[n])
+                        if lean[m]:
+                            shear(layer, [n], lean[m], 0)
+                    else:
+                        print("intermediate drawing dropped for", n)
+                        del layer[n]
+        if lean[m]:
+            shear(u, names, lean[m], 0)
+        for n in names:
+            for c in u[n]:
+                for p in c:
+                    p.x, p.y = round(p.x), round(p.y)
+    print(f, "italic" if it else "upright", len(jobs), "characters cut,", sorted(done), "followed")
+
+
 for src, (f, family, ms) in JOBS.items():
     it = src.endswith("-Italic")
     base, new = src.removesuffix("-Italic"), family.replace(" ", "")
@@ -140,16 +179,14 @@ for src, (f, family, ms) in JOBS.items():
         shutil.rmtree(out)
     out.mkdir(parents=True)
     ds = DesignSpaceDocument.fromfile(SRC / src / f"{src}.designspace")
+    fonts = {}
     for m in ms:
         u = ufoLib2.Font.open(SRC / src / f"{base}-{m}.ufo", lazy=False)
         (edit_italic if it else edit)(u, f, m)
-        for layer in u.layers:
-            if layer.name.startswith("{"):
-                hit = [n for n in CHANGED if n in layer]
-                if hit:
-                    print("intermediate layer dropped for", hit)
-                    for n in hit:
-                        del layer[n]
+        fonts[m] = u
+    spread(fonts, ms[1], f, it)
+    for m in ms:
+        u = fonts[m]
         for name in [l.name for l in u.layers]:     # Geist's old backup layers
             if u.layers[name] is not u.layers.defaultLayer and not name.startswith("{"):
                 del u.layers[name]
@@ -162,7 +199,7 @@ for src, (f, family, ms) in JOBS.items():
             "with redrawn signature characters.")
         u.features.text = u.features.text.replace("Alt I", "Plain I")
         u.info.openTypeOS2VendorID = "NONE"
-        u.info.versionMajor, u.info.versionMinor = 0, 120
+        u.info.versionMajor, u.info.versionMinor = 0, 200
         u.save(out / f"{new}-{m}.ufo", overwrite=True)
     for s in ds.sources:
         s.filename = s.filename.replace(base, new)

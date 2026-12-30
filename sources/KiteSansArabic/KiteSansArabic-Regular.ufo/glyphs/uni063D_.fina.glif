@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni063D.fina" format="2">
+  <advance height="3094" width="649"/>
+  <outline>
+    <component base="uniFEF0"/>
+    <component base="uni065B" xOffset="-35" yOffset="-410"/>
+  </outline>
+</glyph>

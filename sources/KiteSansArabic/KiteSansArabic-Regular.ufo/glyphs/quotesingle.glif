@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotesingle" format="2">
+  <advance width="178"/>
+  <unicode hex="0027"/>
+  <outline>
+    <contour>
+      <point x="61" y="444" type="line"/>
+      <point x="117" y="444" type="line"/>
+      <point x="133" y="630" type="line"/>
+      <point x="133" y="710" type="line"/>
+      <point x="45" y="710" type="line"/>
+      <point x="45" y="630" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

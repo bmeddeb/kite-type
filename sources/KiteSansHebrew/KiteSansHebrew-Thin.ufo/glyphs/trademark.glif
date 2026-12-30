@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="trademark" format="2">
+  <advance width="883"/>
+  <unicode hex="2122"/>
+  <guideline x="734" y="359" angle="0"/>
+  <outline>
+    <contour>
+      <point x="597" y="359" type="line"/>
+      <point x="633" y="359" type="line"/>
+      <point x="765" y="710" type="line"/>
+      <point x="732" y="710" type="line"/>
+      <point x="614" y="390" type="line"/>
+      <point x="615" y="390" type="line"/>
+      <point x="498" y="710" type="line"/>
+      <point x="465" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="222" y="359" type="line"/>
+      <point x="252" y="359" type="line"/>
+      <point x="252" y="709" type="line"/>
+      <point x="222" y="709" type="line"/>
+    </contour>
+    <contour>
+      <point x="96" y="681" type="line"/>
+      <point x="378" y="681" type="line"/>
+      <point x="378" y="710" type="line"/>
+      <point x="96" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="442" y="359" type="line"/>
+      <point x="472" y="359" type="line"/>
+      <point x="472" y="710" type="line"/>
+      <point x="442" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="757" y="359" type="line"/>
+      <point x="787" y="359" type="line"/>
+      <point x="787" y="710" type="line"/>
+      <point x="757" y="710" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>H</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

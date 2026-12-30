@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="h" format="2">
+  <advance width="556"/>
+  <unicode hex="0068"/>
+  <outline>
+    <contour>
+      <point x="85" y="0" type="line"/>
+      <point x="115" y="0" type="line"/>
+      <point x="115" y="317" type="line" smooth="yes"/>
+      <point x="115" y="431"/>
+      <point x="179" y="512"/>
+      <point x="289" y="512" type="curve" smooth="yes"/>
+      <point x="399" y="512"/>
+      <point x="441" y="432"/>
+      <point x="441" y="317" type="curve" smooth="yes"/>
+      <point x="441" y="0" type="line"/>
+      <point x="471" y="0" type="line"/>
+      <point x="471" y="341" type="line" smooth="yes"/>
+      <point x="471" y="453"/>
+      <point x="416" y="542"/>
+      <point x="297" y="542" type="curve" smooth="yes"/>
+      <point x="201" y="542"/>
+      <point x="119" y="489"/>
+      <point x="111" y="385" type="curve"/>
+      <point x="115" y="385" type="line"/>
+      <point x="115" y="710" type="line"/>
+      <point x="85" y="710" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>b</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>n</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

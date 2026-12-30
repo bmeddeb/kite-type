@@ -1,0 +1,7 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem hebr dflt;
+feature hlig {
+  script hebr;
+  sub alef-hb lamed-hb by aleflamed-hb;
+} hlig;

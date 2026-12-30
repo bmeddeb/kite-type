@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hedagesh-hb" format="2">
+  <advance width="588"/>
+  <unicode hex="FB34"/>
+  <anchor x="292" y="0" name="bottom"/>
+  <anchor x="292" y="294" name="center"/>
+  <anchor x="289" y="575" name="top"/>
+  <anchor x="5" y="575" name="topleft"/>
+  <outline>
+    <component base="he-hb"/>
+    <component base="dagesh-hb" xOffset="138" yOffset="2"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

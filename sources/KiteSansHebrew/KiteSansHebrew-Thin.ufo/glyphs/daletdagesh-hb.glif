@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="daletdagesh-hb" format="2">
+  <advance width="476"/>
+  <unicode hex="FB33"/>
+  <anchor x="343" y="0" name="bottom"/>
+  <anchor x="172" y="294" name="center"/>
+  <anchor x="238" y="565" name="top"/>
+  <anchor x="1" y="565" name="topleft"/>
+  <outline>
+    <component base="dalet-hb"/>
+    <component base="dagesh-hb" xOffset="26" yOffset="4"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

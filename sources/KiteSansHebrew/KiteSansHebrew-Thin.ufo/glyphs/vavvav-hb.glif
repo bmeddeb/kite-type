@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vavvav-hb" format="2">
+  <advance width="506"/>
+  <unicode hex="05F0"/>
+  <anchor x="272" y="0" name="bottom"/>
+  <anchor x="49" y="294" name="center"/>
+  <anchor x="104" y="565" name="top"/>
+  <anchor x="104" y="565" name="topleft"/>
+  <outline>
+    <component base="vav-hb" xOffset="253"/>
+    <component base="vav-hb"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.category</key>
+      <string>Letter</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/11/16 17:11:37</string>
+      <key>com.schriftgestaltung.Glyphs.subCategory</key>
+      <string>Other</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

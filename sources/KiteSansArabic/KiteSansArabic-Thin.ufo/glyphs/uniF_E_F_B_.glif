@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFEFB" format="2">
+  <advance height="3091" width="539"/>
+  <unicode hex="FEFB"/>
+  <outline>
+    <contour>
+      <point x="122" y="0" type="curve" smooth="yes"/>
+      <point x="105" y="0"/>
+      <point x="89" y="1"/>
+      <point x="71" y="2" type="curve"/>
+      <point x="79" y="30" type="line"/>
+      <point x="98" y="29"/>
+      <point x="114" y="28"/>
+      <point x="131" y="28" type="curve" smooth="yes"/>
+      <point x="174" y="28"/>
+      <point x="194" y="29"/>
+      <point x="223" y="33" type="curve"/>
+      <point x="223" y="33"/>
+      <point x="202" y="298"/>
+      <point x="81" y="587" type="curve"/>
+      <point x="102" y="604" type="line"/>
+      <point x="222" y="305"/>
+      <point x="247" y="37"/>
+      <point x="247" y="37" type="curve"/>
+      <point x="369" y="64"/>
+      <point x="426" y="122"/>
+      <point x="426" y="275" type="curve" smooth="yes"/>
+      <point x="426" y="643" type="line"/>
+      <point x="451" y="643" type="line"/>
+      <point x="451" y="274" type="line" smooth="yes"/>
+      <point x="451" y="81"/>
+      <point x="352" y="0"/>
+    </contour>
+  </outline>
+</glyph>

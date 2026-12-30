@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kafdageshFinal-hb" format="2">
+  <advance width="536"/>
+  <unicode hex="FB3A"/>
+  <anchor x="52" y="301" name="bottom"/>
+  <anchor x="143" y="340" name="center"/>
+  <anchor x="247" y="591" name="top"/>
+  <anchor x="0" y="591" name="topleft"/>
+  <outline>
+    <component base="kafFinal-hb"/>
+    <component base="dagesh-hb" xOffset="-25" yOffset="45"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

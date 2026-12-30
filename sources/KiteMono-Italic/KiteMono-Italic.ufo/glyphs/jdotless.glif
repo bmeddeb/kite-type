@@ -13,14 +13,14 @@
       <point x="433" y="0" type="curve" smooth="yes"/>
       <point x="546" y="530" type="line"/>
       <point x="197" y="530" type="line"/>
-      <point x="181" y="456" type="line"/>
+      <point x="196" y="456" type="line"/>
       <point x="487" y="456" type="line"/>
       <point x="454" y="496" type="line"/>
       <point x="350" y="6" type="line" smooth="yes"/>
       <point x="337" y="-58"/>
       <point x="310" y="-76"/>
       <point x="256" y="-76" type="curve" smooth="yes"/>
-      <point x="38" y="-76" type="line"/>
+      <point x="59" y="-76" type="line"/>
     </contour>
   </outline>
 </glyph>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lamedWide-hb" format="2">
+  <advance width="682"/>
+  <unicode hex="FB25"/>
+  <anchor x="302" y="0" name="bottom"/>
+  <anchor x="246" y="294" name="center"/>
+  <anchor x="338" y="565" name="top"/>
+  <anchor x="-1" y="669" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="604" y="538" type="line"/>
+      <point x="633" y="565" type="line"/>
+      <point x="78" y="565" type="line"/>
+      <point x="78" y="750" type="line"/>
+      <point x="49" y="750" type="line"/>
+      <point x="49" y="538" type="line"/>
+    </contour>
+    <contour>
+      <point x="633" y="548" type="line"/>
+      <point x="633" y="565" type="line"/>
+      <point x="609" y="565" type="line"/>
+      <point x="282" y="0" type="line"/>
+      <point x="314" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

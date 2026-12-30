@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFEAA" format="2">
+  <advance height="3091" width="547"/>
+  <unicode hex="FEAA"/>
+  <outline>
+    <contour>
+      <point x="316" y="217" type="curve" smooth="yes"/>
+      <point x="316" y="233"/>
+      <point x="307" y="265"/>
+      <point x="300" y="281" type="curve" smooth="yes"/>
+      <point x="202" y="498" type="line"/>
+      <point x="325" y="559" type="line"/>
+      <point x="449" y="274" type="line" smooth="yes"/>
+      <point x="475" y="215"/>
+      <point x="488" y="151"/>
+      <point x="536" y="151" type="curve" smooth="yes"/>
+      <point x="557" y="151" type="line"/>
+      <point x="557" y="0" type="line"/>
+      <point x="536" y="0" type="line" smooth="yes"/>
+      <point x="463" y="0"/>
+      <point x="421" y="31"/>
+      <point x="388" y="72" type="curve"/>
+      <point x="337" y="27"/>
+      <point x="272" y="0"/>
+      <point x="177" y="0" type="curve" smooth="yes"/>
+      <point x="128" y="0"/>
+      <point x="94" y="2"/>
+      <point x="60" y="9" type="curve"/>
+      <point x="79" y="158" type="line"/>
+      <point x="110" y="153"/>
+      <point x="142" y="150"/>
+      <point x="169" y="150" type="curve" smooth="yes"/>
+      <point x="232" y="150"/>
+      <point x="316" y="163"/>
+    </contour>
+  </outline>
+</glyph>

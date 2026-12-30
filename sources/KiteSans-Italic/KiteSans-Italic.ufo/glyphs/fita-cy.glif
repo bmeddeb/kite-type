@@ -8,9 +8,9 @@
   <anchor x="369" y="530" name="topright"/>
   <outline>
     <contour>
-      <point x="50" y="214" type="line"/>
-      <point x="82" y="238"/>
-      <point x="122" y="256"/>
+      <point x="79" y="233" type="line"/>
+      <point x="104" y="247"/>
+      <point x="132" y="256"/>
       <point x="159" y="256" type="curve" smooth="yes"/>
       <point x="264" y="256"/>
       <point x="306" y="188"/>
@@ -25,9 +25,9 @@
       <point x="320" y="262"/>
       <point x="265" y="330"/>
       <point x="175" y="330" type="curve" smooth="yes"/>
-      <point x="135" y="330"/>
-      <point x="95" y="310"/>
-      <point x="62" y="288" type="curve"/>
+      <point x="139" y="330"/>
+      <point x="103" y="314"/>
+      <point x="72" y="294" type="curve"/>
     </contour>
     <component base="o"/>
   </outline>

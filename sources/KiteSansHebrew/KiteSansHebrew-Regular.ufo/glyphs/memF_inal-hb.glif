@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="memFinal-hb" format="2">
+  <advance width="635"/>
+  <unicode hex="05DD"/>
+  <anchor x="318" y="0" name="bottom"/>
+  <anchor x="318" y="294" name="center"/>
+  <anchor x="318" y="575" name="top"/>
+  <anchor x="17" y="575" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="88" y="0" type="line"/>
+      <point x="547" y="0" type="line"/>
+      <point x="547" y="575" type="line"/>
+      <point x="88" y="575" type="line"/>
+    </contour>
+    <contour>
+      <point x="178" y="73" type="line"/>
+      <point x="178" y="502" type="line"/>
+      <point x="457" y="502" type="line"/>
+      <point x="457" y="73" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

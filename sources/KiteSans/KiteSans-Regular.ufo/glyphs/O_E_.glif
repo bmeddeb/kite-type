@@ -12,14 +12,14 @@
       <point x="607" y="100" type="curve"/>
       <point x="607" y="0" type="line"/>
       <point x="1031" y="0" type="line"/>
-      <point x="1031" y="84" type="line"/>
+      <point x="1015" y="84" type="line"/>
       <point x="693" y="84" type="line"/>
       <point x="693" y="315" type="line"/>
       <point x="1011" y="315" type="line"/>
       <point x="1011" y="397" type="line"/>
       <point x="693" y="397" type="line"/>
       <point x="693" y="626" type="line"/>
-      <point x="1023" y="626" type="line"/>
+      <point x="1007" y="626" type="line"/>
       <point x="1023" y="710" type="line"/>
       <point x="607" y="710" type="line"/>
       <point x="607" y="609" type="line"/>

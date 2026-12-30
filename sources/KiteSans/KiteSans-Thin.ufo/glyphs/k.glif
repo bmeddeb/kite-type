@@ -8,16 +8,16 @@
     <contour>
       <point x="85" y="0" type="line"/>
       <point x="115" y="0" type="line"/>
-      <point x="115" y="156" type="line"/>
-      <point x="246" y="284" type="line"/>
-      <point x="485" y="0" type="line"/>
-      <point x="521" y="0" type="line"/>
-      <point x="266" y="302" type="line"/>
-      <point x="501" y="530" type="line"/>
-      <point x="461" y="530" type="line"/>
-      <point x="115" y="194" type="line"/>
       <point x="115" y="710" type="line"/>
       <point x="85" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="485" y="0" type="line"/>
+      <point x="521" y="0" type="line"/>
+      <point x="143" y="264" type="line"/>
+      <point x="501" y="530" type="line"/>
+      <point x="461" y="530" type="line"/>
+      <point x="105" y="265" type="line"/>
     </contour>
   </outline>
   <lib>

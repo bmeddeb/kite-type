@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lameddagesh-hb" format="2">
+  <advance width="494"/>
+  <unicode hex="FB3C"/>
+  <anchor x="209" y="0" name="bottom"/>
+  <anchor x="172" y="351" name="center"/>
+  <anchor x="263" y="565" name="top"/>
+  <anchor x="-1" y="669" name="topleft"/>
+  <outline>
+    <component base="lamed-hb"/>
+    <component base="dagesh-hb" xOffset="26" yOffset="61"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06BA" format="2">
+  <advance height="3091" width="677"/>
+  <unicode hex="06BA"/>
+  <outline>
+    <contour>
+      <point x="336" y="-128" type="curve" smooth="yes"/>
+      <point x="499" y="-128"/>
+      <point x="543" y="-38"/>
+      <point x="543" y="61" type="curve" smooth="yes"/>
+      <point x="543" y="121"/>
+      <point x="526" y="185"/>
+      <point x="510" y="233" type="curve"/>
+      <point x="586" y="290" type="line"/>
+      <point x="613" y="210"/>
+      <point x="628" y="135"/>
+      <point x="628" y="67" type="curve" smooth="yes"/>
+      <point x="628" y="-99"/>
+      <point x="541" y="-216"/>
+      <point x="336" y="-216" type="curve" smooth="yes"/>
+      <point x="125" y="-216"/>
+      <point x="48" y="-87"/>
+      <point x="48" y="66" type="curve" smooth="yes"/>
+      <point x="48" y="131"/>
+      <point x="61" y="201"/>
+      <point x="84" y="268" type="curve"/>
+      <point x="156" y="214" type="line"/>
+      <point x="142" y="164"/>
+      <point x="132" y="112"/>
+      <point x="132" y="63" type="curve" smooth="yes"/>
+      <point x="132" y="-42"/>
+      <point x="181" y="-128"/>
+    </contour>
+  </outline>
+</glyph>

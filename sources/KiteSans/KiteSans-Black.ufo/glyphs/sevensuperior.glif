@@ -4,17 +4,13 @@
   <unicode hex="2077"/>
   <outline>
     <contour>
-      <point x="82" y="322" type="curve"/>
+      <point x="82" y="322" type="line"/>
       <point x="202" y="322" type="line"/>
-      <point x="202" y="447"/>
-      <point x="229" y="527"/>
-      <point x="306" y="616" type="curve"/>
+      <point x="306" y="616" type="line"/>
       <point x="306" y="710" type="line"/>
       <point x="20" y="710" type="line"/>
-      <point x="20" y="610" type="line"/>
+      <point x="40" y="610" type="line"/>
       <point x="188" y="610" type="line"/>
-      <point x="124" y="530"/>
-      <point x="82" y="424"/>
     </contour>
   </outline>
   <lib>

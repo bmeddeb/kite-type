@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFEE3.long" format="2">
+  <advance height="3091" width="567"/>
+  <outline>
+    <component base="uniFEE3" xOffset="20"/>
+    <component base="extender" xScale="0.2" xOffset="-8"/>
+  </outline>
+</glyph>

@@ -16,14 +16,14 @@
       <point x="493" y="202" type="line"/>
       <point x="493" y="0" type="line"/>
       <point x="915" y="0" type="line"/>
-      <point x="915" y="84" type="line"/>
+      <point x="899" y="84" type="line"/>
       <point x="579" y="84" type="line"/>
       <point x="579" y="315" type="line"/>
       <point x="895" y="315" type="line"/>
       <point x="895" y="397" type="line"/>
       <point x="579" y="397" type="line"/>
       <point x="579" y="626" type="line"/>
-      <point x="907" y="626" type="line"/>
+      <point x="891" y="626" type="line"/>
       <point x="907" y="710" type="line"/>
       <point x="400" y="710" type="line"/>
     </contour>

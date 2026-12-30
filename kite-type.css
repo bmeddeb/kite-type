@@ -3,6 +3,10 @@
 @font-face { font-family: "Kite Mono"; src: url("fonts/KiteMono.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 @font-face { font-family: "Kite Mono"; src: url("fonts/KiteMono-Italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
 
+/* Hebrew and Arabic load only on pages that use them. First drafts, no italics yet. */
+@font-face { font-family: "Kite Sans"; src: url("fonts/KiteSansHebrew.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0590-05FF, U+20AA, U+25CC, U+FB1D-FB4F; }
+@font-face { font-family: "Kite Sans"; src: url("fonts/KiteSansArabic.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC; }
+
 /* Small text gets more space between letters. The steps follow the slope of
    Apple's published tracking table for SF, set so that 15px needs none. */
 :root {

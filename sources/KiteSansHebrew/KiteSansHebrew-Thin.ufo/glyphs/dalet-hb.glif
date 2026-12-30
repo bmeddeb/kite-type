@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dalet-hb" format="2">
+  <advance width="476"/>
+  <unicode hex="05D3"/>
+  <anchor x="343" y="0" name="bottom"/>
+  <anchor x="172" y="294" name="center"/>
+  <anchor x="238" y="565" name="top"/>
+  <anchor x="1" y="565" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="29" y="565" type="line"/>
+      <point x="29" y="538" type="line"/>
+      <point x="328" y="538" type="line"/>
+      <point x="328" y="0" type="line"/>
+      <point x="357" y="0" type="line"/>
+      <point x="357" y="538" type="line"/>
+      <point x="447" y="538" type="line"/>
+      <point x="447" y="565" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

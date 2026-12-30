@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="vav-hb" format="2">
+  <advance width="253"/>
+  <unicode hex="05D5"/>
+  <anchor x="146" y="0" name="bottom"/>
+  <anchor x="49" y="294" name="center"/>
+  <anchor x="104" y="565" name="top"/>
+  <anchor x="104" y="565" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="131" y="0" type="line"/>
+      <point x="160" y="0" type="line"/>
+      <point x="160" y="565" type="line"/>
+      <point x="49" y="565" type="line"/>
+      <point x="54" y="538" type="line"/>
+      <point x="131" y="538" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

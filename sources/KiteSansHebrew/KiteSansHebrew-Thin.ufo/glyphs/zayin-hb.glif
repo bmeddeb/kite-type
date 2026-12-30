@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zayin-hb" format="2">
+  <advance width="319"/>
+  <unicode hex="05D6"/>
+  <anchor x="189" y="0" name="bottom"/>
+  <anchor x="237" y="294" name="center"/>
+  <anchor x="152" y="565" name="top"/>
+  <anchor x="1" y="565" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="179" y="0" type="line"/>
+      <point x="209" y="0" type="line"/>
+      <point x="120" y="538" type="line"/>
+      <point x="274" y="538" type="line"/>
+      <point x="275" y="565" type="line"/>
+      <point x="41" y="565" type="line"/>
+      <point x="41" y="540" type="line"/>
+      <point x="89" y="535" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

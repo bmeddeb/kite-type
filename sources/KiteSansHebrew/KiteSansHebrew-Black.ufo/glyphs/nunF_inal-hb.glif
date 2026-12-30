@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nunFinal-hb" format="2">
+  <advance width="335"/>
+  <unicode hex="05DF"/>
+  <anchor x="-143" y="298" name="bottom"/>
+  <anchor x="-8" y="294" name="center"/>
+  <anchor x="146" y="591" name="top"/>
+  <anchor x="-1" y="591" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="78" y="-203" type="line"/>
+      <point x="260" y="-203" type="line"/>
+      <point x="260" y="591" type="line"/>
+      <point x="33" y="591" type="line"/>
+      <point x="58" y="448" type="line"/>
+      <point x="78" y="448" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

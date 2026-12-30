@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bullet" format="2">
+  <advance width="219"/>
+  <unicode hex="2022"/>
+  <guideline x="293" y="392" angle="0"/>
+  <guideline x="293" y="392" angle="0"/>
+  <guideline x="263" y="157" angle="0"/>
+  <outline>
+    <component base="period.ss08" xScale="1.7494" yScale="1.7494" xOffset="-37" yOffset="243"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

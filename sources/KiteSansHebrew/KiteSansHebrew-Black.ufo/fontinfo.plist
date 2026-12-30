@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>ascender</key>
+    <integer>800</integer>
+    <key>capHeight</key>
+    <integer>710</integer>
+    <key>copyright</key>
+    <string>Copyright 2014 The Heebo Project Authors (https://github.com/OdedEzer/heebo) | Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)</string>
+    <key>descender</key>
+    <integer>-150</integer>
+    <key>familyName</key>
+    <string>Kite Sans Hebrew</string>
+    <key>openTypeHheaAscender</key>
+    <integer>1005</integer>
+    <key>openTypeHheaDescender</key>
+    <integer>-295</integer>
+    <key>openTypeHheaLineGap</key>
+    <integer>0</integer>
+    <key>openTypeNameDescription</key>
+    <string>Kite Sans Hebrew is a modified version of Heebo, with Latin from Kite Sans, itself a modified version of Geist.</string>
+    <key>openTypeNameLicense</key>
+    <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org</string>
+    <key>openTypeNameLicenseURL</key>
+    <string>https://openfontlicense.org</string>
+    <key>openTypeOS2Selection</key>
+    <array>
+      <integer>7</integer>
+    </array>
+    <key>openTypeOS2TypoAscender</key>
+    <integer>1005</integer>
+    <key>openTypeOS2TypoDescender</key>
+    <integer>-295</integer>
+    <key>openTypeOS2TypoLineGap</key>
+    <integer>0</integer>
+    <key>openTypeOS2VendorID</key>
+    <string>NONE</string>
+    <key>openTypeOS2WinAscent</key>
+    <integer>1088</integer>
+    <key>openTypeOS2WinDescent</key>
+    <integer>262</integer>
+    <key>postscriptUnderlinePosition</key>
+    <integer>-100</integer>
+    <key>postscriptUnderlineThickness</key>
+    <integer>50</integer>
+    <key>styleName</key>
+    <string>Black</string>
+    <key>unitsPerEm</key>
+    <integer>1000</integer>
+    <key>versionMajor</key>
+    <integer>0</integer>
+    <key>versionMinor</key>
+    <integer>10</integer>
+    <key>xHeight</key>
+    <integer>540</integer>
+  </dict>
+</plist>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="shindageshsindot-hb" format="2">
+  <advance width="903"/>
+  <unicode hex="FB2D"/>
+  <anchor x="449" y="0" name="bottom"/>
+  <anchor x="590" y="294" name="center"/>
+  <anchor x="448" y="591" name="top"/>
+  <anchor x="7" y="591" name="topleft"/>
+  <anchor x="11" y="591" name="topright"/>
+  <outline>
+    <component base="shin-hb"/>
+    <component base="dagesh-hb" xOffset="423"/>
+    <component base="sindot-hb" xOffset="7"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="resh-hb.003" format="2">
+  <advance width="489"/>
+  <anchor x="378" y="0" name="bottom"/>
+  <anchor x="173" y="294" name="center"/>
+  <anchor x="229" y="575" name="top"/>
+  <anchor x="1" y="575" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="332" y="0" type="line"/>
+      <point x="423" y="0" type="line"/>
+      <point x="423" y="395" type="line" smooth="yes"/>
+      <point x="423" y="508"/>
+      <point x="352" y="575"/>
+      <point x="232" y="575" type="curve" smooth="yes"/>
+      <point x="36" y="575" type="line"/>
+      <point x="56" y="502" type="line"/>
+      <point x="229" y="502" type="line" smooth="yes"/>
+      <point x="293" y="502"/>
+      <point x="332" y="464"/>
+      <point x="332" y="401" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

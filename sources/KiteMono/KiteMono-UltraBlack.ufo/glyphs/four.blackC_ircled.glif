@@ -8,20 +8,20 @@ uni2779
   <outline>
     <contour>
       <point x="310" y="160" type="line"/>
-      <point x="310" y="227" type="line"/>
-      <point x="126" y="227" type="line"/>
-      <point x="126" y="311" type="line"/>
+      <point x="310" y="217" type="line"/>
+      <point x="126" y="217" type="line"/>
+      <point x="126" y="301" type="line"/>
       <point x="292" y="547" type="line"/>
       <point x="430" y="547" type="line"/>
-      <point x="430" y="317" type="line"/>
-      <point x="476" y="317" type="line"/>
-      <point x="476" y="227" type="line"/>
-      <point x="430" y="227" type="line"/>
+      <point x="430" y="307" type="line"/>
+      <point x="476" y="307" type="line"/>
+      <point x="476" y="217" type="line"/>
+      <point x="430" y="217" type="line"/>
       <point x="430" y="160" type="line"/>
     </contour>
     <contour>
-      <point x="234" y="317" type="line"/>
-      <point x="310" y="317" type="line"/>
+      <point x="230" y="307" type="line"/>
+      <point x="310" y="307" type="line"/>
       <point x="310" y="415" type="line"/>
     </contour>
     <component base="blackCircled"/>

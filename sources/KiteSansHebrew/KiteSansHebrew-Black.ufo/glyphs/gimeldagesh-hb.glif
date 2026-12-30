@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gimeldagesh-hb" format="2">
+  <advance width="472"/>
+  <unicode hex="FB32"/>
+  <anchor x="210" y="0" name="bottom"/>
+  <anchor x="74" y="294" name="center"/>
+  <anchor x="204" y="591" name="top"/>
+  <anchor x="11" y="591" name="topleft"/>
+  <outline>
+    <component base="gimel-hb"/>
+    <component base="dagesh-hb" xOffset="-93"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

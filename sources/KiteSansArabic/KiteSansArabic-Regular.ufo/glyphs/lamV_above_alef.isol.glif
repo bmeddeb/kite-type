@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lamVabove_alef.isol" format="2">
+  <advance height="3091" width="568"/>
+  <outline>
+    <component base="uniFEFB"/>
+    <component base="uni065A" xOffset="166" yOffset="23"/>
+  </outline>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFBB1.compact" format="2">
+  <advance height="3094" width="629"/>
+  <outline>
+    <component base="uniFBAF.compact"/>
+    <component base="uni0674" xOffset="194" yOffset="-342"/>
+  </outline>
+</glyph>

@@ -1,11 +1,25 @@
 # Kite Sans and Kite Mono
 
-Two typefaces for the Kite app, made to stay clear at small interface sizes (11 to 15px).
-They are modified versions of [Geist and Geist Mono](https://github.com/vercel/geist-font)
-with 15 characters redrawn: `a g l t y G K Q R I 0 1 4 7 &`, plus their accented versions.
-Everything else is Geist.
+Typefaces for the Kite app, made to stay clear at small interface sizes (11 to 15px).
 
-**Work in progress, version 0.120.** Uprights and italics, weights 100 to 900.
+- **Kite Sans and Kite Mono 0.200:** Latin, Greek symbols and Cyrillic, uprights and italics, weights
+  100 to 900. Modified from [Geist and Geist Mono](https://github.com/vercel/geist-font).
+- **Kite Sans Hebrew 0.010, first draft:** modified from [Heebo](https://github.com/OdedEzer/heebo).
+- **Kite Sans Arabic 0.010, first draft:** Arabic, Persian, Urdu and Kurdish, modified from
+  [Vazirmatn](https://github.com/rastikerdar/vazirmatn).
+
+**Work in progress.** The two drafts still need review by people who read those scripts.
+
+## The design language
+
+Fifteen characters set the style, `a g l t y G K Q R I 0 1 4 7 &`, and the rest follow the same rules:
+
+- **Curved ends** (`c e s r S 3 6`) are trimmed back, with an angled cut that opens into the letter.
+- **One-sided bars** (`E F L z 2 5`) are cut at the free end, like the bar of `7`.
+- **Strokes run straight** where they can (`y 7 R`), and diagonals meet at the stem (`K k`).
+- **Lookalikes stay apart:** `I l 1`, `0 O`.
+- **Flat stems and closed rounds** (`H n o`) have no loose ends, so they stay as they were.
+- **Joining strokes in Arabic** are never cut, so words stay connected.
 
 ## Edit the fonts
 
@@ -46,8 +60,10 @@ ssh -L 8000:localhost:8000 -L 8001:localhost:8001 your-server
 | `fonts/` | Built fonts: WOFF2 for the web, TTF for desktop |
 | `kite-type.css` | Font faces, and letter spacing for 11 to 15px |
 | `specimen/` | Comparison page |
-| `tools/draw.py` | The rules that drew the first versions of the 15 characters |
-| `redraw.sh` | Starts again from Geist and those rules. Overwrites `sources/` |
+| `tools/draw.py` | The rules for the 15 characters that set the style |
+| `tools/language.py` | The same rules for every other character |
+| `tools/make_rtl.py` | Builds the Hebrew and Arabic drafts |
+| `redraw.sh` | Starts again from the original fonts and those rules. Overwrites `sources/` |
 
 ## Alternates
 
@@ -64,12 +80,11 @@ Kite Mono Italic keeps the handwritten `a`, `g` and `l` from Geist Mono Italic.
 This repository has two licences:
 
 - **Fonts:** everything in `fonts/`, `sources/` and `specimen/geist/` is under the
-  [SIL Open Font License 1.1](OFL.txt). Geist uses that licence, and it requires modified
-  versions to keep it. You can use, change and ship the fonts, including in commercial
+  [SIL Open Font License 1.1](OFL.txt). The original fonts use that licence, and it requires
+  modified versions to keep it. You can use, change and ship the fonts, including in commercial
   products, but not sell them on their own.
 - **Everything else:** the scripts, tools, CSS and specimen page are under the
   [MIT License](LICENSE).
 
-Based on Geist, Copyright 2024 The Geist Project Authors, commit
-`d07fbc10040381664adb11ca590ba9402ee1914c`. Not affiliated with Vercel or with other
-fonts named Kite.
+Based on Geist (commit `d07fbc1`), Heebo (`76c7d53`) and Vazirmatn (`082fd58`); their copyright
+notices are in [OFL.txt](OFL.txt). Not affiliated with their authors, Vercel, or other fonts named Kite.

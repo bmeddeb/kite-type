@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yod-hb" format="2">
+  <advance width="265"/>
+  <unicode hex="05D9"/>
+  <anchor x="167" y="0" name="bottom"/>
+  <anchor x="62" y="417" name="center"/>
+  <anchor x="113" y="565" name="top"/>
+  <anchor x="-5" y="565" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="148" y="257" type="line"/>
+      <point x="177" y="257" type="line"/>
+      <point x="177" y="565" type="line"/>
+      <point x="29" y="565" type="line"/>
+      <point x="34" y="538" type="line"/>
+      <point x="148" y="538" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

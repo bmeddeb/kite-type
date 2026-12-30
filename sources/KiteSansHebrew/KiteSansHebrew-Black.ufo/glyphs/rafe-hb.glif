@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rafe-hb" format="2">
+  <unicode hex="05BF"/>
+  <anchor x="257" y="591" name="_top"/>
+  <outline>
+    <contour>
+      <point x="103" y="670" type="line"/>
+      <point x="411" y="670" type="line"/>
+      <point x="411" y="760" type="line"/>
+      <point x="103" y="760" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

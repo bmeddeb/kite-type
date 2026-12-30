@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFED0" format="2">
+  <advance height="3094" width="572"/>
+  <unicode hex="FED0"/>
+  <outline>
+    <component base="uniFECC"/>
+    <component base="arabic_dot" xOffset="255" yOffset="493"/>
+  </outline>
+</glyph>

@@ -12,7 +12,7 @@
       <point x="164" y="407"/>
       <point x="204" y="450"/>
       <point x="284" y="450" type="curve" smooth="yes"/>
-      <point x="335" y="450" type="line"/>
+      <point x="313" y="450" type="line"/>
       <point x="335" y="530" type="line"/>
       <point x="283" y="530" type="line" smooth="yes"/>
       <point x="208" y="530"/>

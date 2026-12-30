@@ -6,7 +6,7 @@
     <contour>
       <point x="-17" y="0" type="curve"/>
       <point x="503" y="0" type="line"/>
-      <point x="536" y="158" type="line"/>
+      <point x="522" y="158" type="line"/>
       <point x="217" y="158" type="line"/>
       <point x="227" y="182"/>
       <point x="255" y="204"/>
@@ -17,12 +17,12 @@
       <point x="613" y="649"/>
       <point x="553" y="726"/>
       <point x="406" y="726" type="curve" smooth="yes"/>
-      <point x="218" y="726"/>
-      <point x="132" y="636"/>
-      <point x="88" y="486" type="curve"/>
-      <point x="272" y="476" type="line"/>
-      <point x="292" y="540"/>
-      <point x="321" y="572"/>
+      <point x="229" y="726"/>
+      <point x="143" y="646"/>
+      <point x="96" y="512" type="curve"/>
+      <point x="291" y="521" type="line"/>
+      <point x="310" y="555"/>
+      <point x="335" y="572"/>
       <point x="374" y="572" type="curve" smooth="yes"/>
       <point x="409" y="572"/>
       <point x="429" y="548"/>

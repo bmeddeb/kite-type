@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kafrafe-hb" format="2">
+  <advance width="560"/>
+  <unicode hex="FB4D"/>
+  <anchor x="255" y="0" name="bottom"/>
+  <anchor x="166" y="294" name="center"/>
+  <anchor x="263" y="591" name="top"/>
+  <anchor x="0" y="591" name="topleft"/>
+  <outline>
+    <component base="kaf-hb"/>
+    <component base="rafe-hb" xOffset="6"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

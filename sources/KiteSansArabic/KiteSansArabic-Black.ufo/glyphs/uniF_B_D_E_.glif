@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFBDE" format="2">
+  <advance height="2248" width="474"/>
+  <unicode hex="FBDE"/>
+  <outline>
+    <component base="uni06CB"/>
+  </outline>
+</glyph>

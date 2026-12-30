@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aleflamed-hb" format="2">
+  <advance width="583"/>
+  <unicode hex="FB4F"/>
+  <outline>
+    <contour>
+      <point x="425" y="0" type="line"/>
+      <point x="525" y="0" type="line"/>
+      <point x="131" y="553" type="line"/>
+      <point x="131" y="733" type="line"/>
+      <point x="41" y="733" type="line"/>
+      <point x="41" y="537" type="line"/>
+    </contour>
+    <contour>
+      <point x="537" y="575" type="line"/>
+      <point x="435" y="575" type="line"/>
+      <point x="278" y="298" type="line"/>
+      <point x="338" y="228" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/10/04 11:24:59</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -14,7 +14,7 @@
       <point x="975" y="454"/>
       <point x="817" y="454" type="curve" smooth="yes"/>
       <point x="628" y="454" type="line"/>
-      <point x="628" y="370" type="line"/>
+      <point x="652" y="370" type="line"/>
       <point x="817" y="370" type="line" smooth="yes"/>
       <point x="924" y="370"/>
       <point x="978" y="324"/>
@@ -22,7 +22,7 @@
       <point x="978" y="128"/>
       <point x="924" y="84"/>
       <point x="817" y="84" type="curve" smooth="yes"/>
-      <point x="628" y="84" type="line"/>
+      <point x="654" y="84" type="line"/>
     </contour>
     <component base="El-cy"/>
   </outline>

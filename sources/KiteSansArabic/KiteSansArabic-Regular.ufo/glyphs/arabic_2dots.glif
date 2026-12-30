@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arabic_2dots" format="2">
+  <advance height="2812" width="252"/>
+  <outline>
+    <contour>
+      <point x="207" y="118" type="line"/>
+      <point x="275" y="50" type="line"/>
+      <point x="207" y="-19" type="line"/>
+      <point x="139" y="50" type="line"/>
+    </contour>
+    <contour>
+      <point x="44" y="118" type="line"/>
+      <point x="113" y="50" type="line"/>
+      <point x="44" y="-19" type="line"/>
+      <point x="-23" y="50" type="line"/>
+    </contour>
+  </outline>
+</glyph>

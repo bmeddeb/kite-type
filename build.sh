@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 [ -d .venv ] && export PATH="$PWD/.venv/bin:$PATH"
-[ $# -gt 0 ] || set -- KiteSans KiteMono KiteSans-Italic KiteMono-Italic
+[ $# -gt 0 ] || set -- KiteSans KiteMono KiteSans-Italic KiteMono-Italic KiteSansHebrew KiteSansArabic
 mkdir -p fonts
 pids=()
 for f in "$@"; do

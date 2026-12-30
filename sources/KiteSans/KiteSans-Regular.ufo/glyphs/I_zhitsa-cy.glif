@@ -11,7 +11,7 @@
       <point x="618" y="628"/>
       <point x="634" y="642"/>
       <point x="667" y="642" type="curve" smooth="yes"/>
-      <point x="700" y="642" type="line"/>
+      <point x="676" y="642" type="line"/>
       <point x="700" y="726" type="line"/>
       <point x="652" y="726" type="line" smooth="yes"/>
       <point x="592" y="726"/>

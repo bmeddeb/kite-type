@@ -40,17 +40,17 @@
       <point x="594" y="510"/>
       <point x="617" y="560"/>
       <point x="617" y="615" type="curve" smooth="yes"/>
-      <point x="617" y="629"/>
-      <point x="616" y="646"/>
-      <point x="614" y="654" type="curve"/>
-      <point x="584" y="654" type="line"/>
-      <point x="585" y="644"/>
-      <point x="587" y="629"/>
+      <point x="617" y="627"/>
+      <point x="616" y="641"/>
+      <point x="615" y="650" type="curve"/>
+      <point x="585" y="642" type="line"/>
+      <point x="586" y="634"/>
+      <point x="587" y="624"/>
       <point x="587" y="614" type="curve" smooth="yes"/>
       <point x="587" y="559"/>
       <point x="567" y="530"/>
       <point x="511" y="530" type="curve" smooth="yes"/>
-      <point x="473" y="530" type="line"/>
+      <point x="479" y="530" type="line"/>
     </contour>
   </outline>
 </glyph>

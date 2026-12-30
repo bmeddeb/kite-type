@@ -13,6 +13,8 @@
 @font-face{font-family:"Kite Mono";src:url(../fonts/KiteMono-Italic.woff2) format("woff2");font-weight:100 900;font-style:italic}
 @font-face{font-family:"Base Sans";src:url(geist/Geist-Italic.woff2) format("woff2");font-weight:100 900;font-style:italic}
 @font-face{font-family:"Base Mono";src:url(geist/GeistMono-Italic.woff2) format("woff2");font-weight:100 900;font-style:italic}
+@font-face{font-family:"Kite Hebrew";src:url(../fonts/KiteSansHebrew.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:"Kite Arabic";src:url(../fonts/KiteSansArabic.woff2) format("woff2");font-weight:100 900}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#171210);--ink:light-dark(#1b1210,#f7efec);--soft:light-dark(#6b5a55,#b9a8a2);--line:light-dark(#e6dcd8,#3a2e2a);--field:#ff6a4d;--on:#1b0d09;--panel:light-dark(#fff3ef,#241b18)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -44,6 +46,8 @@ input[type=range]{width:100%;height:44px;accent-color:var(--field)}
 .set p{font-size:15px;line-height:1.45;margin:4px 0 0}
 .ital{font-style:italic;font-size:clamp(25px,6.4vw,78px);line-height:1.3;white-space:nowrap}.ital.km,.ital.bm{font-size:clamp(22px,5.7vw,70px)}
 .ital.b,.ital.bm{color:var(--soft);opacity:.55}
+.abc{font-size:clamp(20px,3.6vw,44px);line-height:1.35;overflow-wrap:anywhere;margin:0 0 14px;max-width:none}
+.rtl{direction:rtl;font-size:clamp(24px,4.2vw,52px);line-height:1.6;margin:0 0 6px;max-width:none}.rtl.s{font-size:16px;line-height:1.75;max-width:none}.he{font-family:"Kite Hebrew","Kite Sans"}.ar{font-family:"Kite Arabic","Kite Sans"}
 .tick{display:flex;align-items:center;gap:10px;min-height:44px;margin:-12px 0 8px}.tick input{width:22px;height:22px;accent-color:var(--field)}
 .list{border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:18px;background:var(--bg)}
 .list div{display:grid;grid-template-columns:76px minmax(0,1fr) 56px;gap:12px;padding:9px 14px;border-top:1px solid var(--line);font-size:13px;letter-spacing:.01em;line-height:18px}
@@ -59,7 +63,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--field)}
 <body>
 <header class="band hero"><div class="in">
 <h1>Kite Sans and Kite Mono</h1>
-<p>Fifteen characters redrawn so they stay clear at 11 to 15px. Their accented versions follow; the rest is Geist, unchanged.</p>
+<p>Made to stay clear at 11 to 15px. Fifteen characters set the style, and every character with a stroke end now follows it. Hebrew and Arabic have first drafts.</p>
 <div class="big"><span>agltyGKQRI</span><span class="m">0147&amp; Il1 0O</span></div>
 </div></header>
 
@@ -81,7 +85,28 @@ input[type=range]{width:100%;height:44px;accent-color:var(--field)}
 </div></section>
 
 <section class="band"><div class="in">
-<h2>What changed, character by character</h2>
+<h2>The whole alphabet, one language</h2>
+<p>Curved ends such as c, e, s, r, 3 and 6 are trimmed back and cut so they open into the letter. One-sided bars such as E, F, L, z, 2 and 5 are cut like the 7. Flat stems and closed rounds such as H, n and o have no loose ends, so they stay as they were.</p>
+<div id="abc"></div>
+</div></section>
+
+<section class="band tool"><div class="in">
+<h2>Hebrew, first draft</h2>
+<p>Modified from Heebo, whose proportions almost match Kite’s, with Kite’s own figures and Latin.</p>
+<p class="rtl he" lang="he">אבגדהוזחטיכךלמםנןסעפףצץקרשת</p>
+<p class="rtl he" lang="he" style="font-weight:800">סוכנים בתור לפי עדיפות</p>
+<p class="rtl s he" lang="he">KITE-104 · סוכנים בתור לפי עדיפות · 17 פריטים פתוחים · שָׁלוֹם</p>
+<h2 style="margin-top:36px">Arabic, first draft</h2>
+<p>Modified from Vazirmatn, covering Arabic, Persian, Urdu and Kurdish. Joining strokes are never cut, so words stay connected.</p>
+<p class="rtl ar" lang="ar">الوكلاء في قائمة الانتظار حسب الأولوية</p>
+<p class="rtl ar" lang="ar" style="font-weight:800">أ ب ج د ر س ص ط ع ف ق ك ل م ن ه و ي</p>
+<p class="rtl s ar" lang="ar">KITE-104 · الوكلاء في قائمة الانتظار · 17 · ٠١٢٣٤٥٦٧٨٩ · مُحَمَّد</p>
+<p class="rtl s ar" lang="fa">گزارش پروژه را ببینید چه می‌شود</p>
+<p class="note">Neither draft has been reviewed by a reader of the script yet.</p>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>The fifteen that set the style</h2>
 <p>Grey is Geist, solid is Kite. Sans first, then mono. The angled cuts mostly open towards the space inside the letter, so the detail that gives Kite its look also keeps the gaps from closing up.</p>
 <div class="set" id="set"></div>
 </div></section>
@@ -108,12 +133,12 @@ input[type=range]{width:100%;height:44px;accent-color:var(--field)}
 
 <section class="band"><div class="in">
 <h2>Lookalikes are easier to tell apart</h2>
-<p>How different each pair looks once drawn in pixels at 13px, regular weight. Longer is better. All seven pairs shown here improved on Geist.</p>
+<p>How different each pair looks once drawn in pixels at 13px, regular weight. Longer is better. All ten pairs shown here improved on Geist. A few others, such as 5 and S or f and t, slipped by 0.01 or 0.02.</p>
 <div class="bars" id="bars"></div>
 <p class="note" style="margin-top:20px">Our own measure: the pixel difference between the two characters after lining them up, averaged over eight positions on the pixel grid. It is a guide for drawing, not a reading test.</p>
 </div></section>
 
-<footer class="band tool"><div class="in"><p class="note" style="margin:0">Version 0.120, uprights and italics. Modified from Geist and Geist Mono, Copyright 2024 The Geist Project Authors. SIL Open Font License 1.1: <a href="https://openfontlicense.org" style="color:inherit">openfontlicense.org</a></p></div></footer>
+<footer class="band tool"><div class="in"><p class="note" style="margin:0">Kite Sans and Kite Mono 0.200, Hebrew and Arabic 0.010. Modified from Geist and Geist Mono (The Geist Project Authors), Heebo (The Heebo Project Authors) and Vazirmatn (The Vazirmatn Project Authors). SIL Open Font License 1.1: <a href="https://openfontlicense.org" style="color:inherit">openfontlicense.org</a></p></div></footer>
 
 <script>
 {
@@ -124,12 +149,13 @@ const fam=[['Kite Sans','k'],['Geist','b'],['Kite Mono','km'],['Geist Mono','bm'
 $('try').innerHTML=fam.map(([n,c])=>`<div class="lab">${n}</div><div class="out ${c}"></div>`).join('');
 const draw=()=>{const s=$('size').value,w=$('wt').value;$('so').textContent=s+'px';$('wo').textContent=w;const it=$('it').checked?'italic':'normal';document.querySelectorAll('.out').forEach(e=>{e.textContent=$('txt').value;e.style.fontSize=s+'px';e.style.fontWeight=w;e.style.fontStyle=it})};
 ['txt','size','wt','it'].forEach(i=>$(i).addEventListener('input',draw));draw();
+$('abc').innerHTML=[['Geist','b'],['Kite Sans','k'],['Kite Mono','km']].map(([n,c])=>`<div class="lab">${n}</div><p class="abc ${c}"${c=='b'?' style="color:var(--soft);opacity:.6"':''}>ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789 $€£?&amp; БГЛУЭЯ бгклэя</p>`).join('');
 $('set').innerHTML=[['a','Wider opening at the top left, cut parallel to the bowl.'],['g','The hook sits lower, away from the bowl.'],['l','Longer tail in the sans. The mono swaps its flat base for a tail, so it no longer looks like 1.'],['t','Slanted top and an angled tail.'],['y','One straight stroke, no hook.'],['G','No spur, a wider opening and a longer bar.'],['K','Both diagonals meet at the stem and leave clean notches.'],['Q','A longer tail, cut square inside the ring.'],['R','A straight leg in place of the curved one.'],['I','Serifs in the sans, so it is easier to tell from l.'],['0','Narrower than O. The mono slash stands clear of the ring, its ends cut to follow the curve.'],['1','A plain 45 degree flag, which keeps it apart from I and 7.'],['4','Lower crossbar and a larger counter.'],['7','A straight stroke.'],['&','A straight arm with a flat top.']].map(([c,t])=>{const e=c=='&'?'&amp;':c;return `<div><div class="g"><i class="b">${e}</i><span class="k">${e}</span><i class="bm">${e}</i><span class="km">${e}</span></div><p>${t}</p></div>`}).join('');
 $('heavy').innerHTML=[['Geist Black','b'],['Kite Sans Black','k'],['Geist Mono Black','bm'],['Kite Mono Black','km']].map(([n,c])=>`<div class="lab">${n}</div><div class="ital ${c}" style="font-style:normal;font-weight:900">gGt10 Gating 104</div>`).join('');
 $('ital').innerHTML=[['Geist Italic','b'],['Kite Sans Italic','k'],['Geist Mono Italic','bm'],['Kite Mono Italic','km']].map(([n,c])=>`<div class="lab">${n}</div><div class="ital ${c}">agltyGKQRI0147&amp;</div>`).join('');
 $('list').innerHTML=[['KITE-1041','Illegal state when a queued agent retries','Jan 04'],['KITE-1017','Group filters by priority, label & assignee','Jan 07'],['KITE-1470','Import runs twice if the first reply is late','Jan 11'],['KITE-0114','Quick add: keep the title after an error','Jan 14'],['KITE-1101','Load older activity without losing your place','Jan 17']].map(r=>`<div><b>${r[0]}</b><span>${r[1].replace('&','&amp;')}</span><b>${r[2]}</b></div>`).join('');
 const M=1.2;
-$('bars').innerHTML=[['I l','k',.07,.21],['0 O','k',.29,.59],['1 l','k',.98,1.10],['I l','km',.17,.32],['0 O','km',.25,.39],['1 l','km',.22,.47],['1 I','km',.31,.33]].map(([p,f,a,b])=>`<section><div><strong class="${f}">${p}</strong><div class="lab">${f=='k'?'Sans':'Mono'}</div></div><div><div class="bar"><i style="width:${a/M*70}%"></i>Geist ${a.toFixed(2)}</div><div class="bar n"><i style="width:${b/M*70}%"></i>Kite ${b.toFixed(2)}</div></div></section>`).join('');
+$('bars').innerHTML=[['I l','k',.07,.21],['0 O','k',.29,.59],['1 l','k',.98,1.10],['I l','km',.17,.32],['0 O','km',.25,.39],['1 l','km',.22,.47],['1 I','km',.31,.33],['c o','k',.12,.16],['3 8','k',.21,.24],['S 8','k',.16,.19]].map(([p,f,a,b])=>`<section><div><strong class="${f}">${p}</strong><div class="lab">${f=='k'?'Sans':'Mono'}</div></div><div><div class="bar"><i style="width:${a/M*70}%"></i>Geist ${a.toFixed(2)}</div><div class="bar n"><i style="width:${b/M*70}%"></i>Kite ${b.toFixed(2)}</div></div></section>`).join('');
 }
 </script>
 </body>
