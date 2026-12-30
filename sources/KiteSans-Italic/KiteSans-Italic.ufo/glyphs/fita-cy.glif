@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fita-cy" format="2">
+  <advance width="546"/>
+  <unicode hex="0473"/>
+  <anchor x="217" y="0" name="bottom"/>
+  <anchor x="273" y="265" name="center"/>
+  <anchor x="323" y="530" name="top"/>
+  <anchor x="369" y="530" name="topright"/>
+  <outline>
+    <contour>
+      <point x="50" y="214" type="line"/>
+      <point x="82" y="238"/>
+      <point x="122" y="256"/>
+      <point x="159" y="256" type="curve" smooth="yes"/>
+      <point x="264" y="256"/>
+      <point x="306" y="188"/>
+      <point x="387" y="188" type="curve" smooth="yes"/>
+      <point x="421" y="188"/>
+      <point x="450" y="203"/>
+      <point x="479" y="220" type="curve"/>
+      <point x="490" y="294" type="line"/>
+      <point x="466" y="274"/>
+      <point x="433" y="262"/>
+      <point x="402" y="262" type="curve" smooth="yes"/>
+      <point x="320" y="262"/>
+      <point x="265" y="330"/>
+      <point x="175" y="330" type="curve" smooth="yes"/>
+      <point x="135" y="330"/>
+      <point x="95" y="310"/>
+      <point x="62" y="288" type="curve"/>
+    </contour>
+    <component base="o"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

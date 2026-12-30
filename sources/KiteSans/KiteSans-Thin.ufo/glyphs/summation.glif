@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="summation" format="2">
+  <advance width="520"/>
+  <unicode hex="2211"/>
+  <guideline x="10" y="656" angle="270"/>
+  <outline>
+    <contour>
+      <point x="30" y="0" type="line"/>
+      <point x="490" y="0" type="line"/>
+      <point x="490" y="30" type="line"/>
+      <point x="62" y="30" type="line"/>
+      <point x="267" y="355" type="line"/>
+      <point x="62" y="680" type="line"/>
+      <point x="490" y="680" type="line"/>
+      <point x="490" y="710" type="line"/>
+      <point x="30" y="710" type="line"/>
+      <point x="30" y="680" type="line"/>
+      <point x="237" y="355" type="line"/>
+      <point x="30" y="30" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>Z</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>Z</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

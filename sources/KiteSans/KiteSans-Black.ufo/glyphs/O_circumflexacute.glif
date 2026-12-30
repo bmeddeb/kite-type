@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ocircumflexacute" format="2">
+  <advance width="800"/>
+  <unicode hex="1ED0"/>
+  <anchor x="400" y="0" name="bottom"/>
+  <anchor x="400" y="355" name="center"/>
+  <anchor x="400" y="1016" name="top"/>
+  <anchor x="490" y="710" name="topright"/>
+  <outline>
+    <component base="O"/>
+    <component base="circumflexcomb_acutecomb" xOffset="183" yOffset="170"/>
+  </outline>
+</glyph>

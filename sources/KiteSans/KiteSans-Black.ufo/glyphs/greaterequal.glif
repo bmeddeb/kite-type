@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="greaterequal" format="2">
+  <advance width="566"/>
+  <unicode hex="2265"/>
+  <outline>
+    <contour>
+      <point x="50" y="0" type="line"/>
+      <point x="526" y="0" type="line"/>
+      <point x="526" y="128" type="line"/>
+      <point x="50" y="128" type="line"/>
+    </contour>
+    <contour>
+      <point x="50" y="148" type="line"/>
+      <point x="514" y="282" type="line"/>
+      <point x="514" y="470" type="line"/>
+      <point x="50" y="604" type="line"/>
+      <point x="50" y="454" type="line"/>
+      <point x="450" y="352" type="line"/>
+      <point x="450" y="400" type="line"/>
+      <point x="50" y="298" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=plus+10</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>plus</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

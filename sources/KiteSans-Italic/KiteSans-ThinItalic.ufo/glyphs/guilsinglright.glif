@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guilsinglright" format="2">
+  <advance width="319"/>
+  <unicode hex="203A"/>
+  <outline>
+    <contour>
+      <point x="20" y="76" type="line"/>
+      <point x="64" y="76" type="line"/>
+      <point x="258" y="261" type="line"/>
+      <point x="264" y="291" type="line"/>
+      <point x="145" y="476" type="line"/>
+      <point x="109" y="476" type="line"/>
+      <point x="244" y="268" type="line"/>
+      <point x="244" y="292" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>hyphen</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>hyphen</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="schwa" format="2">
+  <advance width="561"/>
+  <unicode hex="0259"/>
+  <anchor x="274.0" y="530.0" name="top"/>
+  <anchor x="145.0" y="506.0" name="ogonek"/>
+  <anchor x="274.0" y="2.0" name="bottom"/>
+  <outline>
+    <component base="e" xScale="-1.0" yScale="-1.0" xOffset="561.0" yOffset="530.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

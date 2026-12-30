@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Softsign-cy" format="2">
+  <advance width="628"/>
+  <unicode hex="042C"/>
+  <anchor x="309" y="0" name="bottom"/>
+  <anchor x="309" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="96" y="710" type="line"/>
+      <point x="96" y="0" type="line"/>
+      <point x="333" y="0" type="line" smooth="yes"/>
+      <point x="483" y="0"/>
+      <point x="573" y="79"/>
+      <point x="573" y="215" type="curve" smooth="yes"/>
+      <point x="573" y="348"/>
+      <point x="483" y="425"/>
+      <point x="333" y="425" type="curve" smooth="yes"/>
+      <point x="128" y="425" type="line"/>
+      <point x="128" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="128" y="395" type="line"/>
+      <point x="333" y="395" type="line" smooth="yes"/>
+      <point x="465" y="395"/>
+      <point x="539" y="334"/>
+      <point x="539" y="215" type="curve" smooth="yes"/>
+      <point x="539" y="93"/>
+      <point x="465" y="30"/>
+      <point x="333" y="30" type="curve" smooth="yes"/>
+      <point x="128" y="30" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>B</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

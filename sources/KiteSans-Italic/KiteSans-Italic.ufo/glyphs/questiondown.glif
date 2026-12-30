@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="questiondown" format="2">
+  <advance width="502"/>
+  <unicode hex="00BF"/>
+  <outline>
+    <contour>
+      <point x="147" y="-162" type="curve" smooth="yes"/>
+      <point x="315" y="-162"/>
+      <point x="395" y="-68"/>
+      <point x="429" y="64" type="curve"/>
+      <point x="341" y="70" type="line"/>
+      <point x="316" y="-26"/>
+      <point x="259" y="-78"/>
+      <point x="159" y="-78" type="curve" smooth="yes"/>
+      <point x="85" y="-78"/>
+      <point x="51" y="-45"/>
+      <point x="51" y="16" type="curve" smooth="yes"/>
+      <point x="51" y="94"/>
+      <point x="79" y="122"/>
+      <point x="177" y="172" type="curve" smooth="yes"/>
+      <point x="256" y="212"/>
+      <point x="293" y="267"/>
+      <point x="313" y="363" type="curve"/>
+      <point x="227" y="363" type="line"/>
+      <point x="212" y="293"/>
+      <point x="190" y="258"/>
+      <point x="129" y="226" type="curve" smooth="yes"/>
+      <point x="21" y="170"/>
+      <point x="-39" y="120"/>
+      <point x="-39" y="4" type="curve" smooth="yes"/>
+      <point x="-39" y="-92"/>
+      <point x="17" y="-162"/>
+    </contour>
+    <component base="period" xScale="-1.0" yScale="-1.0" xOffset="353.0" yOffset="564.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>period</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=|question</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=|question</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

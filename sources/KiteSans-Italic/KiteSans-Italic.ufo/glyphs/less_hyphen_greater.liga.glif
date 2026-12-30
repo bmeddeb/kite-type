@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_hyphen_greater.liga" format="2">
+  <advance width="1800"/>
+  <outline>
+    <contour>
+      <point x="1269" y="44" type="line"/>
+      <point x="1380" y="44" type="line"/>
+      <point x="1757" y="355" type="line"/>
+      <point x="1513" y="666" type="line"/>
+      <point x="1402" y="666" type="line"/>
+      <point x="1645" y="360" type="line"/>
+    </contour>
+    <contour>
+      <point x="326" y="44" type="line"/>
+      <point x="437" y="44" type="line"/>
+      <point x="193" y="352" type="line"/>
+      <point x="568" y="666" type="line"/>
+      <point x="457" y="666" type="line"/>
+      <point x="81" y="355" type="line"/>
+    </contour>
+    <contour>
+      <point x="143" y="316" type="line"/>
+      <point x="1662" y="316" type="line"/>
+      <point x="1678" y="394" type="line"/>
+      <point x="159" y="394" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

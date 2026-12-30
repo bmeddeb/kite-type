@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightCornerDownArrow" format="2">
+  <advance width="639"/>
+  <unicode hex="21B4"/>
+  <outline>
+    <contour>
+      <point x="451" y="71" type="line"/>
+      <point x="481" y="71" type="line"/>
+      <point x="481" y="690" type="line"/>
+      <point x="50" y="690" type="line"/>
+      <point x="50" y="660" type="line"/>
+      <point x="451" y="660" type="line"/>
+    </contour>
+    <contour>
+      <point x="466" y="0" type="line"/>
+      <point x="589" y="155" type="line"/>
+      <point x="343" y="154" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresiscomb" format="2">
+  <unicode hex="0308"/>
+  <anchor x="188" y="530" name="_top"/>
+  <outline>
+    <contour>
+      <point x="128" y="628" type="line"/>
+      <point x="162" y="628" type="line"/>
+      <point x="176" y="698" type="line"/>
+      <point x="142" y="698" type="line"/>
+    </contour>
+    <contour>
+      <point x="256" y="628" type="line"/>
+      <point x="290" y="628" type="line"/>
+      <point x="304" y="698" type="line"/>
+      <point x="270" y="698" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>263</integer>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

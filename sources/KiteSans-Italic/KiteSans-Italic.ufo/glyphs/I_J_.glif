@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="IJ" format="2">
+  <advance width="882"/>
+  <unicode hex="0132"/>
+  <anchor x="80" y="0" name="bottom"/>
+  <anchor x="123" y="0" name="ogonek"/>
+  <anchor x="798" y="710" name="top"/>
+  <outline>
+    <component base="I"/>
+    <component base="J" xOffset="300"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>U</string>
+    </dict>
+  </lib>
+</glyph>

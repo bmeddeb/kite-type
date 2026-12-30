@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightWhiteTriangle" format="2">
+  <advance width="870"/>
+  <unicode hex="25B7"/>
+  <note>
+uni25B7
+</note>
+  <outline>
+    <contour>
+      <point x="80" y="-1" type="line"/>
+      <point x="790" y="356" type="line"/>
+      <point x="80" y="712" type="line"/>
+    </contour>
+    <contour>
+      <point x="202" y="198" type="line"/>
+      <point x="202" y="513" type="line"/>
+      <point x="516" y="356" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>rightBlackTriangle</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>rightBlackTriangle</string>
+    </dict>
+  </lib>
+</glyph>

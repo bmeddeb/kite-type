@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="daggerdbl" format="2">
+  <advance width="550"/>
+  <unicode hex="2021"/>
+  <guideline x="458" y="269" angle="0"/>
+  <guideline x="458" y="380" angle="0"/>
+  <guideline x="467" y="639" angle="0"/>
+  <guideline x="467" y="750" angle="0"/>
+  <outline>
+    <contour>
+      <point x="203" y="0" type="line"/>
+      <point x="235" y="0" type="line"/>
+      <point x="386" y="710" type="line"/>
+      <point x="354" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="78" y="177" type="line"/>
+      <point x="435" y="177" type="line"/>
+      <point x="441" y="207" type="line"/>
+      <point x="84" y="207" type="line"/>
+    </contour>
+    <contour>
+      <point x="146" y="500" type="line"/>
+      <point x="503" y="500" type="line"/>
+      <point x="510" y="530" type="line"/>
+      <point x="153" y="530" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>H</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

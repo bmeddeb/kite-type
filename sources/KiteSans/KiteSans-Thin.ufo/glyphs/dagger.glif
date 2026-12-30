@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dagger" format="2">
+  <advance width="552"/>
+  <unicode hex="2020"/>
+  <guideline x="463" y="269" angle="0"/>
+  <guideline x="286" y="587" angle="270"/>
+  <outline>
+    <contour>
+      <point x="260" y="0" type="line"/>
+      <point x="292" y="0" type="line"/>
+      <point x="292" y="710" type="line"/>
+      <point x="260" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="96" y="500" type="line"/>
+      <point x="456" y="500" type="line"/>
+      <point x="456" y="530" type="line"/>
+      <point x="96" y="530" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>H</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

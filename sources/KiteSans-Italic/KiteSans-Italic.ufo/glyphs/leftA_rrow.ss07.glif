@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="leftArrow.ss07" format="2">
+  <advance width="767"/>
+  <outline>
+    <contour>
+      <point x="217" y="160" type="line"/>
+      <point x="284" y="481" type="line"/>
+      <point x="57" y="320" type="line"/>
+    </contour>
+    <contour>
+      <point x="742" y="361" type="line"/>
+      <point x="176" y="361" type="line"/>
+      <point x="158" y="279" type="line"/>
+      <point x="724" y="279" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

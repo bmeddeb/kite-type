@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cent" format="2">
+  <advance width="520"/>
+  <unicode hex="00A2"/>
+  <anchor x="226" y="86" name="bottom"/>
+  <anchor x="338" y="616" name="top"/>
+  <outline>
+    <contour>
+      <point x="157" y="-16" type="line"/>
+      <point x="185" y="-16" type="line"/>
+      <point x="406" y="726" type="line"/>
+      <point x="378" y="726" type="line"/>
+    </contour>
+    <component base="c" xOffset="18" yOffset="86"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>c</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>c</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

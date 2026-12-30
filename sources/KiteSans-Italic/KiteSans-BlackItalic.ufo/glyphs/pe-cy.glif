@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pe-cy" format="2">
+  <advance width="637"/>
+  <unicode hex="043F"/>
+  <anchor x="560" y="0" name="bottomright"/>
+  <outline>
+    <contour>
+      <point x="-1" y="0" type="line"/>
+      <point x="193" y="0" type="line"/>
+      <point x="278" y="400" type="line"/>
+      <point x="414" y="400" type="line"/>
+      <point x="329" y="0" type="line"/>
+      <point x="523" y="0" type="line"/>
+      <point x="638" y="540" type="line"/>
+      <point x="114" y="540" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>n</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>n</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

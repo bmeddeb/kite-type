@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wo-hira" format="2">
+  <advance width="1000"/>
+  <unicode hex="3092"/>
+  <guideline x="422" y="815" angle="0"/>
+  <outline>
+    <contour>
+      <point x="783" y="-33" type="curve" smooth="yes"/>
+      <point x="824" y="-27" type="line"/>
+      <point x="823" y="55" type="line"/>
+      <point x="778" y="47" type="line" smooth="yes"/>
+      <point x="526" y="2"/>
+      <point x="349" y="45"/>
+      <point x="349" y="142" type="curve" smooth="yes"/>
+      <point x="349" y="241"/>
+      <point x="527" y="321"/>
+      <point x="811" y="358" type="curve" smooth="yes"/>
+      <point x="856" y="364" type="line"/>
+      <point x="847" y="442" type="line"/>
+      <point x="800" y="436" type="line" smooth="yes"/>
+      <point x="457" y="392"/>
+      <point x="265" y="287"/>
+      <point x="265" y="144" type="curve" smooth="yes"/>
+      <point x="265" y="-8"/>
+      <point x="465" y="-80"/>
+    </contour>
+    <contour>
+      <point x="627" y="131" type="line"/>
+      <point x="626" y="367" type="line" smooth="yes"/>
+      <point x="625" y="518"/>
+      <point x="522" y="572"/>
+      <point x="404" y="495" type="curve" smooth="yes"/>
+      <point x="173" y="344" type="line"/>
+      <point x="194" y="278" type="line"/>
+      <point x="447" y="431" type="line" smooth="yes"/>
+      <point x="511" y="470"/>
+      <point x="544" y="448"/>
+      <point x="544" y="367" type="curve" smooth="yes"/>
+      <point x="545" y="134" type="line"/>
+    </contour>
+    <contour>
+      <point x="194" y="278" type="line"/>
+      <point x="529" y="770" type="line"/>
+      <point x="466" y="814" type="line"/>
+      <point x="128" y="323" type="line"/>
+    </contour>
+    <contour>
+      <point x="131" y="612" type="line"/>
+      <point x="340" y="594"/>
+      <point x="604" y="594"/>
+      <point x="813" y="612" type="curve"/>
+      <point x="813" y="692" type="line"/>
+      <point x="604" y="674"/>
+      <point x="340" y="674"/>
+      <point x="131" y="692" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

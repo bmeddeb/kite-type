@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hardsign-cy" format="2">
+  <advance width="810"/>
+  <unicode hex="042A"/>
+  <anchor x="499" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="82" y="553" type="line"/>
+      <point x="326" y="553" type="line"/>
+      <point x="360" y="710" type="line"/>
+      <point x="116" y="710" type="line"/>
+    </contour>
+    <component base="Softsign-cy" xOffset="120"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=H-40</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>P</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="logicalnot" format="2">
+  <advance width="600"/>
+  <unicode hex="00AC"/>
+  <guideline x="11" y="270" angle="270"/>
+  <guideline x="405" y="35" angle="0"/>
+  <outline>
+    <contour>
+      <point x="482" y="66" type="line"/>
+      <point x="510" y="66" type="line"/>
+      <point x="510" y="315" type="line"/>
+      <point x="90" y="315" type="line"/>
+      <point x="90" y="287" type="line"/>
+      <point x="482" y="287" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

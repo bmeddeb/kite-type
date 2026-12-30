@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightCornerDownArrow" format="2">
+  <advance width="658"/>
+  <unicode hex="21B4"/>
+  <outline>
+    <contour>
+      <point x="330" y="121" type="line"/>
+      <point x="459" y="121" type="line"/>
+      <point x="584" y="710" type="line"/>
+      <point x="134" y="710" type="line"/>
+      <point x="107" y="580" type="line"/>
+      <point x="428" y="580" type="line"/>
+    </contour>
+    <contour>
+      <point x="369" y="0" type="line"/>
+      <point x="609" y="230" type="line"/>
+      <point x="226" y="230" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

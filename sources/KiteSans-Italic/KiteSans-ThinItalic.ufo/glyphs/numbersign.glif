@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numbersign" format="2">
+  <advance width="495"/>
+  <unicode hex="0023"/>
+  <guideline x="205" y="513" angle="0"/>
+  <guideline x="158" y="267" angle="0"/>
+  <guideline x="205" y="513" angle="270"/>
+  <guideline x="158" y="267" angle="270"/>
+  <guideline x="265" y="447" angle="270"/>
+  <outline>
+    <contour>
+      <point x="277" y="0" type="line"/>
+      <point x="309" y="0" type="line"/>
+      <point x="453" y="710" type="line"/>
+      <point x="421" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="18" y="216" type="line"/>
+      <point x="463" y="216" type="line"/>
+      <point x="471" y="246" type="line"/>
+      <point x="26" y="246" type="line"/>
+    </contour>
+    <contour>
+      <point x="80" y="0" type="line"/>
+      <point x="112" y="0" type="line"/>
+      <point x="256" y="710" type="line"/>
+      <point x="224" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="62" y="461" type="line"/>
+      <point x="507" y="461" type="line"/>
+      <point x="515" y="491" type="line"/>
+      <point x="70" y="491" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=+20</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=+20</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

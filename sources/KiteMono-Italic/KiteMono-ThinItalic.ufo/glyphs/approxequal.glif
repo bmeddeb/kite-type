@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="approxequal" format="2">
+  <advance width="600"/>
+  <unicode hex="2248"/>
+  <guideline x="337" y="260" angle="0"/>
+  <guideline x="345" y="301" angle="0"/>
+  <outline>
+    <component base="asciitilde" xOffset="-21" yOffset="-100"/>
+    <component base="asciitilde" xOffset="21" yOffset="100"/>
+  </outline>
+</glyph>

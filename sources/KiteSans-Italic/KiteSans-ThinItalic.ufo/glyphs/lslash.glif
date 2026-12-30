@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lslash" format="2">
+  <advance width="254"/>
+  <unicode hex="0142"/>
+  <anchor x="89" y="0" name="bottom"/>
+  <anchor x="134" y="348" name="center"/>
+  <anchor x="187" y="670" name="top"/>
+  <anchor x="222" y="530" name="topright"/>
+  <outline>
+    <component base="l"/>
+    <component base="slashshortcomb" xOffset="-37" yOffset="-46"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=l-70</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=l-10</string>
+    </dict>
+  </lib>
+</glyph>

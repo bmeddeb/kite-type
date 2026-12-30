@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="verticallinemod" format="2">
+  <advance width="182.53333"/>
+  <unicode hex="02C8"/>
+  <outline>
+    <contour>
+      <point x="61" y="468" type="line"/>
+      <point x="122" y="468" type="line"/>
+      <point x="135" y="634" type="line"/>
+      <point x="135" y="710" type="line"/>
+      <point x="47" y="710" type="line"/>
+      <point x="47" y="634" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.18,0.16,0.78,1</string>
+    </dict>
+  </lib>
+</glyph>

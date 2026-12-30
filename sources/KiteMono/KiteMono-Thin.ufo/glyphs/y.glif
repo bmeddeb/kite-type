@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="y" format="2">
+  <advance width="600"/>
+  <unicode hex="0079"/>
+  <anchor x="447" y="0" name="bottom"/>
+  <anchor x="307" y="530" name="top"/>
+  <outline>
+    <contour>
+      <point x="238" y="-150" type="line"/>
+      <point x="270" y="-150" type="line"/>
+      <point x="525" y="530" type="line"/>
+      <point x="493" y="530" type="line"/>
+      <point x="307" y="30" type="line"/>
+      <point x="107" y="530" type="line"/>
+      <point x="75" y="530" type="line"/>
+      <point x="292" y="-6" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

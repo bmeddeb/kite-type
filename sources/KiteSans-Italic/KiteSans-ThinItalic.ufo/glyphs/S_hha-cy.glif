@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Shha-cy" format="2">
+  <advance width="629"/>
+  <unicode hex="04BA"/>
+  <anchor x="190.0" y="710.0" name="topleft"/>
+  <anchor x="258.0" y="0.0" name="bottom"/>
+  <anchor x="546" y="0" name="bottomright"/>
+  <outline>
+    <component base="Che-cy" xScale="-1.0" yScale="-1.0" xOffset="667.0" yOffset="710.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

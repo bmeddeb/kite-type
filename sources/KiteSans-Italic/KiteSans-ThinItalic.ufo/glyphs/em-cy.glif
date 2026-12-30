@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="em-cy" format="2">
+  <advance width="681"/>
+  <unicode hex="043C"/>
+  <outline>
+    <contour>
+      <point x="29" y="0" type="line"/>
+      <point x="59" y="0" type="line"/>
+      <point x="160" y="474" type="line"/>
+      <point x="270" y="0" type="line"/>
+      <point x="298" y="0" type="line"/>
+      <point x="610" y="474" type="line"/>
+      <point x="509" y="0" type="line"/>
+      <point x="539" y="0" type="line"/>
+      <point x="652" y="530" type="line"/>
+      <point x="615" y="530" type="line"/>
+      <point x="289" y="30" type="line"/>
+      <point x="177" y="530" type="line"/>
+      <point x="142" y="530" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>n</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>u</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="t_t.liga" format="2">
+  <advance width="606"/>
+  <anchor x="96" y="0" name="bottom_1"/>
+  <anchor x="152" y="265" name="center_1"/>
+  <anchor x="235" y="654" name="top_1"/>
+  <anchor x="642" y="530" name="topright_1"/>
+  <anchor x="399" y="0" name="bottom_2"/>
+  <anchor x="455" y="265" name="center_2"/>
+  <anchor x="538" y="654" name="top_2"/>
+  <anchor x="642" y="530" name="topright_2"/>
+  <anchor x="303" y="0" name="caret_1"/>
+  <outline>
+    <component base="t"/>
+    <component base="t" xOffset="250"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>t</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>t</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>t</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>t</string>
+    </dict>
+  </lib>
+</glyph>

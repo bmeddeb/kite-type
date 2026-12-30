@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ij.ss08" format="2">
+  <advance width="420"/>
+  <anchor x="305" y="-150" name="bottom"/>
+  <anchor x="115" y="0" name="ogonek"/>
+  <anchor x="320" y="530" name="top"/>
+  <outline>
+    <component base="idotless"/>
+    <component base="dotaccentcomb.ss08" xOffset="24"/>
+    <component base="jdotless" xOffset="190"/>
+    <component base="dotaccentcomb.ss08" xOffset="244"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>idotless</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>dotaccentcomb.ss08</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>jdotless</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>3</integer>
+          <key>name</key>
+          <string>dotaccentcomb.ss08</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

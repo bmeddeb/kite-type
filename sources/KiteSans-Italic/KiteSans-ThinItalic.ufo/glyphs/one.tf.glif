@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.tf" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="58" y="0" type="line"/>
+      <point x="430" y="0" type="line"/>
+      <point x="436" y="30" type="line"/>
+      <point x="64" y="30" type="line"/>
+    </contour>
+    <contour>
+      <point x="238" y="0" type="line"/>
+      <point x="270" y="0" type="line"/>
+      <point x="421" y="710" type="line"/>
+      <point x="395" y="710" type="line"/>
+      <point x="171" y="525" type="line"/>
+      <point x="162" y="484" type="line"/>
+      <point x="379" y="663" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

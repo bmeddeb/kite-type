@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asterisk" format="2">
+  <advance width="442"/>
+  <unicode hex="002A"/>
+  <guideline x="238" y="706" angle="0"/>
+  <guideline x="225" y="378" angle="0"/>
+  <guideline x="382" y="608" angle="270"/>
+  <guideline x="61" y="598" angle="270"/>
+  <guideline x="164" y="706" angle="0"/>
+  <outline>
+    <contour>
+      <point x="144" y="398" type="line"/>
+      <point x="221" y="530" type="line"/>
+      <point x="298" y="398" type="line"/>
+      <point x="324" y="414" type="line"/>
+      <point x="248" y="539" type="line"/>
+      <point x="392" y="539" type="line"/>
+      <point x="392" y="569" type="line"/>
+      <point x="248" y="569" type="line"/>
+      <point x="324" y="694" type="line"/>
+      <point x="298" y="710" type="line"/>
+      <point x="221" y="578" type="line"/>
+      <point x="144" y="710" type="line"/>
+      <point x="118" y="694" type="line"/>
+      <point x="194" y="569" type="line"/>
+      <point x="50" y="569" type="line"/>
+      <point x="50" y="539" type="line"/>
+      <point x="194" y="539" type="line"/>
+      <point x="118" y="414" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

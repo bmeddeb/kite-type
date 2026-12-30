@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upArrow.ss07" format="2">
+  <advance width="411"/>
+  <outline>
+    <contour>
+      <point x="366" y="500" type="line"/>
+      <point x="206" y="694" type="line"/>
+      <point x="45" y="501" type="line"/>
+    </contour>
+    <contour>
+      <point x="165" y="18" type="line"/>
+      <point x="247" y="18" type="line"/>
+      <point x="247" y="624" type="line"/>
+      <point x="165" y="624" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+    </dict>
+  </lib>
+</glyph>

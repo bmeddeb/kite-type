@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="S" format="2">
+  <advance width="623"/>
+  <unicode hex="0053"/>
+  <anchor x="310" y="0" name="bottom"/>
+  <anchor x="304" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="322" y="-16" type="curve" smooth="yes"/>
+      <point x="455" y="-16"/>
+      <point x="563" y="58"/>
+      <point x="563" y="178" type="curve" smooth="yes"/>
+      <point x="563" y="274"/>
+      <point x="512" y="335"/>
+      <point x="308" y="382" type="curve" smooth="yes"/>
+      <point x="152" y="418"/>
+      <point x="109" y="451"/>
+      <point x="109" y="536" type="curve" smooth="yes"/>
+      <point x="109" y="628"/>
+      <point x="180" y="694"/>
+      <point x="304" y="694" type="curve" smooth="yes"/>
+      <point x="438" y="694"/>
+      <point x="510" y="607"/>
+      <point x="510" y="505" type="curve"/>
+      <point x="544" y="508" type="line"/>
+      <point x="544" y="616"/>
+      <point x="462" y="726"/>
+      <point x="306" y="726" type="curve" smooth="yes"/>
+      <point x="158" y="726"/>
+      <point x="75" y="642"/>
+      <point x="75" y="538" type="curve" smooth="yes"/>
+      <point x="75" y="428"/>
+      <point x="142" y="388"/>
+      <point x="298" y="352" type="curve" smooth="yes"/>
+      <point x="488" y="308"/>
+      <point x="529" y="255"/>
+      <point x="529" y="180" type="curve" smooth="yes"/>
+      <point x="529" y="76"/>
+      <point x="440" y="16"/>
+      <point x="324" y="16" type="curve" smooth="yes"/>
+      <point x="186" y="16"/>
+      <point x="93" y="112"/>
+      <point x="93" y="222" type="curve"/>
+      <point x="60" y="219" type="line"/>
+      <point x="60" y="89"/>
+      <point x="172" y="-16"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=O+10</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=O+10</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

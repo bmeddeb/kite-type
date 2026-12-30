@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abrevedotbelow.ss01.ss08" format="2">
+  <advance width="534"/>
+  <anchor x="252" y="-146" name="bottom"/>
+  <anchor x="449" y="0" name="ogonek"/>
+  <anchor x="252" y="530" name="top"/>
+  <outline>
+    <component base="a.ss01"/>
+    <component base="dotbelowcomb.ss08" xOffset="176"/>
+    <component base="brevecomb" xOffset="78"/>
+  </outline>
+</glyph>

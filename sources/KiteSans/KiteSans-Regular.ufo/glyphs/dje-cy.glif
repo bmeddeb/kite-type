@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dje-cy" format="2">
+  <advance width="581"/>
+  <unicode hex="0452"/>
+  <anchor x="160" y="616" name="_center"/>
+  <outline>
+    <contour>
+      <point x="80" y="0" type="line"/>
+      <point x="164" y="0" type="line"/>
+      <point x="164" y="316" type="line" smooth="yes"/>
+      <point x="164" y="414"/>
+      <point x="220" y="468"/>
+      <point x="306" y="468" type="curve" smooth="yes"/>
+      <point x="380" y="468"/>
+      <point x="417" y="419"/>
+      <point x="417" y="317" type="curve" smooth="yes"/>
+      <point x="417" y="-18" type="line" smooth="yes"/>
+      <point x="417" y="-62"/>
+      <point x="394" y="-76"/>
+      <point x="360" y="-76" type="curve" smooth="yes"/>
+      <point x="330" y="-76" type="line"/>
+      <point x="330" y="-150" type="line"/>
+      <point x="368" y="-150" type="line" smooth="yes"/>
+      <point x="463" y="-150"/>
+      <point x="501" y="-116"/>
+      <point x="501" y="-22" type="curve" smooth="yes"/>
+      <point x="501" y="341" type="line" smooth="yes"/>
+      <point x="501" y="459"/>
+      <point x="438" y="542"/>
+      <point x="324" y="542" type="curve" smooth="yes"/>
+      <point x="251" y="542"/>
+      <point x="191" y="512"/>
+      <point x="164" y="447" type="curve"/>
+      <point x="164" y="710" type="line"/>
+      <point x="80" y="710" type="line"/>
+    </contour>
+    <component base="strokeshortcomb" xOffset="-114" yOffset="266"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>strokeshortcomb</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>tshe-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>n</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

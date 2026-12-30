@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="southEastArrow.ss07" format="2">
+  <advance width="598"/>
+  <outline>
+    <contour>
+      <point x="416" y="-9" type="line"/>
+      <point x="486" y="49" type="line"/>
+      <point x="149" y="477" type="line"/>
+      <point x="78" y="419" type="line"/>
+    </contour>
+    <contour>
+      <point x="490" y="-30" type="line"/>
+      <point x="520" y="221" type="line"/>
+      <point x="245" y="-6" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

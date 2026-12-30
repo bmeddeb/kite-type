@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dollar" format="2">
+  <advance width="601"/>
+  <unicode hex="0024"/>
+  <anchor x="252.86" y="0.0" name="bottom"/>
+  <anchor x="380.26" y="695.8" name="top"/>
+  <outline>
+    <contour>
+      <point x="202" y="-90" type="line"/>
+      <point x="232" y="-90" type="line"/>
+      <point x="422" y="800" type="line"/>
+      <point x="392" y="800" type="line"/>
+    </contour>
+    <component base="S" xScale="0.98" yScale="0.98" xOffset="1"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>S</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>S</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

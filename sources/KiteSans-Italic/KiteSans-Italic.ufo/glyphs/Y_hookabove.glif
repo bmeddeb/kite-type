@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yhookabove" format="2">
+  <advance width="568"/>
+  <unicode hex="1EF6"/>
+  <anchor x="229" y="0" name="bottom"/>
+  <anchor x="421" y="938" name="top"/>
+  <outline>
+    <component base="Y"/>
+    <component base="hookabovecomb" xOffset="196" yOffset="180"/>
+  </outline>
+</glyph>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni51FA" format="2">
+  <advance width="1000"/>
+  <unicode hex="51FA"/>
+  <outline>
+    <contour>
+      <point x="115" y="-122" type="line"/>
+      <point x="147" y="-122" type="line"/>
+      <point x="147" y="305" type="line"/>
+      <point x="115" y="305" type="line"/>
+    </contour>
+    <contour>
+      <point x="484" y="-59" type="line"/>
+      <point x="516" y="-59" type="line"/>
+      <point x="516" y="806" type="line"/>
+      <point x="484" y="806" type="line"/>
+    </contour>
+    <contour>
+      <point x="115" y="-59" type="line"/>
+      <point x="885" y="-59" type="line"/>
+      <point x="885" y="-29" type="line"/>
+      <point x="115" y="-29" type="line"/>
+    </contour>
+    <contour>
+      <point x="157" y="418" type="line"/>
+      <point x="189" y="418" type="line"/>
+      <point x="189" y="741" type="line"/>
+      <point x="157" y="741" type="line"/>
+    </contour>
+    <contour>
+      <point x="853" y="-122" type="line"/>
+      <point x="885" y="-122" type="line"/>
+      <point x="885" y="305" type="line"/>
+      <point x="853" y="305" type="line"/>
+    </contour>
+    <contour>
+      <point x="189" y="418" type="line"/>
+      <point x="811" y="418" type="line"/>
+      <point x="811" y="448" type="line"/>
+      <point x="189" y="448" type="line"/>
+    </contour>
+    <contour>
+      <point x="811" y="418" type="line"/>
+      <point x="843" y="418" type="line"/>
+      <point x="843" y="741" type="line"/>
+      <point x="811" y="741" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightTabArrow" format="2">
+  <advance width="672"/>
+  <unicode hex="21E5"/>
+  <outline>
+    <contour>
+      <point x="303" y="193" type="line"/>
+      <point x="530" y="354" type="line"/>
+      <point x="372" y="515" type="line"/>
+    </contour>
+    <contour>
+      <point x="604" y="159" type="line"/>
+      <point x="686" y="549" type="line"/>
+      <point x="608" y="549" type="line"/>
+      <point x="526" y="159" type="line"/>
+    </contour>
+    <contour>
+      <point x="412" y="315" type="line"/>
+      <point x="428" y="393" type="line"/>
+      <point x="72" y="393" type="line"/>
+      <point x="56" y="315" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="northWestArrow.ss07" format="2">
+  <advance width="625"/>
+  <outline>
+    <contour>
+      <point x="85" y="329" type="line"/>
+      <point x="475" y="652" type="line"/>
+      <point x="128" y="684" type="line"/>
+    </contour>
+    <contour>
+      <point x="585" y="272" type="line"/>
+      <point x="285" y="652" type="line"/>
+      <point x="124" y="520" type="line"/>
+      <point x="424" y="139" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

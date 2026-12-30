@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="softsign-cy" format="2">
+  <advance width="540"/>
+  <unicode hex="044C"/>
+  <anchor x="282" y="530" name="top"/>
+  <outline>
+    <contour>
+      <point x="80" y="0" type="line"/>
+      <point x="294" y="0" type="line" smooth="yes"/>
+      <point x="424" y="0"/>
+      <point x="496" y="65"/>
+      <point x="496" y="166" type="curve" smooth="yes"/>
+      <point x="496" y="267"/>
+      <point x="424" y="332"/>
+      <point x="294" y="332" type="curve" smooth="yes"/>
+      <point x="164" y="332" type="line"/>
+      <point x="164" y="530" type="line"/>
+      <point x="80" y="530" type="line"/>
+    </contour>
+    <contour>
+      <point x="164" y="74" type="line"/>
+      <point x="164" y="258" type="line"/>
+      <point x="294" y="258" type="line" smooth="yes"/>
+      <point x="380" y="258"/>
+      <point x="408" y="223"/>
+      <point x="408" y="166" type="curve" smooth="yes"/>
+      <point x="408" y="108"/>
+      <point x="380" y="74"/>
+      <point x="294" y="74" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>n</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>b</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

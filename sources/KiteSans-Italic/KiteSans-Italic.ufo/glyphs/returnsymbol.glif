@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="returnsymbol" format="2">
+  <advance width="880"/>
+  <unicode hex="23CE"/>
+  <outline>
+    <contour>
+      <point x="422" y="-68" type="line"/>
+      <point x="422" y="153" type="line"/>
+      <point x="811" y="153" type="line"/>
+      <point x="811" y="710" type="line"/>
+      <point x="513" y="710" type="line"/>
+      <point x="513" y="451" type="line"/>
+      <point x="422" y="451" type="line"/>
+      <point x="422" y="671" type="line"/>
+      <point x="53" y="302" type="line"/>
+    </contour>
+    <contour>
+      <point x="343" y="117" type="line"/>
+      <point x="159" y="302" type="line"/>
+      <point x="343" y="486" type="line"/>
+      <point x="343" y="372" type="line"/>
+      <point x="592" y="372" type="line"/>
+      <point x="592" y="632" type="line"/>
+      <point x="733" y="632" type="line"/>
+      <point x="733" y="232" type="line"/>
+      <point x="343" y="232" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>public.markColor</key>
+      <string>0.18,0.16,0.78,1</string>
+    </dict>
+  </lib>
+</glyph>

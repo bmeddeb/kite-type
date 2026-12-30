@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gestroke-cy" format="2">
+  <advance width="550"/>
+  <unicode hex="0493"/>
+  <anchor x="311" y="540" name="top"/>
+  <outline>
+    <contour>
+      <point x="16" y="160" type="line"/>
+      <point x="430" y="160" type="line"/>
+      <point x="430" y="300" type="line"/>
+      <point x="16" y="300" type="line"/>
+    </contour>
+    <component base="ge-cy" xOffset="40"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=n-40</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>r</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

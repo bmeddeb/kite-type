@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="V" format="2">
+  <advance width="772"/>
+  <unicode hex="0056"/>
+  <anchor x="330" y="0" name="bottom"/>
+  <anchor x="480" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="218" y="0" type="line"/>
+      <point x="440" y="0" type="line"/>
+      <point x="848" y="710" type="line"/>
+      <point x="640" y="710" type="line"/>
+      <point x="369" y="222" type="line"/>
+      <point x="304" y="710" type="line"/>
+      <point x="112" y="710" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

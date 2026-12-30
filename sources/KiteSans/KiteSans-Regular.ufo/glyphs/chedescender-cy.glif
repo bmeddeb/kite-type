@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="chedescender-cy" format="2">
+  <advance width="610"/>
+  <unicode hex="04B7"/>
+  <anchor x="567" y="0" name="bottomright"/>
+  <anchor x="287" y="530" name="top"/>
+  <outline>
+    <contour>
+      <point x="496" y="-110" type="line"/>
+      <point x="580" y="-110" type="line"/>
+      <point x="580" y="74" type="line"/>
+      <point x="451" y="74" type="line"/>
+      <point x="451" y="0" type="line"/>
+      <point x="496" y="0" type="line"/>
+    </contour>
+    <component base="che-cy"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>u</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>de-cy</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

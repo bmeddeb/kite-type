@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Be-cy" format="2">
+  <advance width="620"/>
+  <unicode hex="0411"/>
+  <outline>
+    <contour>
+      <point x="96" y="0" type="line"/>
+      <point x="333" y="0" type="line" smooth="yes"/>
+      <point x="480" y="0"/>
+      <point x="565" y="79"/>
+      <point x="565" y="205" type="curve" smooth="yes"/>
+      <point x="565" y="328"/>
+      <point x="480" y="405"/>
+      <point x="333" y="405" type="curve" smooth="yes"/>
+      <point x="128" y="405" type="line"/>
+      <point x="128" y="694" type="line"/>
+      <point x="114" y="680" type="line"/>
+      <point x="510" y="680" type="line"/>
+      <point x="510" y="710" type="line"/>
+      <point x="96" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="128" y="30" type="line"/>
+      <point x="128" y="375" type="line"/>
+      <point x="333" y="375" type="line" smooth="yes"/>
+      <point x="465" y="375"/>
+      <point x="531" y="314"/>
+      <point x="531" y="205" type="curve" smooth="yes"/>
+      <point x="531" y="93"/>
+      <point x="465" y="30"/>
+      <point x="333" y="30" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>B</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

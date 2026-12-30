@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AE" format="2">
+  <advance width="1040"/>
+  <unicode hex="00C6"/>
+  <anchor x="485" y="0" name="bottom"/>
+  <anchor x="635" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="-39" y="0" type="line"/>
+      <point x="165" y="0" type="line"/>
+      <point x="519" y="554" type="line"/>
+      <point x="556" y="554" type="line"/>
+      <point x="496" y="268" type="line"/>
+      <point x="285" y="268" type="line"/>
+      <point x="184" y="118" type="line"/>
+      <point x="464" y="118" type="line"/>
+      <point x="439" y="0" type="line"/>
+      <point x="945" y="0" type="line"/>
+      <point x="978" y="157" type="line"/>
+      <point x="668" y="157" type="line"/>
+      <point x="694" y="278" type="line"/>
+      <point x="984" y="278" type="line"/>
+      <point x="1017" y="434" type="line"/>
+      <point x="727" y="434" type="line"/>
+      <point x="752" y="553" type="line"/>
+      <point x="1054" y="553" type="line"/>
+      <point x="1087" y="710" type="line"/>
+      <point x="431" y="710" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>A</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>E</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

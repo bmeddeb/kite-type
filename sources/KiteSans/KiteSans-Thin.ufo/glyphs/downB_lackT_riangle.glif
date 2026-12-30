@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="downBlackTriangle" format="2">
+  <advance width="870"/>
+  <unicode hex="25BC"/>
+  <note>
+uni25BC
+</note>
+  <outline>
+    <component base="upBlackTriangle" yScale="-1" yOffset="710"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>assembly</key>
+      <string>PUSHB[ ]	/* 8 values pushed */
+0 0 0 118 17 1 6 23 
+CALL[ ]	/* CallFunction */</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>upBlackTriangle</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.blackCircled" format="2">
+  <advance width="807"/>
+  <unicode hex="2776"/>
+  <note>
+uni2776
+</note>
+  <outline>
+    <contour>
+      <point x="354" y="160" type="line"/>
+      <point x="397" y="362" type="line"/>
+      <point x="289" y="362" type="line"/>
+      <point x="308" y="452" type="line"/>
+      <point x="339" y="452" type="line" smooth="yes"/>
+      <point x="402" y="452"/>
+      <point x="442" y="489"/>
+      <point x="454" y="547" type="curve"/>
+      <point x="556" y="547" type="line"/>
+      <point x="474" y="160" type="line"/>
+    </contour>
+    <component base="blackCircled"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

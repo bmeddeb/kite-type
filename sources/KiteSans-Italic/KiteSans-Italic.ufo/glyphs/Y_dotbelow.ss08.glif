@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ydotbelow.ss08" format="2">
+  <advance width="568"/>
+  <anchor x="196" y="-156" name="bottom"/>
+  <anchor x="372" y="710" name="top"/>
+  <outline>
+    <component base="Y"/>
+    <component base="dotbelowcomb.ss08" xOffset="188"/>
+  </outline>
+</glyph>

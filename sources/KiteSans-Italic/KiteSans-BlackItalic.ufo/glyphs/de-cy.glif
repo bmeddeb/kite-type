@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="de-cy" format="2">
+  <advance width="702"/>
+  <unicode hex="0434"/>
+  <anchor x="318" y="0" name="bottom"/>
+  <anchor x="433" y="540" name="top"/>
+  <outline>
+    <contour>
+      <point x="19" y="106" type="curve"/>
+      <point x="161" y="70" type="line"/>
+      <point x="205" y="96"/>
+      <point x="275" y="144"/>
+      <point x="314" y="274" type="curve" smooth="yes"/>
+      <point x="353" y="400" type="line"/>
+      <point x="449" y="400" type="line"/>
+      <point x="373" y="40" type="line"/>
+      <point x="563" y="40" type="line"/>
+      <point x="669" y="540" type="line"/>
+      <point x="221" y="540" type="line"/>
+      <point x="143" y="288" type="line" smooth="yes"/>
+      <point x="104" y="160"/>
+      <point x="53" y="126"/>
+    </contour>
+    <contour>
+      <point x="-59" y="-100" type="line"/>
+      <point x="131" y="-100" type="line"/>
+      <point x="152" y="0" type="line"/>
+      <point x="434" y="0" type="line"/>
+      <point x="413" y="-100" type="line"/>
+      <point x="603" y="-100" type="line"/>
+      <point x="654" y="140" type="line"/>
+      <point x="-8" y="140" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

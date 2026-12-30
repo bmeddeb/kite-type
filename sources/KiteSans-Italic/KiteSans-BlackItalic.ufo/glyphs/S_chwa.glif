@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Schwa" format="2">
+  <advance width="784"/>
+  <unicode hex="018F"/>
+  <outline>
+    <contour>
+      <point x="569" y="271" type="line"/>
+      <point x="608" y="413" type="line"/>
+      <point x="71" y="413" type="line"/>
+      <point x="57" y="365"/>
+      <point x="50" y="294"/>
+      <point x="50" y="250" type="curve" smooth="yes"/>
+      <point x="50" y="62"/>
+      <point x="163" y="-16"/>
+      <point x="323" y="-16" type="curve" smooth="yes"/>
+      <point x="587" y="-16"/>
+      <point x="770" y="167"/>
+      <point x="770" y="457" type="curve" smooth="yes"/>
+      <point x="770" y="631"/>
+      <point x="676" y="726"/>
+      <point x="480" y="726" type="curve" smooth="yes"/>
+      <point x="300" y="726"/>
+      <point x="175" y="643"/>
+      <point x="107" y="495" type="curve"/>
+      <point x="311" y="486" type="line"/>
+      <point x="346" y="539"/>
+      <point x="390" y="569"/>
+      <point x="450" y="569" type="curve" smooth="yes"/>
+      <point x="536" y="569"/>
+      <point x="569" y="520"/>
+      <point x="569" y="432" type="curve" smooth="yes"/>
+      <point x="569" y="332"/>
+      <point x="523" y="141"/>
+      <point x="360" y="141" type="curve" smooth="yes"/>
+      <point x="286" y="141"/>
+      <point x="250" y="188"/>
+      <point x="250" y="246" type="curve" smooth="yes"/>
+      <point x="250" y="256"/>
+      <point x="251" y="265"/>
+      <point x="252" y="271" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

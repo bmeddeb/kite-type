@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dittomark" format="2">
+  <advance width="368"/>
+  <unicode hex="3003"/>
+  <outline>
+    <contour>
+      <point x="169" y="281" type="line"/>
+      <point x="234" y="281" type="line"/>
+      <point x="324" y="481" type="line"/>
+      <point x="231" y="481" type="line"/>
+    </contour>
+    <contour>
+      <point x="44" y="281" type="line"/>
+      <point x="109" y="281" type="line"/>
+      <point x="199" y="481" type="line"/>
+      <point x="107" y="481" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

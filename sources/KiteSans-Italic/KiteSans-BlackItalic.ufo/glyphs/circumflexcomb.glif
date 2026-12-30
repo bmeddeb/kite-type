@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb" format="2">
+  <unicode hex="0302"/>
+  <anchor x="278" y="540" name="_top"/>
+  <outline>
+    <contour>
+      <point x="99" y="587" type="line"/>
+      <point x="229" y="587" type="line"/>
+      <point x="334" y="703" type="line"/>
+      <point x="296" y="703" type="line"/>
+      <point x="351" y="587" type="line"/>
+      <point x="477" y="587" type="line"/>
+      <point x="413" y="753" type="line"/>
+      <point x="235" y="753" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>442</integer>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

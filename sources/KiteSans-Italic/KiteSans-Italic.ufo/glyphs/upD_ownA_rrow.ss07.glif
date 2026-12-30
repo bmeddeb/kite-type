@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upDownArrow.ss07" format="2">
+  <advance width="412"/>
+  <outline>
+    <contour>
+      <point x="149" y="-5" type="line"/>
+      <point x="351" y="188" type="line"/>
+      <point x="231" y="188" type="line"/>
+      <point x="307" y="546" type="line"/>
+      <point x="427" y="546" type="line"/>
+      <point x="307" y="739" type="line"/>
+      <point x="105" y="545" type="line"/>
+      <point x="225" y="545" type="line"/>
+      <point x="149" y="189" type="line"/>
+      <point x="29" y="189" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

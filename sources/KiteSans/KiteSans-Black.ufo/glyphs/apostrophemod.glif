@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="apostrophemod" format="2">
+  <advance width="266"/>
+  <unicode hex="02BC"/>
+  <outline>
+    <contour>
+      <point x="61" y="418" type="line"/>
+      <point x="168" y="418" type="line"/>
+      <point x="226" y="710" type="line"/>
+      <point x="90" y="710" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.18,0.16,0.78,1</string>
+    </dict>
+  </lib>
+</glyph>

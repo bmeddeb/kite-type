@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kite type specimen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:"Kite Sans";src:url(../fonts/KiteSans.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:"Kite Mono";src:url(../fonts/KiteMono.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:"Base Sans";src:url(geist/Geist.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:"Base Mono";src:url(geist/GeistMono.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:"Kite Sans";src:url(../fonts/KiteSans-Italic.woff2) format("woff2");font-weight:100 900;font-style:italic}
+@font-face{font-family:"Kite Mono";src:url(../fonts/KiteMono-Italic.woff2) format("woff2");font-weight:100 900;font-style:italic}
+@font-face{font-family:"Base Sans";src:url(geist/Geist-Italic.woff2) format("woff2");font-weight:100 900;font-style:italic}
+@font-face{font-family:"Base Mono";src:url(geist/GeistMono-Italic.woff2) format("woff2");font-weight:100 900;font-style:italic}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171210);--ink:light-dark(#1b1210,#f7efec);--soft:light-dark(#6b5a55,#b9a8a2);--line:light-dark(#e6dcd8,#3a2e2a);--field:#ff6a4d;--on:#1b0d09;--panel:light-dark(#fff3ef,#241b18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Kite Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,5vw,64px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;font-weight:600;letter-spacing:-.02em;margin:0 0 12px}
+h2{font-size:clamp(24px,3vw,34px);line-height:1.1;font-weight:600;letter-spacing:-.015em;margin:0 0 10px}
+p{margin:0 0 16px;max-width:66ch}
+.hero{background:var(--field);color:var(--on)}
+.big{font-size:clamp(58px,13.2vw,176px);line-height:1.02;font-weight:500;margin:clamp(20px,4vw,48px) 0 0;letter-spacing:-.01em}
+.big span{display:block;white-space:nowrap}.big .m{font-family:"Kite Mono",monospace;font-size:.79em;letter-spacing:0;margin-top:.12em}
+.k{font-family:"Kite Sans"}.km{font-family:"Kite Mono"}.b{font-family:"Base Sans"}.bm{font-family:"Base Mono"}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px}
+.pair h3,.lab{font-size:14px;font-weight:500;color:var(--soft);margin:0}
+.lines div{white-space:nowrap;overflow:hidden;padding:5px 0;border-top:1px solid var(--line)}
+.lines small{font:13px "Kite Mono",monospace;color:var(--soft);display:inline-block;width:44px}
+.tool{background:var(--panel)}
+.ctl{display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));gap:16px;margin:18px 0 24px}
+label{font-size:14px;font-weight:500;display:block}
+input[type=text]{width:100%;height:44px;font:16px "Kite Sans",sans-serif;padding:0 12px;border:1px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink);margin-top:4px}
+input[type=range]{width:100%;height:44px;accent-color:var(--field)}
+:focus-visible{outline:3px solid var(--field);outline-offset:2px}
+.out{border-top:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere;line-height:1.3}
+.set{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:0 28px;margin-top:20px}
+.set>div{border-top:1px solid var(--line);padding:14px 0 18px}
+.set .g{font-size:76px;line-height:1.15;display:flex;gap:.28em;align-items:baseline}
+.set .g i{font-style:normal;color:var(--soft);opacity:.55}
+.set p{font-size:15px;line-height:1.45;margin:4px 0 0}
+.ital{font-style:italic;font-size:clamp(25px,6.4vw,78px);line-height:1.3;white-space:nowrap}.ital.km,.ital.bm{font-size:clamp(22px,5.7vw,70px)}
+.ital.b,.ital.bm{color:var(--soft);opacity:.55}
+.tick{display:flex;align-items:center;gap:10px;min-height:44px;margin:-12px 0 8px}.tick input{width:22px;height:22px;accent-color:var(--field)}
+.list{border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:18px;background:var(--bg)}
+.list div{display:grid;grid-template-columns:76px minmax(0,1fr) 56px;gap:12px;padding:9px 14px;border-top:1px solid var(--line);font-size:13px;letter-spacing:.01em;line-height:18px}
+.list div:first-child{border:0}.list b{font:500 12px/18px "Kite Mono",monospace;color:var(--soft)}.list b:last-child{text-align:right}
+.bars{display:grid;gap:14px;margin-top:20px}
+.bars section{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:center}
+.bars strong{font-size:24px;font-weight:500}
+.bar{display:flex;align-items:center;gap:8px;font-size:14px;height:22px}.bar i{height:14px;background:var(--soft);opacity:.5}.bar.n i{background:var(--field);opacity:1}
+.note{font-size:14px;color:var(--soft)}
+@media(max-width:640px){.pair,.ctl{grid-template-columns:minmax(0,1fr)}.bars section{grid-template-columns:70px minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+<h1>Kite Sans and Kite Mono</h1>
+<p>Fifteen characters redrawn so they stay clear at 11 to 15px. Their accented versions follow; the rest is Geist, unchanged.</p>
+<div class="big"><span>agltyGKQRI</span><span class="m">0147&amp; Il1 0O</span></div>
+</div></header>
+
+<section class="band"><div class="in">
+<h2>At the sizes Kite uses</h2>
+<p>Look at “Illegal”, “Il1” and “0O”.</p>
+<div class="pair" id="small"></div>
+</div></section>
+
+<section class="band tool"><div class="in">
+<h2>Try your own text</h2>
+<div class="ctl">
+<label for="txt">Text<input type="text" id="txt" value="KITE-104 Queue 17 agents by priority &amp; retry"></label>
+<label for="size">Size <output id="so"></output><input type="range" id="size" min="11" max="72" value="28"></label>
+<label for="wt">Weight <output id="wo"></output><input type="range" id="wt" min="100" max="900" step="10" value="400"></label>
+</div>
+<label class="tick" for="it"><input type="checkbox" id="it">Italic</label>
+<div id="try"></div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>What changed, character by character</h2>
+<p>Grey is Geist, solid is Kite. Sans first, then mono. The angled cuts mostly open towards the space inside the letter, so the detail that gives Kite its look also keeps the gaps from closing up.</p>
+<div class="set" id="set"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in">
+<h2>In the heaviest weight</h2>
+<p>Black has the least room inside each letter. The g opens up under its bowl, the cuts on G and t flatten out, and the mono 0 gets a wider middle and a sturdier slash.</p>
+<div id="heavy"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in">
+<h2>The italics</h2>
+<p>The same rules at Geist’s 12 degree slant, in every weight. The mono keeps its handwritten a, g and l, so only the ends of their strokes changed, plus some extra room under the g in heavy weights.</p>
+<div id="ital"></div>
+<p class="note" style="margin-top:14px">At 13px, by the same measure as the chart below: 0 and O went from 0.20 to 0.50 in the sans and 0.25 to 0.38 in the mono; I and l went from 0.08 to 0.19 in the sans and stayed at 0.32 in the mono.</p>
+</div></section>
+
+<section class="band tool"><div class="in">
+<h2>A ticket list, at real size</h2>
+<p>Titles in Kite Sans at 13px, IDs and dates in Kite Mono at 12px.</p>
+<div class="list" id="list"></div>
+<p class="note" style="margin-top:12px">Sample tickets, made up for this page.</p>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Lookalikes are easier to tell apart</h2>
+<p>How different each pair looks once drawn in pixels at 13px, regular weight. Longer is better. All seven pairs shown here improved on Geist.</p>
+<div class="bars" id="bars"></div>
+<p class="note" style="margin-top:20px">Our own measure: the pixel difference between the two characters after lining them up, averaged over eight positions on the pixel grid. It is a guide for drawing, not a reading test.</p>
+</div></section>
+
+<footer class="band tool"><div class="in"><p class="note" style="margin:0">Version 0.120, uprights and italics. Modified from Geist and Geist Mono, Copyright 2024 The Geist Project Authors. SIL Open Font License 1.1: <a href="https://openfontlicense.org" style="color:inherit">openfontlicense.org</a></p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),T="KITE-104 Illegal gig, Il1 0O 47 & retry",track={11:.022,12:.016,13:.01,15:0};
+const col=(name,f,on)=>`<div class="lines"><h3>${name}</h3>${[11,12,13,15].map(s=>`<div class="${f}" style="font-size:${s}px;letter-spacing:${on?track[s]:0}em"><small>${s}px</small>${T.replace('&','&amp;')}</div>`).join('')}</div>`;
+$('small').innerHTML=col('Geist','b')+col('Kite Sans, with small-size spacing','k',1)+col('Geist Mono','bm')+col('Kite Mono','km');
+const fam=[['Kite Sans','k'],['Geist','b'],['Kite Mono','km'],['Geist Mono','bm']];
+$('try').innerHTML=fam.map(([n,c])=>`<div class="lab">${n}</div><div class="out ${c}"></div>`).join('');
+const draw=()=>{const s=$('size').value,w=$('wt').value;$('so').textContent=s+'px';$('wo').textContent=w;const it=$('it').checked?'italic':'normal';document.querySelectorAll('.out').forEach(e=>{e.textContent=$('txt').value;e.style.fontSize=s+'px';e.style.fontWeight=w;e.style.fontStyle=it})};
+['txt','size','wt','it'].forEach(i=>$(i).addEventListener('input',draw));draw();
+$('set').innerHTML=[['a','Wider opening at the top left, cut parallel to the bowl.'],['g','The hook sits lower, away from the bowl.'],['l','Longer tail in the sans. The mono swaps its flat base for a tail, so it no longer looks like 1.'],['t','Slanted top and an angled tail.'],['y','One straight stroke, no hook.'],['G','No spur, a wider opening and a longer bar.'],['K','Both diagonals meet at the stem and leave clean notches.'],['Q','A longer tail, cut square inside the ring.'],['R','A straight leg in place of the curved one.'],['I','Serifs in the sans, so it is easier to tell from l.'],['0','Narrower than O. The mono slash stands clear of the ring, its ends cut to follow the curve.'],['1','A plain 45 degree flag, which keeps it apart from I and 7.'],['4','Lower crossbar and a larger counter.'],['7','A straight stroke.'],['&','A straight arm with a flat top.']].map(([c,t])=>{const e=c=='&'?'&amp;':c;return `<div><div class="g"><i class="b">${e}</i><span class="k">${e}</span><i class="bm">${e}</i><span class="km">${e}</span></div><p>${t}</p></div>`}).join('');
+$('heavy').innerHTML=[['Geist Black','b'],['Kite Sans Black','k'],['Geist Mono Black','bm'],['Kite Mono Black','km']].map(([n,c])=>`<div class="lab">${n}</div><div class="ital ${c}" style="font-style:normal;font-weight:900">gGt10 Gating 104</div>`).join('');
+$('ital').innerHTML=[['Geist Italic','b'],['Kite Sans Italic','k'],['Geist Mono Italic','bm'],['Kite Mono Italic','km']].map(([n,c])=>`<div class="lab">${n}</div><div class="ital ${c}">agltyGKQRI0147&amp;</div>`).join('');
+$('list').innerHTML=[['KITE-1041','Illegal state when a queued agent retries','Jan 04'],['KITE-1017','Group filters by priority, label & assignee','Jan 07'],['KITE-1470','Import runs twice if the first reply is late','Jan 11'],['KITE-0114','Quick add: keep the title after an error','Jan 14'],['KITE-1101','Load older activity without losing your place','Jan 17']].map(r=>`<div><b>${r[0]}</b><span>${r[1].replace('&','&amp;')}</span><b>${r[2]}</b></div>`).join('');
+const M=1.2;
+$('bars').innerHTML=[['I l','k',.07,.21],['0 O','k',.29,.59],['1 l','k',.98,1.10],['I l','km',.17,.32],['0 O','km',.25,.39],['1 l','km',.22,.47],['1 I','km',.31,.33]].map(([p,f,a,b])=>`<section><div><strong class="${f}">${p}</strong><div class="lab">${f=='k'?'Sans':'Mono'}</div></div><div><div class="bar"><i style="width:${a/M*70}%"></i>Geist ${a.toFixed(2)}</div><div class="bar n"><i style="width:${b/M*70}%"></i>Kite ${b.toFixed(2)}</div></div></section>`).join('');
+}
+</script>
+</body>
+</html>

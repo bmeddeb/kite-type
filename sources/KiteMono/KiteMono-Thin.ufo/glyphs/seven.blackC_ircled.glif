@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.blackCircled" format="2">
+  <advance width="600"/>
+  <unicode hex="277C"/>
+  <note>
+uni277C
+</note>
+  <outline>
+    <contour>
+      <point x="264" y="160" type="line"/>
+      <point x="264" y="279"/>
+      <point x="323" y="417"/>
+      <point x="397" y="519" type="curve"/>
+      <point x="178" y="519" type="line"/>
+      <point x="178" y="547" type="line"/>
+      <point x="424" y="547" type="line"/>
+      <point x="424" y="519" type="line"/>
+      <point x="352" y="419"/>
+      <point x="296" y="282"/>
+      <point x="296" y="160" type="curve"/>
+    </contour>
+    <component base="blackCircled"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>assembly</key>
+      <string>NPUSHB[ ]	/* 61 values pushed */
+24 1 2 3 1 76 0 2 3 4 3 2 4 128 0 0 0 3 2 0 3 103 6 1 4 1 1 4 87 6 1 4 4 1 97 5 1 1 4 1 81 16 16 0 0 16 27 16 27 23 22 21 19 0 15 0 14 38 7 6 23 
+CALL[ ]	/* CallFunction */</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

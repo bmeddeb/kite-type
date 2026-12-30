@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhorngrave" format="2">
+  <advance width="579"/>
+  <unicode hex="1EEB"/>
+  <anchor x="284" y="0" name="bottom"/>
+  <anchor x="495" y="0" name="ogonek"/>
+  <anchor x="284" y="530" name="top"/>
+  <anchor x="411" y="530" name="topright"/>
+  <outline>
+    <component base="uhorn"/>
+    <component base="gravecomb" xOffset="119"/>
+  </outline>
+</glyph>

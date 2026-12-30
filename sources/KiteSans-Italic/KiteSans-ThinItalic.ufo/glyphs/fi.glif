@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fi" format="2">
+  <advance width="534"/>
+  <unicode hex="FB01"/>
+  <anchor x="126" y="0" name="bottom_1"/>
+  <anchor x="276" y="710" name="top_1"/>
+  <anchor x="378" y="0" name="bottom_2"/>
+  <anchor x="393" y="0" name="ogonek_2"/>
+  <anchor x="490" y="530" name="top_2"/>
+  <anchor x="267" y="0" name="caret_1"/>
+  <outline>
+    <component base="f"/>
+    <component base="idotless" xOffset="334"/>
+    <component base="dotaccentcomb" xOffset="366"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>f</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>i</string>
+    </dict>
+  </lib>
+</glyph>

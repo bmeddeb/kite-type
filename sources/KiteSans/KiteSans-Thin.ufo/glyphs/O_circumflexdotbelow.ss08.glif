@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ocircumflexdotbelow.ss08" format="2">
+  <advance width="714"/>
+  <anchor x="357" y="-146" name="bottom"/>
+  <anchor x="357" y="355" name="center"/>
+  <anchor x="357" y="710" name="top"/>
+  <anchor x="451" y="710" name="topright"/>
+  <outline>
+    <component base="O"/>
+    <component base="dotbelowcomb.ss08" xOffset="281"/>
+    <component base="circumflexcomb" xOffset="209" yOffset="180"/>
+  </outline>
+</glyph>

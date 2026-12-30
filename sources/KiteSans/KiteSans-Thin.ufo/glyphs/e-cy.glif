@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="e-cy" format="2">
+  <advance width="541"/>
+  <unicode hex="0454"/>
+  <anchor x="271" y="530" name="top"/>
+  <outline>
+    <component base="ereversed-cy" xScale="-1" xOffset="541"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

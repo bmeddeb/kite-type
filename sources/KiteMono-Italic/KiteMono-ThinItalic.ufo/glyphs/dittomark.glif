@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dittomark" format="2">
+  <advance width="600"/>
+  <unicode hex="3003"/>
+  <guideline x="324" y="509" angle="0"/>
+  <guideline x="223" y="253" angle="0"/>
+  <outline>
+    <contour>
+      <point x="303" y="281" type="line"/>
+      <point x="321" y="281" type="line"/>
+      <point x="432" y="481" type="line"/>
+      <point x="402" y="481" type="line"/>
+    </contour>
+    <contour>
+      <point x="217" y="281" type="line"/>
+      <point x="235" y="281" type="line"/>
+      <point x="346" y="481" type="line"/>
+      <point x="316" y="481" type="line"/>
+    </contour>
+  </outline>
+</glyph>

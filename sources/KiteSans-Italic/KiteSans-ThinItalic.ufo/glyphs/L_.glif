@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="L" format="2">
+  <advance width="551"/>
+  <unicode hex="004C"/>
+  <anchor x="248" y="0" name="bottom"/>
+  <anchor x="165" y="380" name="center"/>
+  <anchor x="207" y="710" name="top"/>
+  <anchor x="397" y="530" name="topright"/>
+  <outline>
+    <contour>
+      <point x="41" y="0" type="line"/>
+      <point x="455" y="0" type="line"/>
+      <point x="461" y="30" type="line"/>
+      <point x="72" y="30" type="line"/>
+      <point x="77" y="21" type="line"/>
+      <point x="223" y="710" type="line"/>
+      <point x="191" y="710" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=E-10</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

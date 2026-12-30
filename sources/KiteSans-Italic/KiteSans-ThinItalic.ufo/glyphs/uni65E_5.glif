@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni65E5" format="2">
+  <advance width="1000"/>
+  <unicode hex="65E5"/>
+  <outline>
+    <contour>
+      <point x="783" y="-132" type="line"/>
+      <point x="815" y="-132" type="line"/>
+      <point x="815" y="751" type="line"/>
+      <point x="783" y="751" type="line"/>
+    </contour>
+    <contour>
+      <point x="183" y="-49" type="line"/>
+      <point x="815" y="-49" type="line"/>
+      <point x="815" y="-19" type="line"/>
+      <point x="183" y="-19" type="line"/>
+    </contour>
+    <contour>
+      <point x="183" y="-132" type="line"/>
+      <point x="215" y="-132" type="line"/>
+      <point x="215" y="751" type="line"/>
+      <point x="183" y="751" type="line"/>
+    </contour>
+    <contour>
+      <point x="183" y="351" type="line"/>
+      <point x="816" y="351" type="line"/>
+      <point x="816" y="381" type="line"/>
+      <point x="183" y="381" type="line"/>
+    </contour>
+    <contour>
+      <point x="183" y="731" type="line"/>
+      <point x="815" y="731" type="line"/>
+      <point x="815" y="761" type="line"/>
+      <point x="183" y="761" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

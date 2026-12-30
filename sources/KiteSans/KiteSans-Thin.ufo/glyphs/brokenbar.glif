@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brokenbar" format="2">
+  <advance width="222"/>
+  <unicode hex="00A6"/>
+  <guideline x="294" y="355" angle="0"/>
+  <guideline x="291" y="201" angle="0"/>
+  <outline>
+    <contour>
+      <point x="96" y="395" type="line"/>
+      <point x="126" y="395" type="line"/>
+      <point x="126" y="750" type="line"/>
+      <point x="96" y="750" type="line"/>
+    </contour>
+    <contour>
+      <point x="96" y="-110" type="line"/>
+      <point x="126" y="-110" type="line"/>
+      <point x="126" y="245" type="line"/>
+      <point x="96" y="245" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>H</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

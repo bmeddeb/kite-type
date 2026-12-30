@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnedabovecomb" format="2">
+  <unicode hex="0312"/>
+  <anchor x="76" y="530" name="_top"/>
+  <outline>
+    <contour>
+      <point x="50" y="618" type="line"/>
+      <point x="100" y="618" type="line"/>
+      <point x="100" y="666" type="line"/>
+      <point x="76" y="666" type="line"/>
+      <point x="112" y="741" type="line"/>
+      <point x="90" y="741" type="line"/>
+      <point x="50" y="661" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>162</integer>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="logicalnot" format="2">
+  <advance width="500"/>
+  <unicode hex="00AC"/>
+  <guideline x="-31" y="270" angle="270"/>
+  <guideline x="363" y="35" angle="0"/>
+  <outline>
+    <contour>
+      <point x="390" y="66" type="line"/>
+      <point x="418" y="66" type="line"/>
+      <point x="471" y="315" type="line"/>
+      <point x="51" y="315" type="line"/>
+      <point x="45" y="287" type="line"/>
+      <point x="437" y="287" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>plus</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>plus</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nje-cy" format="2">
+  <advance width="870"/>
+  <unicode hex="045A"/>
+  <anchor x="616" y="530" name="top"/>
+  <outline>
+    <contour>
+      <point x="85" y="0" type="line"/>
+      <point x="115" y="0" type="line"/>
+      <point x="115" y="530" type="line"/>
+      <point x="85" y="530" type="line"/>
+    </contour>
+    <contour>
+      <point x="95" y="280" type="line"/>
+      <point x="457" y="280" type="line"/>
+      <point x="457" y="308" type="line"/>
+      <point x="95" y="308" type="line"/>
+    </contour>
+    <component base="softsign-cy" xOffset="350"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>n</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>b</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

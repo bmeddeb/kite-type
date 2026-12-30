@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb_gravecomb" format="2">
+  <anchor x="256" y="540" name="_top"/>
+  <anchor x="332" y="898" name="top"/>
+  <outline>
+    <contour>
+      <point x="239" y="758" type="line"/>
+      <point x="365" y="758" type="line"/>
+      <point x="337" y="898" type="line"/>
+      <point x="181" y="898" type="line"/>
+    </contour>
+    <component base="brevecomb" xOffset="-2" yOffset="-6"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>400</integer>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

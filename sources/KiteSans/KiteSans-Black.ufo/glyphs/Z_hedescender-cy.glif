@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zhedescender-cy" format="2">
+  <advance width="1117"/>
+  <unicode hex="0496"/>
+  <anchor x="544" y="0" name="bottom"/>
+  <anchor x="1079" y="0" name="bottomright"/>
+  <anchor x="544" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="915" y="-150" type="line"/>
+      <point x="1112" y="-150" type="line"/>
+      <point x="1112" y="157" type="line"/>
+      <point x="881" y="157" type="line"/>
+      <point x="881" y="0" type="line"/>
+      <point x="915" y="0" type="line"/>
+    </contour>
+    <component base="Zhe-cy"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>Zhe-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=X-5</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

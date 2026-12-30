@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Jacute" format="2">
+  <advance width="582"/>
+  <anchor x="557" y="710" name="top"/>
+  <outline>
+    <component base="J"/>
+    <component base="acutecomb" xOffset="419" yOffset="180"/>
+  </outline>
+</glyph>

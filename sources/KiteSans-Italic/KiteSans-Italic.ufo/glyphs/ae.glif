@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ae" format="2">
+  <advance width="894"/>
+  <unicode hex="00E6"/>
+  <anchor x="393" y="0" name="bottom"/>
+  <anchor x="690" y="13" name="ogonek"/>
+  <anchor x="505" y="530" name="top"/>
+  <outline>
+    <contour>
+      <point x="166" y="-12" type="curve" smooth="yes"/>
+      <point x="286" y="-12"/>
+      <point x="384" y="62"/>
+      <point x="424" y="172" type="curve"/>
+      <point x="482" y="320" type="line"/>
+      <point x="487" y="345"/>
+      <point x="489" y="372"/>
+      <point x="489" y="392" type="curve" smooth="yes"/>
+      <point x="489" y="492"/>
+      <point x="439" y="542"/>
+      <point x="317" y="542" type="curve" smooth="yes"/>
+      <point x="193" y="542"/>
+      <point x="115" y="484"/>
+      <point x="79" y="374" type="curve"/>
+      <point x="167" y="367" type="line"/>
+      <point x="191" y="433"/>
+      <point x="226" y="462"/>
+      <point x="311" y="462" type="curve" smooth="yes"/>
+      <point x="373" y="462"/>
+      <point x="405" y="445"/>
+      <point x="405" y="384" type="curve" smooth="yes"/>
+      <point x="405" y="368"/>
+      <point x="401" y="339"/>
+      <point x="397" y="319" type="curve"/>
+      <point x="204" y="294" type="line" smooth="yes"/>
+      <point x="80" y="278"/>
+      <point x="21" y="218"/>
+      <point x="21" y="116" type="curve" smooth="yes"/>
+      <point x="21" y="32"/>
+      <point x="78" y="-12"/>
+    </contour>
+    <contour>
+      <point x="180" y="62" type="curve" smooth="yes"/>
+      <point x="126" y="62"/>
+      <point x="107" y="84"/>
+      <point x="107" y="124" type="curve" smooth="yes"/>
+      <point x="107" y="186"/>
+      <point x="138" y="216"/>
+      <point x="205" y="224" type="curve" smooth="yes"/>
+      <point x="382" y="246" type="line"/>
+      <point x="376" y="218" type="line" smooth="yes"/>
+      <point x="354" y="115"/>
+      <point x="272" y="62"/>
+    </contour>
+    <component base="e" xOffset="341"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>e</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>a</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>e</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PPC</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

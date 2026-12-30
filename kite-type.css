@@ -1,0 +1,14 @@
+@font-face { font-family: "Kite Sans"; src: url("fonts/KiteSans.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kite Sans"; src: url("fonts/KiteSans-Italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Kite Mono"; src: url("fonts/KiteMono.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Kite Mono"; src: url("fonts/KiteMono-Italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+
+/* Small text gets more space between letters. The steps follow the slope of
+   Apple's published tracking table for SF, set so that 15px needs none. */
+:root {
+  --kite-track-11: 0.022em;
+  --kite-track-12: 0.016em;
+  --kite-track-13: 0.010em;
+  --kite-track-14: 0.005em;
+  --kite-track-15: 0;
+}

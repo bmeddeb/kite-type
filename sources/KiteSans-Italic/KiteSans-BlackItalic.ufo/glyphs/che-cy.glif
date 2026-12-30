@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="che-cy" format="2">
+  <advance width="670"/>
+  <unicode hex="0447"/>
+  <anchor x="597" y="0" name="bottomright"/>
+  <anchor x="391" y="540" name="top"/>
+  <outline>
+    <contour>
+      <point x="363" y="0" type="line"/>
+      <point x="557" y="0" type="line"/>
+      <point x="671" y="540" type="line"/>
+      <point x="477" y="540" type="line"/>
+      <point x="431" y="322" type="line"/>
+      <point x="408" y="308"/>
+      <point x="368" y="296"/>
+      <point x="324" y="296" type="curve" smooth="yes"/>
+      <point x="287" y="296"/>
+      <point x="264" y="303"/>
+      <point x="264" y="328" type="curve" smooth="yes"/>
+      <point x="264" y="345"/>
+      <point x="272" y="378"/>
+      <point x="276" y="398" type="curve" smooth="yes"/>
+      <point x="307" y="540" type="line"/>
+      <point x="113" y="540" type="line"/>
+      <point x="78" y="368" type="line" smooth="yes"/>
+      <point x="72" y="338"/>
+      <point x="65" y="300"/>
+      <point x="65" y="272" type="curve" smooth="yes"/>
+      <point x="65" y="200"/>
+      <point x="119" y="148"/>
+      <point x="252" y="148" type="curve" smooth="yes"/>
+      <point x="335" y="148"/>
+      <point x="419" y="163"/>
+      <point x="469" y="200" type="curve"/>
+      <point x="420" y="270" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>u</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>u</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

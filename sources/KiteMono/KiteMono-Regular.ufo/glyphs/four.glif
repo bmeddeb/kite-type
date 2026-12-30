@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four" format="2">
+  <advance width="600"/>
+  <unicode hex="0034"/>
+  <outline>
+    <contour>
+      <point x="388" y="0" type="line"/>
+      <point x="474" y="0" type="line"/>
+      <point x="474" y="136" type="line"/>
+      <point x="560" y="136" type="line"/>
+      <point x="560" y="220" type="line"/>
+      <point x="474" y="220" type="line"/>
+      <point x="474" y="710" type="line"/>
+      <point x="382" y="710" type="line"/>
+      <point x="40" y="214" type="line"/>
+      <point x="40" y="136" type="line"/>
+      <point x="388" y="136" type="line"/>
+    </contour>
+    <contour>
+      <point x="121" y="220" type="line"/>
+      <point x="388" y="590" type="line"/>
+      <point x="388" y="220" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

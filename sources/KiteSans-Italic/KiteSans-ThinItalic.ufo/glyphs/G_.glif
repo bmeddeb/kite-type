@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="G" format="2">
+  <advance width="668"/>
+  <unicode hex="0047"/>
+  <anchor x="288" y="0" name="bottom"/>
+  <anchor x="443" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="606" y="232" type="curve"/>
+      <point x="627" y="330" type="line"/>
+      <point x="329" y="330" type="line"/>
+      <point x="323" y="302" type="line"/>
+      <point x="589" y="302" type="line"/>
+      <point x="575" y="236" type="line"/>
+      <point x="548" y="108"/>
+      <point x="427" y="16"/>
+      <point x="289" y="16" type="curve"/>
+      <point x="158" y="16"/>
+      <point x="92" y="92"/>
+      <point x="92" y="242" type="curve"/>
+      <point x="92" y="478"/>
+      <point x="236" y="694"/>
+      <point x="440" y="694" type="curve"/>
+      <point x="560" y="694"/>
+      <point x="617" y="632"/>
+      <point x="624" y="504" type="curve"/>
+      <point x="659" y="495" type="line"/>
+      <point x="655" y="648"/>
+      <point x="581" y="726"/>
+      <point x="447" y="726" type="curve"/>
+      <point x="221" y="726"/>
+      <point x="59" y="510"/>
+      <point x="58" y="236" type="curve"/>
+      <point x="58" y="79"/>
+      <point x="136" y="-16"/>
+      <point x="283" y="-16" type="curve"/>
+      <point x="440" y="-16"/>
+      <point x="576" y="88"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=O+5</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

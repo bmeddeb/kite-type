@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcedilla" format="2">
+  <advance width="397"/>
+  <unicode hex="0163"/>
+  <anchor x="178" y="0" name="bottom"/>
+  <anchor x="209" y="290" name="center"/>
+  <anchor x="255" y="530" name="top"/>
+  <anchor x="415" y="530" name="topright"/>
+  <outline>
+    <component base="t"/>
+    <component base="cedillacomb" xOffset="64"/>
+  </outline>
+</glyph>

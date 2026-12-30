@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yi-cy.ss08" format="2">
+  <advance width="294"/>
+  <anchor x="57" y="0" name="bottom"/>
+  <anchor x="73" y="0" name="ogonek"/>
+  <anchor x="207" y="710" name="top"/>
+  <outline>
+    <component base="I"/>
+    <component base="dieresiscomb.narrow.ss08" xOffset="63.5" yOffset="180"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

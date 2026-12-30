@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="geupturn-cy" format="2">
+  <advance width="480"/>
+  <unicode hex="0491"/>
+  <anchor x="329" y="540" name="top"/>
+  <outline>
+    <contour>
+      <point x="-1" y="0" type="line"/>
+      <point x="193" y="0" type="line"/>
+      <point x="297" y="490" type="line"/>
+      <point x="188" y="400" type="line"/>
+      <point x="506" y="400" type="line"/>
+      <point x="557" y="640" type="line"/>
+      <point x="362" y="640" type="line"/>
+      <point x="341" y="540" type="line"/>
+      <point x="114" y="540" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>n</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=r-30</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

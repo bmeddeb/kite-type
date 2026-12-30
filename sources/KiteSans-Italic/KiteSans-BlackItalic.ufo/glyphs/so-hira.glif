@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="so-hira" format="2">
+  <advance width="1000"/>
+  <unicode hex="305D"/>
+  <outline>
+    <contour>
+      <point x="783" y="-48" type="curve" smooth="yes"/>
+      <point x="845" y="-39" type="line"/>
+      <point x="844" y="109" type="line"/>
+      <point x="778" y="98" type="line" smooth="yes"/>
+      <point x="611" y="70"/>
+      <point x="518" y="93"/>
+      <point x="518" y="163" type="curve" smooth="yes"/>
+      <point x="518" y="247"/>
+      <point x="655" y="319"/>
+      <point x="851" y="336" type="curve" smooth="yes"/>
+      <point x="896" y="340" type="line"/>
+      <point x="887" y="394" type="line"/>
+      <point x="840" y="390" type="line" smooth="yes"/>
+      <point x="532" y="364"/>
+      <point x="360" y="275"/>
+      <point x="360" y="126" type="curve" smooth="yes"/>
+      <point x="360" y="-18"/>
+      <point x="523" y="-86"/>
+    </contour>
+    <contour>
+      <point x="91" y="262" type="line"/>
+      <point x="69" y="267" type="line"/>
+      <point x="921" y="342" type="line"/>
+      <point x="910" y="488" type="line"/>
+      <point x="62" y="413" type="line"/>
+      <point x="76" y="446" type="line"/>
+    </contour>
+    <contour>
+      <point x="286" y="302" type="line"/>
+      <point x="763" y="606" type="line"/>
+      <point x="705" y="725" type="line"/>
+      <point x="184" y="380" type="line"/>
+    </contour>
+    <contour>
+      <point x="181" y="606" type="line"/>
+      <point x="763" y="606" type="line"/>
+      <point x="763" y="752" type="line"/>
+      <point x="181" y="752" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

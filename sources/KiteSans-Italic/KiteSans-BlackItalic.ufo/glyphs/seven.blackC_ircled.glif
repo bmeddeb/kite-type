@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.blackCircled" format="2">
+  <advance width="807"/>
+  <unicode hex="277C"/>
+  <note>
+uni277C
+</note>
+  <outline>
+    <contour>
+      <point x="290" y="159" type="line"/>
+      <point x="310" y="267"/>
+      <point x="375" y="367"/>
+      <point x="456" y="447" type="curve"/>
+      <point x="289" y="447" type="line"/>
+      <point x="310" y="547" type="line"/>
+      <point x="596" y="547" type="line"/>
+      <point x="576" y="453" type="line"/>
+      <point x="480" y="364"/>
+      <point x="436" y="284"/>
+      <point x="410" y="159" type="curve"/>
+    </contour>
+    <component base="blackCircled"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numero" format="2">
+  <advance width="1154"/>
+  <unicode hex="2116"/>
+  <anchor x="314" y="0" name="bottom"/>
+  <anchor x="477" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="695" y="0" type="line"/>
+      <point x="975" y="0" type="line"/>
+      <point x="991" y="74" type="line"/>
+      <point x="711" y="74" type="line"/>
+    </contour>
+    <component base="N"/>
+    <component base="ordmasculine" xOffset="633" yOffset="-210"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>N</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>N</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>N</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CCP</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

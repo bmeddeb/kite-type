@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ustraightstroke-cy" format="2">
+  <advance width="576"/>
+  <unicode hex="04B0"/>
+  <anchor x="288" y="0" name="bottom"/>
+  <anchor x="288" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="68" y="239" type="line"/>
+      <point x="508" y="239" type="line"/>
+      <point x="508" y="313" type="line"/>
+      <point x="68" y="313" type="line"/>
+    </contour>
+    <component base="Y"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>Ustraight-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>Ustraight-cy</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

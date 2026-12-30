@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aring.ss02" format="2">
+  <advance width="570"/>
+  <anchor x="269" y="0" name="bottom"/>
+  <anchor x="485" y="0" name="ogonek"/>
+  <anchor x="273" y="530" name="top"/>
+  <outline>
+    <component base="a.ss02"/>
+    <component base="ringcomb" xOffset="151"/>
+  </outline>
+</glyph>

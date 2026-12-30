@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iogonek" format="2">
+  <advance width="244"/>
+  <unicode hex="012F"/>
+  <anchor x="66" y="0" name="bottom"/>
+  <anchor x="108" y="0" name="ogonek"/>
+  <anchor x="178" y="530" name="top"/>
+  <outline>
+    <component base="idotless"/>
+    <component base="dotaccentcomb" xOffset="33"/>
+    <component base="ogonekcomb" xOffset="-25"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>anchor</key>
+          <string>ogonek</string>
+          <key>index</key>
+          <integer>2</integer>
+          <key>name</key>
+          <string>ogonekcomb</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dje-cy" format="2">
+  <advance width="569"/>
+  <unicode hex="0452"/>
+  <anchor x="235" y="616" name="_center"/>
+  <outline>
+    <contour>
+      <point x="25" y="0" type="line"/>
+      <point x="109" y="0" type="line"/>
+      <point x="176" y="316" type="line" smooth="yes"/>
+      <point x="197" y="413"/>
+      <point x="264" y="468"/>
+      <point x="340" y="468" type="curve" smooth="yes"/>
+      <point x="397" y="468"/>
+      <point x="426" y="439"/>
+      <point x="426" y="390" type="curve" smooth="yes"/>
+      <point x="426" y="363"/>
+      <point x="422" y="340"/>
+      <point x="417" y="317" type="curve" smooth="yes"/>
+      <point x="343" y="-28" type="line" smooth="yes"/>
+      <point x="336" y="-62"/>
+      <point x="320" y="-76"/>
+      <point x="291" y="-76" type="curve" smooth="yes"/>
+      <point x="268" y="-76" type="line"/>
+      <point x="253" y="-150" type="line"/>
+      <point x="284" y="-150" type="line" smooth="yes"/>
+      <point x="365" y="-150"/>
+      <point x="407" y="-119"/>
+      <point x="426" y="-32" type="curve" smooth="yes"/>
+      <point x="498" y="306" type="line" smooth="yes"/>
+      <point x="504" y="332"/>
+      <point x="512" y="374"/>
+      <point x="512" y="406" type="curve" smooth="yes"/>
+      <point x="512" y="485"/>
+      <point x="466" y="542"/>
+      <point x="370" y="542" type="curve" smooth="yes"/>
+      <point x="304" y="542"/>
+      <point x="245" y="512"/>
+      <point x="204" y="452" type="curve"/>
+      <point x="259" y="710" type="line"/>
+      <point x="175" y="710" type="line"/>
+    </contour>
+    <component base="strokeshortcomb" xOffset="-83" yOffset="266"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>tshe-cy</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>n</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

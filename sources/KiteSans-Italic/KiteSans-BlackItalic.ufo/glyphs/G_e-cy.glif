@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ge-cy" format="2">
+  <advance width="569"/>
+  <unicode hex="0413"/>
+  <anchor x="228" y="0" name="bottom"/>
+  <anchor x="492" y="0" name="bottomright"/>
+  <anchor x="379" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="5" y="0" type="line"/>
+      <point x="201" y="0" type="line"/>
+      <point x="338" y="643" type="line"/>
+      <point x="229" y="553" type="line"/>
+      <point x="619" y="553" type="line"/>
+      <point x="652" y="710" type="line"/>
+      <point x="156" y="710" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>T</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

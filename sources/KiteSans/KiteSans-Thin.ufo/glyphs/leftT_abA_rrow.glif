@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="leftTabArrow" format="2">
+  <advance width="640"/>
+  <unicode hex="21E4"/>
+  <outline>
+    <contour>
+      <point x="280" y="233" type="line"/>
+      <point x="279" y="479" type="line"/>
+      <point x="125" y="356" type="line"/>
+    </contour>
+    <contour>
+      <point x="50" y="159" type="line"/>
+      <point x="80" y="159" type="line"/>
+      <point x="80" y="549" type="line"/>
+      <point x="50" y="549" type="line"/>
+    </contour>
+    <contour>
+      <point x="161" y="339" type="line"/>
+      <point x="590" y="339" type="line"/>
+      <point x="590" y="371" type="line"/>
+      <point x="161" y="371" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+    </dict>
+  </lib>
+</glyph>

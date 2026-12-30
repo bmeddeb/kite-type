@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="braceleft" format="2">
+  <advance width="369"/>
+  <unicode hex="007B"/>
+  <outline>
+    <contour>
+      <point x="254" y="-113" type="curve" smooth="yes"/>
+      <point x="268" y="-113" type="line"/>
+      <point x="275" y="-83" type="line"/>
+      <point x="183" y="-83"/>
+      <point x="152" y="-62"/>
+      <point x="152" y="5" type="curve" smooth="yes"/>
+      <point x="152" y="74"/>
+      <point x="185" y="142"/>
+      <point x="186" y="212" type="curve" smooth="yes"/>
+      <point x="186" y="277"/>
+      <point x="157" y="312"/>
+      <point x="110" y="317" type="curve"/>
+      <point x="110" y="318" type="line"/>
+      <point x="172" y="325"/>
+      <point x="224" y="366"/>
+      <point x="250" y="488" type="curve" smooth="yes"/>
+      <point x="270" y="580" type="line" smooth="yes"/>
+      <point x="292" y="682"/>
+      <point x="333" y="720"/>
+      <point x="445" y="720" type="curve"/>
+      <point x="452" y="750" type="line"/>
+      <point x="438" y="750" type="line" smooth="yes"/>
+      <point x="307" y="750"/>
+      <point x="263" y="700"/>
+      <point x="238" y="582" type="curve" smooth="yes"/>
+      <point x="218" y="488" type="line" smooth="yes"/>
+      <point x="193" y="369"/>
+      <point x="141" y="334"/>
+      <point x="75" y="334" type="curve"/>
+      <point x="69" y="303" type="line"/>
+      <point x="125" y="303"/>
+      <point x="154" y="273"/>
+      <point x="154" y="208" type="curve" smooth="yes"/>
+      <point x="154" y="148"/>
+      <point x="120" y="75"/>
+      <point x="120" y="1" type="curve" smooth="yes"/>
+      <point x="120" y="-84"/>
+      <point x="175" y="-113"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=20</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

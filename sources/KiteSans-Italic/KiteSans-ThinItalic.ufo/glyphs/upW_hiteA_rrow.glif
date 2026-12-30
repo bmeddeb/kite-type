@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upWhiteArrow" format="2">
+  <advance width="678"/>
+  <unicode hex="21E7"/>
+  <outline>
+    <contour>
+      <point x="133" y="0" type="line"/>
+      <point x="433" y="0" type="line"/>
+      <point x="518" y="402" type="line"/>
+      <point x="683" y="402" type="line"/>
+      <point x="435" y="717" type="line"/>
+      <point x="53" y="402" type="line"/>
+      <point x="218" y="402" type="line"/>
+    </contour>
+    <contour>
+      <point x="172" y="32" type="line"/>
+      <point x="257" y="432" type="line"/>
+      <point x="134" y="432" type="line"/>
+      <point x="426" y="673" type="line"/>
+      <point x="616" y="432" type="line"/>
+      <point x="493" y="432" type="line"/>
+      <point x="408" y="32" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>A</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>A</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

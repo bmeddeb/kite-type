@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ordmasculine" format="2">
+  <advance width="375"/>
+  <unicode hex="00BA"/>
+  <outline>
+    <contour>
+      <point x="212" y="376" type="curve" smooth="yes"/>
+      <point x="320" y="376"/>
+      <point x="400" y="465"/>
+      <point x="400" y="605" type="curve" smooth="yes"/>
+      <point x="400" y="682"/>
+      <point x="358" y="726"/>
+      <point x="286" y="726" type="curve" smooth="yes"/>
+      <point x="178" y="726"/>
+      <point x="97" y="636"/>
+      <point x="97" y="496" type="curve" smooth="yes"/>
+      <point x="97" y="420"/>
+      <point x="139" y="376"/>
+    </contour>
+    <contour>
+      <point x="217" y="401" type="curve" smooth="yes"/>
+      <point x="158" y="401"/>
+      <point x="125" y="437"/>
+      <point x="125" y="501" type="curve" smooth="yes"/>
+      <point x="125" y="621"/>
+      <point x="193" y="701"/>
+      <point x="281" y="701" type="curve" smooth="yes"/>
+      <point x="339" y="701"/>
+      <point x="372" y="665"/>
+      <point x="372" y="601" type="curve" smooth="yes"/>
+      <point x="372" y="481"/>
+      <point x="305" y="401"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=40</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=40</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

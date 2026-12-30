@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upWhiteTriangle" format="2">
+  <advance width="600"/>
+  <unicode hex="25B3"/>
+  <note>
+uni25B3
+</note>
+  <outline>
+    <contour>
+      <point x="8" y="98" type="line"/>
+      <point x="591" y="98" type="line"/>
+      <point x="299" y="603" type="line"/>
+    </contour>
+    <contour>
+      <point x="59" y="128" type="line"/>
+      <point x="299" y="543" type="line"/>
+      <point x="539" y="128" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>assembly</key>
+      <string>NPUSHB[ ]	/* 25 values pushed */
+2 1 1 74 0 1 0 0 1 87 0 1 1 0 95 0 0 1 0 79 19 16 2 6 24 
+CALL[ ]	/* CallFunction */</string>
+    </dict>
+  </lib>
+</glyph>

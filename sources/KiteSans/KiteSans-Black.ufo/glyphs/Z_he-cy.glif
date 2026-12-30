@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zhe-cy" format="2">
+  <advance width="1089"/>
+  <unicode hex="0416"/>
+  <anchor x="544" y="0" name="bottom"/>
+  <anchor x="1079" y="0" name="bottomright"/>
+  <anchor x="544" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="855" y="0" type="line"/>
+      <point x="1079" y="0" type="line"/>
+      <point x="823" y="355" type="line"/>
+      <point x="1069" y="710" type="line"/>
+      <point x="845" y="710" type="line"/>
+      <point x="615" y="355" type="line"/>
+    </contour>
+    <contour>
+      <point x="10" y="0" type="line"/>
+      <point x="234" y="0" type="line"/>
+      <point x="474" y="355" type="line"/>
+      <point x="244" y="710" type="line"/>
+      <point x="20" y="710" type="line"/>
+      <point x="266" y="355" type="line"/>
+    </contour>
+    <contour>
+      <point x="446" y="0" type="line"/>
+      <point x="643" y="0" type="line"/>
+      <point x="643" y="710" type="line"/>
+      <point x="446" y="710" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>X</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>X</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gstroke" format="2">
+  <advance width="599"/>
+  <unicode hex="01E5"/>
+  <anchor x="272" y="-150" name="bottom"/>
+  <anchor x="271" y="530" name="top"/>
+  <outline>
+    <contour>
+      <point x="234" y="266" type="line"/>
+      <point x="554" y="266" type="line"/>
+      <point x="554" y="294" type="line"/>
+      <point x="234" y="294" type="line"/>
+    </contour>
+    <component base="g"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>g</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=g-40</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

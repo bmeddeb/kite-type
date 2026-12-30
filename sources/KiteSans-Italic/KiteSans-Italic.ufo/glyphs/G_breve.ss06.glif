@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gbreve.ss06" format="2">
+  <advance width="670"/>
+  <anchor x="292" y="0" name="bottom"/>
+  <anchor x="440" y="710" name="top"/>
+  <outline>
+    <component base="G.ss06"/>
+    <component base="brevecomb" xOffset="200" yOffset="180"/>
+  </outline>
+</glyph>

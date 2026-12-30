@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sevensuperior" format="2">
+  <advance width="286"/>
+  <unicode hex="2077"/>
+  <outline>
+    <contour>
+      <point x="106" y="323" type="curve"/>
+      <point x="138" y="323" type="line"/>
+      <point x="138" y="445"/>
+      <point x="194" y="582"/>
+      <point x="266" y="682" type="curve"/>
+      <point x="266" y="710" type="line"/>
+      <point x="20" y="710" type="line"/>
+      <point x="20" y="682" type="line"/>
+      <point x="239" y="682" type="line"/>
+      <point x="165" y="580"/>
+      <point x="106" y="442"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=20</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=20</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

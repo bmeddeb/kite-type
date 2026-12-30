@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uhorn" format="2">
+  <advance width="689"/>
+  <unicode hex="01AF"/>
+  <anchor x="345" y="0" name="bottom"/>
+  <anchor x="457" y="3" name="ogonek"/>
+  <anchor x="345" y="710" name="top"/>
+  <anchor x="532" y="710" name="topright"/>
+  <outline>
+    <component base="U"/>
+    <component base="horncomb" xOffset="488" yOffset="180"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>U</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=U-80</string>
+      <key>com.schriftgestaltung.Glyphs.layer.rightMetricsKey</key>
+      <string>=U-80</string>
+    </dict>
+  </lib>
+</glyph>

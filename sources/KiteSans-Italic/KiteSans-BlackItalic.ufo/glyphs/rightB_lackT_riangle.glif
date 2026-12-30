@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightBlackTriangle" format="2">
+  <advance width="870"/>
+  <unicode hex="25B6"/>
+  <note>
+uni25B6
+</note>
+  <outline>
+    <contour>
+      <point x="136" y="-1" type="line"/>
+      <point x="846" y="356" type="line"/>
+      <point x="136" y="712" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
+      <string>upBlackTriangle</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

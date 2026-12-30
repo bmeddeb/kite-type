@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less.alt" format="2">
+  <advance width="600"/>
+  <guideline x="0" y="359" angle="270"/>
+  <guideline x="265" y="431" angle="270"/>
+  <outline>
+    <contour>
+      <point x="378" y="-114" type="line"/>
+      <point x="412" y="-114" type="line"/>
+      <point x="229" y="354" type="line"/>
+      <point x="412" y="821" type="line"/>
+      <point x="378" y="821" type="line"/>
+      <point x="195" y="354" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb_hookabovecomb" format="2">
+  <anchor x="174" y="510" name="_top"/>
+  <anchor x="169.96" y="825.4" name="top"/>
+  <outline>
+    <component base="brevecomb" yOffset="-20"/>
+    <component base="hookabovecomb" xScale="0.98" yScale="0.98" xOffset="70" yOffset="110"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>348</integer>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+    </dict>
+  </lib>
+</glyph>

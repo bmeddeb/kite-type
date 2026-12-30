@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Endescender-cy" format="2">
+  <advance width="734"/>
+  <unicode hex="04A2"/>
+  <anchor x="338" y="0" name="bottom"/>
+  <anchor x="338" y="560" name="center"/>
+  <anchor x="338" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="626" y="-150" type="line"/>
+      <point x="658" y="-150" type="line"/>
+      <point x="658" y="30" type="line"/>
+      <point x="573" y="30" type="line"/>
+      <point x="573" y="0" type="line"/>
+      <point x="626" y="0" type="line"/>
+    </contour>
+    <component base="H"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=H-20</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

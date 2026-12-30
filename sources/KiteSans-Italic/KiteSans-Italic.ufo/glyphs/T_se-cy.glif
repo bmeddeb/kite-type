@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tse-cy" format="2">
+  <advance width="751"/>
+  <unicode hex="0426"/>
+  <anchor x="187.0" y="710.0" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="524" y="-150" type="line"/>
+      <point x="610" y="-150" type="line"/>
+      <point x="660" y="84" type="line"/>
+      <point x="516" y="84" type="line"/>
+      <point x="498" y="0" type="line"/>
+      <point x="556" y="0" type="line"/>
+    </contour>
+    <component base="Pe-cy" xScale="-1.0" yScale="-1.0" xOffset="743.0" yOffset="710.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>Pe-cy</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>H</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>De-cy</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

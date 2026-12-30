@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="x" format="2">
+  <advance width="637"/>
+  <unicode hex="0078"/>
+  <anchor x="260" y="0" name="bottom"/>
+  <anchor x="374" y="540" name="top"/>
+  <outline>
+    <contour>
+      <point x="352" y="0" type="line"/>
+      <point x="550" y="0" type="line"/>
+      <point x="414" y="286" type="line"/>
+      <point x="353" y="371" type="line"/>
+      <point x="285" y="540" type="line"/>
+      <point x="87" y="540" type="line"/>
+      <point x="217" y="258" type="line"/>
+      <point x="281" y="176" type="line"/>
+    </contour>
+    <contour>
+      <point x="-25" y="0" type="line"/>
+      <point x="181" y="0" type="line"/>
+      <point x="313" y="172" type="line"/>
+      <point x="221" y="284" type="line"/>
+    </contour>
+    <contour>
+      <point x="413" y="260" type="line"/>
+      <point x="657" y="540" type="line"/>
+      <point x="451" y="540" type="line"/>
+      <point x="325" y="374" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=v+10</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=v+10</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

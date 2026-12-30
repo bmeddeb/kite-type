@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="whiteCircle" format="2">
+  <advance width="844"/>
+  <unicode hex="25CB"/>
+  <outline>
+    <contour>
+      <point x="422" y="-12" type="curve" smooth="yes"/>
+      <point x="635" y="-12"/>
+      <point x="799" y="143"/>
+      <point x="799" y="356" type="curve" smooth="yes"/>
+      <point x="799" y="571"/>
+      <point x="635" y="726"/>
+      <point x="422" y="726" type="curve" smooth="yes"/>
+      <point x="209" y="726"/>
+      <point x="45" y="571"/>
+      <point x="45" y="356" type="curve" smooth="yes"/>
+      <point x="45" y="143"/>
+      <point x="209" y="-12"/>
+    </contour>
+    <contour>
+      <point x="422" y="59" type="curve" smooth="yes"/>
+      <point x="250" y="59"/>
+      <point x="118" y="184"/>
+      <point x="118" y="356" type="curve" smooth="yes"/>
+      <point x="118" y="530"/>
+      <point x="250" y="655"/>
+      <point x="422" y="655" type="curve" smooth="yes"/>
+      <point x="594" y="655"/>
+      <point x="726" y="530"/>
+      <point x="726" y="356" type="curve" smooth="yes"/>
+      <point x="726" y="184"/>
+      <point x="594" y="59"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mu" format="2">
+  <advance width="576"/>
+  <unicode hex="03BC"/>
+  <unicode hex="00B5"/>
+  <anchor x="228" y="0" name="bottom"/>
+  <anchor x="439" y="0" name="ogonek"/>
+  <anchor x="341" y="530" name="top"/>
+  <anchor x="468" y="530" name="topright"/>
+  <outline>
+    <contour>
+      <point x="-8" y="-150" type="line"/>
+      <point x="76" y="-150" type="line"/>
+      <point x="119" y="51" type="line"/>
+      <point x="73" y="231" type="line"/>
+    </contour>
+    <component base="u"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>n</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>n</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

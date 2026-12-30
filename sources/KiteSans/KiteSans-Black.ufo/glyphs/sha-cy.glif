@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sha-cy" format="2">
+  <advance width="918"/>
+  <unicode hex="0448"/>
+  <anchor x="459" y="0" name="bottom"/>
+  <anchor x="459" y="540" name="top"/>
+  <outline>
+    <contour>
+      <point x="56" y="0" type="line"/>
+      <point x="862" y="0" type="line"/>
+      <point x="862" y="540" type="line"/>
+      <point x="668" y="540" type="line"/>
+      <point x="668" y="50" type="line"/>
+      <point x="758" y="140" type="line"/>
+      <point x="556" y="140" type="line"/>
+      <point x="556" y="540" type="line"/>
+      <point x="362" y="540" type="line"/>
+      <point x="362" y="140" type="line"/>
+      <point x="160" y="140" type="line"/>
+      <point x="250" y="50" type="line"/>
+      <point x="250" y="540" type="line"/>
+      <point x="56" y="540" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>n</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>u</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

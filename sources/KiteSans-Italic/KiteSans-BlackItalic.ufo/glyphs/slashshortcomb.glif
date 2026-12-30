@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slashshortcomb" format="2">
+  <unicode hex="0337"/>
+  <anchor x="252" y="397" name="_center"/>
+  <outline>
+    <contour>
+      <point x="44" y="289" type="line"/>
+      <point x="223" y="347" type="line"/>
+      <point x="249" y="343" type="line"/>
+      <point x="415" y="395" type="line"/>
+      <point x="441" y="517" type="line"/>
+      <point x="252" y="457" type="line"/>
+      <point x="232" y="463" type="line"/>
+      <point x="70" y="411" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=40</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=40</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>428</integer>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

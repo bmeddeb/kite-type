@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="braceleft.alt" format="2">
+  <advance width="387"/>
+  <outline>
+    <contour>
+      <point x="169" y="293" type="line"/>
+      <point x="201" y="293" type="line"/>
+      <point x="201" y="796" type="line"/>
+      <point x="450" y="796" type="line"/>
+      <point x="450" y="826" type="line"/>
+      <point x="169" y="826" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>o</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>o</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

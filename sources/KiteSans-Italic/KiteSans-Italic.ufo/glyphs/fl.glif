@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fl" format="2">
+  <advance width="656"/>
+  <unicode hex="FB02"/>
+  <anchor x="144" y="0" name="bottom_1"/>
+  <anchor x="294" y="710" name="top_1"/>
+  <anchor x="482" y="0" name="bottom_2"/>
+  <anchor x="526" y="405" name="center_2"/>
+  <anchor x="581" y="670" name="top_2"/>
+  <anchor x="623" y="530" name="topright_2"/>
+  <anchor x="320" y="0" name="caret_1"/>
+  <outline>
+    <component base="f"/>
+    <component base="l" xOffset="372"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>f</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>l</string>
+    </dict>
+  </lib>
+</glyph>

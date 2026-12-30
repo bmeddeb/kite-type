@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni51FA" format="2">
+  <advance width="1000"/>
+  <unicode hex="51FA"/>
+  <guideline x="178" y="816" angle="0"/>
+  <guideline x="279" y="-59" angle="0"/>
+  <guideline x="279" y="-132" angle="0"/>
+  <guideline x="178" y="751" angle="0"/>
+  <guideline x="-18" y="512" angle="0"/>
+  <outline>
+    <contour>
+      <point x="105" y="-132" type="line"/>
+      <point x="187" y="-132" type="line"/>
+      <point x="187" y="305" type="line"/>
+      <point x="105" y="305" type="line"/>
+    </contour>
+    <contour>
+      <point x="459" y="-59" type="line"/>
+      <point x="541" y="-59" type="line"/>
+      <point x="541" y="816" type="line"/>
+      <point x="459" y="816" type="line"/>
+    </contour>
+    <contour>
+      <point x="105" y="-59" type="line"/>
+      <point x="895" y="-59" type="line"/>
+      <point x="895" y="21" type="line"/>
+      <point x="105" y="21" type="line"/>
+    </contour>
+    <contour>
+      <point x="147" y="418" type="line"/>
+      <point x="229" y="418" type="line"/>
+      <point x="229" y="751" type="line"/>
+      <point x="147" y="751" type="line"/>
+    </contour>
+    <contour>
+      <point x="813" y="-132" type="line"/>
+      <point x="895" y="-132" type="line"/>
+      <point x="895" y="305" type="line"/>
+      <point x="813" y="305" type="line"/>
+    </contour>
+    <contour>
+      <point x="189" y="418" type="line"/>
+      <point x="811" y="418" type="line"/>
+      <point x="811" y="498" type="line"/>
+      <point x="189" y="498" type="line"/>
+    </contour>
+    <contour>
+      <point x="771" y="418" type="line"/>
+      <point x="853" y="418" type="line"/>
+      <point x="853" y="751" type="line"/>
+      <point x="771" y="751" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+    </dict>
+  </lib>
+</glyph>

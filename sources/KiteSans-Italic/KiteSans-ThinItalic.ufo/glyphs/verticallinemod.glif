@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="verticallinemod" format="2">
+  <advance width="140"/>
+  <unicode hex="02C8"/>
+  <outline>
+    <contour>
+      <point x="57" y="487" type="line"/>
+      <point x="83" y="487" type="line"/>
+      <point x="89" y="640" type="line"/>
+      <point x="89" y="710" type="line"/>
+      <point x="51" y="710" type="line"/>
+      <point x="51" y="640" type="line"/>
+    </contour>
+  </outline>
+</glyph>

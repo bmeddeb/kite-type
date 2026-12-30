@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uhornacute" format="2">
+  <advance width="691"/>
+  <unicode hex="1EE8"/>
+  <anchor x="290" y="0" name="bottom"/>
+  <anchor x="406" y="2" name="ogonek"/>
+  <anchor x="441" y="710" name="top"/>
+  <anchor x="628" y="710" name="topright"/>
+  <outline>
+    <component base="Uhorn"/>
+    <component base="acutecomb" xOffset="303" yOffset="180"/>
+  </outline>
+</glyph>

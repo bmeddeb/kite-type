@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotedbl" format="2">
+  <advance width="336"/>
+  <unicode hex="0022"/>
+  <outline>
+    <contour>
+      <point x="98" y="444" type="line"/>
+      <point x="160" y="444" type="line"/>
+      <point x="223" y="710" type="line"/>
+      <point x="135" y="710" type="line"/>
+      <point x="118" y="630" type="line"/>
+    </contour>
+    <contour>
+      <point x="252" y="444" type="line"/>
+      <point x="314" y="444" type="line"/>
+      <point x="374" y="630" type="line"/>
+      <point x="391" y="710" type="line"/>
+      <point x="303" y="710" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>quotesingle</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>quotesingle</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

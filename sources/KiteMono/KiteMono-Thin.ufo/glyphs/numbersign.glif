@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numbersign" format="2">
+  <advance width="600"/>
+  <unicode hex="0023"/>
+  <guideline x="185" y="513" angle="0"/>
+  <guideline x="138" y="267" angle="0"/>
+  <guideline x="185" y="513" angle="270"/>
+  <guideline x="138" y="267" angle="270"/>
+  <guideline x="245" y="447" angle="270"/>
+  <outline>
+    <contour>
+      <point x="316" y="0" type="line"/>
+      <point x="348" y="0" type="line"/>
+      <point x="480" y="710" type="line"/>
+      <point x="448" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="50" y="216" type="line"/>
+      <point x="502" y="216" type="line"/>
+      <point x="510" y="246" type="line"/>
+      <point x="58" y="246" type="line"/>
+    </contour>
+    <contour>
+      <point x="120" y="0" type="line"/>
+      <point x="152" y="0" type="line"/>
+      <point x="284" y="710" type="line"/>
+      <point x="252" y="710" type="line"/>
+    </contour>
+    <contour>
+      <point x="90" y="461" type="line"/>
+      <point x="542" y="461" type="line"/>
+      <point x="550" y="491" type="line"/>
+      <point x="98" y="491" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

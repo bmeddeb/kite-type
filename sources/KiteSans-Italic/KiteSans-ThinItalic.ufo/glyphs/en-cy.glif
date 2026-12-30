@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="en-cy" format="2">
+  <advance width="551"/>
+  <unicode hex="043D"/>
+  <anchor x="475" y="0" name="bottomright"/>
+  <outline>
+    <contour>
+      <point x="29" y="0" type="line"/>
+      <point x="59" y="0" type="line"/>
+      <point x="172" y="530" type="line"/>
+      <point x="142" y="530" type="line"/>
+    </contour>
+    <contour>
+      <point x="379" y="0" type="line"/>
+      <point x="409" y="0" type="line"/>
+      <point x="522" y="530" type="line"/>
+      <point x="492" y="530" type="line"/>
+    </contour>
+    <contour>
+      <point x="99" y="280" type="line"/>
+      <point x="459" y="280" type="line"/>
+      <point x="464" y="308" type="line"/>
+      <point x="104" y="308" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>n</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>n</string>
+      <key>public.markColor</key>
+      <string>0.04,0.57,0.04,1</string>
+    </dict>
+  </lib>
+</glyph>

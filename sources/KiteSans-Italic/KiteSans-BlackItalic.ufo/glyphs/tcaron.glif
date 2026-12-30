@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcaron" format="2">
+  <advance width="447"/>
+  <unicode hex="0165"/>
+  <anchor x="222" y="0" name="bottom"/>
+  <anchor x="239" y="278" name="center"/>
+  <anchor x="298" y="540" name="top"/>
+  <anchor x="515" y="540" name="topright"/>
+  <outline>
+    <contour>
+      <point x="422" y="562" type="line"/>
+      <point x="538" y="562" type="line"/>
+      <point x="594" y="819" type="line"/>
+      <point x="450" y="819" type="line"/>
+    </contour>
+    <component base="t"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>t</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>t</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=lcaron+10</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

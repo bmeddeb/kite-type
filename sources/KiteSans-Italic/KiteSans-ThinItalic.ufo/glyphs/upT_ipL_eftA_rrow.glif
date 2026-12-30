@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upTipLeftArrow" format="2">
+  <advance width="642"/>
+  <unicode hex="21B0"/>
+  <outline>
+    <contour>
+      <point x="506" y="0" type="line"/>
+      <point x="536" y="0" type="line"/>
+      <point x="633" y="460" type="line"/>
+      <point x="171" y="460" type="line"/>
+      <point x="165" y="430" type="line"/>
+      <point x="597" y="430" type="line"/>
+    </contour>
+    <contour>
+      <point x="217" y="322" type="line"/>
+      <point x="268" y="568" type="line"/>
+      <point x="88" y="445" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

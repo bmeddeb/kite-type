@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eight" format="2">
+  <advance width="694"/>
+  <unicode hex="0038"/>
+  <outline>
+    <contour>
+      <point x="282" y="-16" type="curve" smooth="yes"/>
+      <point x="495" y="-16"/>
+      <point x="644" y="59"/>
+      <point x="644" y="232" type="curve" smooth="yes"/>
+      <point x="644" y="318"/>
+      <point x="583" y="375"/>
+      <point x="484" y="390" type="curve"/>
+      <point x="478" y="369" type="line"/>
+      <point x="590" y="387"/>
+      <point x="671" y="438"/>
+      <point x="671" y="548" type="curve" smooth="yes"/>
+      <point x="671" y="661"/>
+      <point x="597" y="726"/>
+      <point x="429" y="726" type="curve" smooth="yes"/>
+      <point x="230" y="726"/>
+      <point x="114" y="649"/>
+      <point x="114" y="500" type="curve" smooth="yes"/>
+      <point x="114" y="427"/>
+      <point x="162" y="382"/>
+      <point x="246" y="369" type="curve"/>
+      <point x="248" y="390" type="line"/>
+      <point x="117" y="373"/>
+      <point x="19" y="294"/>
+      <point x="19" y="164" type="curve" smooth="yes"/>
+      <point x="19" y="40"/>
+      <point x="126" y="-16"/>
+    </contour>
+    <contour>
+      <point x="310" y="142" type="curve" smooth="yes"/>
+      <point x="254" y="142"/>
+      <point x="219" y="159"/>
+      <point x="219" y="214" type="curve" smooth="yes"/>
+      <point x="219" y="276"/>
+      <point x="269" y="316"/>
+      <point x="351" y="316" type="curve" smooth="yes"/>
+      <point x="417" y="316"/>
+      <point x="444" y="288"/>
+      <point x="444" y="242" type="curve" smooth="yes"/>
+      <point x="444" y="172"/>
+      <point x="378" y="142"/>
+    </contour>
+    <contour>
+      <point x="374" y="440" type="curve" smooth="yes"/>
+      <point x="334" y="440"/>
+      <point x="314" y="454"/>
+      <point x="314" y="494" type="curve" smooth="yes"/>
+      <point x="314" y="538"/>
+      <point x="339" y="570"/>
+      <point x="408" y="570" type="curve" smooth="yes"/>
+      <point x="446" y="570"/>
+      <point x="471" y="554"/>
+      <point x="471" y="514" type="curve" smooth="yes"/>
+      <point x="471" y="470"/>
+      <point x="436" y="440"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=zero-4</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=zero-4</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

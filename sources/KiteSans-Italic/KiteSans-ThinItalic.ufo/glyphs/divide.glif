@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divide" format="2">
+  <advance width="521"/>
+  <unicode hex="00F7"/>
+  <guideline x="303" y="524" angle="0"/>
+  <guideline x="303" y="33" angle="0"/>
+  <outline>
+    <contour>
+      <point x="218" y="68" type="curve" smooth="yes"/>
+      <point x="242" y="68"/>
+      <point x="261" y="86"/>
+      <point x="261" y="110" type="curve" smooth="yes"/>
+      <point x="261" y="126"/>
+      <point x="250" y="136"/>
+      <point x="233" y="136" type="curve" smooth="yes"/>
+      <point x="209" y="136"/>
+      <point x="190" y="118"/>
+      <point x="190" y="94" type="curve" smooth="yes"/>
+      <point x="190" y="79"/>
+      <point x="201" y="68"/>
+    </contour>
+    <contour>
+      <point x="39" y="260" type="line"/>
+      <point x="479" y="260" type="line"/>
+      <point x="486" y="290" type="line"/>
+      <point x="46" y="290" type="line"/>
+    </contour>
+    <contour>
+      <point x="291" y="410" type="curve" smooth="yes"/>
+      <point x="315" y="410"/>
+      <point x="334" y="428"/>
+      <point x="334" y="452" type="curve" smooth="yes"/>
+      <point x="334" y="468"/>
+      <point x="323" y="478"/>
+      <point x="306" y="478" type="curve" smooth="yes"/>
+      <point x="282" y="478"/>
+      <point x="263" y="460"/>
+      <point x="263" y="436" type="curve" smooth="yes"/>
+      <point x="263" y="421"/>
+      <point x="274" y="410"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>plus</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>plus</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

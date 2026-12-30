@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bracketright" format="2">
+  <advance width="253"/>
+  <unicode hex="005D"/>
+  <outline>
+    <contour>
+      <point x="-59" y="-110" type="line"/>
+      <point x="113" y="-110" type="line"/>
+      <point x="295" y="750" type="line"/>
+      <point x="123" y="750" type="line"/>
+      <point x="117" y="722" type="line"/>
+      <point x="257" y="722" type="line"/>
+      <point x="87" y="-82" type="line"/>
+      <point x="-53" y="-82" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=20</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=60</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

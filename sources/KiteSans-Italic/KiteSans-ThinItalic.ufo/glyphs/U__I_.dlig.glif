@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="U_I.dlig" format="2">
+  <advance width="957"/>
+  <anchor x="190" y="0" name="bottom_1"/>
+  <anchor x="192" y="10" name="ogonek_1"/>
+  <anchor x="341" y="710" name="top_1"/>
+  <anchor x="1058" y="710" name="topright_1"/>
+  <anchor x="681" y="0" name="bottom_2"/>
+  <anchor x="683" y="10" name="ogonek_2"/>
+  <anchor x="832" y="710" name="top_2"/>
+  <anchor x="491.5" y="0" name="caret_1"/>
+  <anchor x="1058" y="710" name="topright_2"/>
+  <outline>
+    <component base="U"/>
+    <component base="I" xOffset="660.5808825427572"/>
+  </outline>
+</glyph>

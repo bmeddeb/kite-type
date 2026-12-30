@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hyphen_greater.liga" format="2">
+  <advance width="1200"/>
+  <guideline x="-110" y="371" angle="0"/>
+  <outline>
+    <contour>
+      <point x="733" y="41" type="line"/>
+      <point x="776" y="41" type="line"/>
+      <point x="1157" y="355" type="line"/>
+      <point x="911" y="669" type="line"/>
+      <point x="868" y="669" type="line"/>
+      <point x="1114" y="360" type="line"/>
+    </contour>
+    <contour>
+      <point x="78" y="340" type="line"/>
+      <point x="1118" y="340" type="line"/>
+      <point x="1124" y="370" type="line"/>
+      <point x="84" y="370" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohorndotbelow.ss08" format="2">
+  <advance width="628"/>
+  <anchor x="223" y="-160" name="bottom"/>
+  <anchor x="314" y="270" name="center"/>
+  <anchor x="326" y="540" name="top"/>
+  <anchor x="416" y="540" name="topright"/>
+  <outline>
+    <component base="ohorn"/>
+    <component base="dotbelowcomb" xOffset="204"/>
+  </outline>
+</glyph>

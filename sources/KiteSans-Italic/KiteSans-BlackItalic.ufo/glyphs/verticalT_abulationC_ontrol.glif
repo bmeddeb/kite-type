@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="verticalTabulationControl" format="2">
+  <advance width="600"/>
+  <unicode hex="240B"/>
+  <outline>
+    <contour>
+      <point x="146" y="300" type="line"/>
+      <point x="214" y="300" type="line"/>
+      <point x="315" y="630" type="line"/>
+      <point x="247" y="630" type="line"/>
+      <point x="158" y="326" type="line"/>
+      <point x="203" y="326" type="line"/>
+      <point x="113" y="630" type="line"/>
+      <point x="45" y="630" type="line"/>
+    </contour>
+    <contour>
+      <point x="395" y="71" type="line"/>
+      <point x="460" y="71" type="line"/>
+      <point x="460" y="337" type="line"/>
+      <point x="548" y="337" type="line"/>
+      <point x="548" y="401" type="line"/>
+      <point x="307" y="401" type="line"/>
+      <point x="307" y="337" type="line"/>
+      <point x="395" y="337" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>public.markColor</key>
+      <string>0.18,0.16,0.78,1</string>
+    </dict>
+  </lib>
+</glyph>

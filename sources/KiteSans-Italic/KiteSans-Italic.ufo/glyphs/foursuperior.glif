@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="foursuperior" format="2">
+  <advance width="330"/>
+  <unicode hex="2074"/>
+  <outline>
+    <contour>
+      <point x="202" y="323" type="line"/>
+      <point x="268" y="323" type="line"/>
+      <point x="287" y="413" type="line"/>
+      <point x="341" y="413" type="line"/>
+      <point x="353" y="471" type="line"/>
+      <point x="299" y="471" type="line"/>
+      <point x="350" y="710" type="line"/>
+      <point x="286" y="710" type="line"/>
+      <point x="52" y="464" type="line"/>
+      <point x="41" y="413" type="line"/>
+      <point x="221" y="413" type="line"/>
+    </contour>
+    <contour>
+      <point x="126" y="471" type="line"/>
+      <point x="264" y="612" type="line"/>
+      <point x="233" y="471" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=10</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=20</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

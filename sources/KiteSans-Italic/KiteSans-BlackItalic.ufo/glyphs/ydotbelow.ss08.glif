@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ydotbelow.ss08" format="2">
+  <advance width="602"/>
+  <anchor x="414" y="-152" name="bottom"/>
+  <anchor x="359" y="540" name="top"/>
+  <outline>
+    <component base="y"/>
+    <component base="dotbelowcomb.ss08" xOffset="395" yOffset="10"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>dotbelowcomb.ss08</string>
+        </dict>
+      </array>
+    </dict>
+  </lib>
+</glyph>

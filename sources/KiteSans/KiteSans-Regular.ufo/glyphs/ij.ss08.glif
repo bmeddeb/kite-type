@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ij.ss08" format="2">
+  <advance width="494"/>
+  <anchor x="364" y="-150" name="bottom"/>
+  <anchor x="164" y="0" name="ogonek"/>
+  <anchor x="372" y="530" name="top"/>
+  <outline>
+    <component base="idotless"/>
+    <component base="dotaccentcomb.ss08" xOffset="31"/>
+    <component base="jdotless" xOffset="234"/>
+    <component base="dotaccentcomb.ss08" xOffset="281"/>
+  </outline>
+</glyph>

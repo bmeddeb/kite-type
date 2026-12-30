@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ij" format="2">
+  <advance width="494"/>
+  <unicode hex="0133"/>
+  <anchor x="364" y="-150" name="bottom"/>
+  <anchor x="164" y="0" name="ogonek"/>
+  <anchor x="372" y="530" name="top"/>
+  <outline>
+    <component base="idotless"/>
+    <component base="dotaccentcomb" xOffset="34"/>
+    <component base="jdotless" xOffset="234"/>
+    <component base="dotaccentcomb" xOffset="284"/>
+  </outline>
+</glyph>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="G" format="2">
+  <advance width="600"/>
+  <unicode hex="0047"/>
+  <anchor x="306" y="0" name="bottom"/>
+  <anchor x="294" y="710" name="top"/>
+  <outline>
+    <contour>
+      <point x="540" y="232" type="curve"/>
+      <point x="540" y="330" type="line"/>
+      <point x="268" y="330" type="line"/>
+      <point x="268" y="302" type="line"/>
+      <point x="510" y="302" type="line"/>
+      <point x="510" y="236" type="line"/>
+      <point x="510" y="108"/>
+      <point x="423" y="16"/>
+      <point x="302" y="16" type="curve"/>
+      <point x="168" y="16"/>
+      <point x="82" y="147"/>
+      <point x="82" y="354" type="curve"/>
+      <point x="82" y="554"/>
+      <point x="172" y="694"/>
+      <point x="300" y="694" type="curve"/>
+      <point x="402" y="694"/>
+      <point x="464" y="636"/>
+      <point x="495" y="523" type="curve"/>
+      <point x="533" y="514" type="line"/>
+      <point x="499" y="653"/>
+      <point x="422" y="726"/>
+      <point x="300" y="726" type="curve"/>
+      <point x="150" y="726"/>
+      <point x="48" y="575"/>
+      <point x="48" y="354" type="curve"/>
+      <point x="48" y="125"/>
+      <point x="144" y="-16"/>
+      <point x="300" y="-16" type="curve"/>
+      <point x="439" y="-16"/>
+      <point x="540" y="88"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

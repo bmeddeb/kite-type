@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="three.blackCircled" format="2">
+  <advance width="600"/>
+  <unicode hex="2778"/>
+  <note>
+uni2778
+</note>
+  <outline>
+    <contour>
+      <point x="276" y="152" type="curve" smooth="yes"/>
+      <point x="189" y="152"/>
+      <point x="154" y="174"/>
+      <point x="154" y="261" type="curve"/>
+      <point x="218" y="264" type="line"/>
+      <point x="218" y="219"/>
+      <point x="232" y="210"/>
+      <point x="284" y="210" type="curve" smooth="yes"/>
+      <point x="344" y="210"/>
+      <point x="382" y="233"/>
+      <point x="382" y="283" type="curve" smooth="yes"/>
+      <point x="382" y="311"/>
+      <point x="362" y="335"/>
+      <point x="318" y="335" type="curve" smooth="yes"/>
+      <point x="281" y="335" type="line"/>
+      <point x="293" y="392" type="line"/>
+      <point x="330" y="392" type="line" smooth="yes"/>
+      <point x="368" y="392"/>
+      <point x="402" y="412"/>
+      <point x="402" y="453" type="curve" smooth="yes"/>
+      <point x="402" y="479"/>
+      <point x="386" y="496"/>
+      <point x="344" y="496" type="curve" smooth="yes"/>
+      <point x="290" y="496"/>
+      <point x="269" y="474"/>
+      <point x="260" y="447" type="curve"/>
+      <point x="196" y="451" type="line"/>
+      <point x="216" y="511"/>
+      <point x="257" y="555"/>
+      <point x="354" y="555" type="curve" smooth="yes"/>
+      <point x="436" y="555"/>
+      <point x="468" y="514"/>
+      <point x="468" y="463" type="curve" smooth="yes"/>
+      <point x="468" y="412"/>
+      <point x="442" y="377"/>
+      <point x="382" y="365" type="curve"/>
+      <point x="432" y="353"/>
+      <point x="448" y="325"/>
+      <point x="448" y="287" type="curve" smooth="yes"/>
+      <point x="448" y="201"/>
+      <point x="376" y="152"/>
+    </contour>
+    <component base="blackCircled"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>assembly</key>
+      <string>NPUSHB[ ]	/* 87 values pushed */
+48 1 4 5 1 76 0 0 0 8 6 0 8 105 0 6 0 5 4 6 5 105 0 7 0 2 3 7 2 103 0 4 0 3 9 4 3 105 11 1 9 1 1 9 89 11 1 9 9 1 97 10 1 1 9 1 81 16 16 0 0 16 54 16 53 43 41 39 38 37 35 31 29 28 26 23 21 19 18 0 15 0 14 38 12 6 23 
+CALL[ ]	/* CallFunction */</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+      <key>public.markColor</key>
+      <string>0.99,0.62,0.11,1</string>
+    </dict>
+  </lib>
+</glyph>

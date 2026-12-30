@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="product" format="2">
+  <advance width="594"/>
+  <unicode hex="220F"/>
+  <guideline x="298" y="502" angle="270"/>
+  <outline>
+    <contour>
+      <point x="153" y="-150" type="line"/>
+      <point x="185" y="-150" type="line"/>
+      <point x="185" y="680" type="line"/>
+      <point x="413" y="680" type="line"/>
+      <point x="413" y="-150" type="line"/>
+      <point x="445" y="-150" type="line"/>
+      <point x="445" y="680" type="line"/>
+      <point x="580" y="680" type="line"/>
+      <point x="580" y="710" type="line"/>
+      <point x="14" y="710" type="line"/>
+      <point x="14" y="680" type="line"/>
+      <point x="153" y="680" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>T</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>T</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

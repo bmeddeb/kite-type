@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omega" format="2">
+  <advance width="734"/>
+  <unicode hex="03A9"/>
+  <unicode hex="2126"/>
+  <anchor x="311" y="0" name="bottom"/>
+  <anchor x="113" y="710" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="-7" y="0" type="line"/>
+      <point x="261" y="0" type="line"/>
+      <point x="279" y="84" type="line"/>
+      <point x="201" y="85"/>
+      <point x="148" y="162"/>
+      <point x="148" y="275" type="curve" smooth="yes"/>
+      <point x="148" y="480"/>
+      <point x="280" y="642"/>
+      <point x="447" y="642" type="curve" smooth="yes"/>
+      <point x="565" y="642"/>
+      <point x="630" y="576"/>
+      <point x="630" y="456" type="curve" smooth="yes"/>
+      <point x="630" y="277"/>
+      <point x="501" y="86"/>
+      <point x="379" y="84" type="curve"/>
+      <point x="361" y="0" type="line"/>
+      <point x="630" y="0" type="line"/>
+      <point x="648" y="84" type="line"/>
+      <point x="516" y="84" type="line"/>
+      <point x="641" y="157"/>
+      <point x="721" y="308"/>
+      <point x="721" y="469" type="curve" smooth="yes"/>
+      <point x="721" y="630"/>
+      <point x="626" y="726"/>
+      <point x="465" y="726" type="curve" smooth="yes"/>
+      <point x="244" y="726"/>
+      <point x="59" y="522"/>
+      <point x="59" y="279" type="curve" smooth="yes"/>
+      <point x="59" y="196"/>
+      <point x="88" y="127"/>
+      <point x="143" y="84" type="curve"/>
+      <point x="11" y="84" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>

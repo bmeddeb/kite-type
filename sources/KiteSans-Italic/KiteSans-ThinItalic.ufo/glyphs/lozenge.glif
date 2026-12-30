@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lozenge" format="2">
+  <advance width="475"/>
+  <unicode hex="25CA"/>
+  <image fileName="../Images/lozenge-Regular.tif" xOffset="-46"/>
+  <outline>
+    <contour>
+      <point x="233" y="0" type="line"/>
+      <point x="268" y="0" type="line"/>
+      <point x="437" y="322" type="line"/>
+      <point x="268" y="644" type="line"/>
+      <point x="233" y="644" type="line"/>
+      <point x="403" y="322" type="line"/>
+    </contour>
+    <contour>
+      <point x="231" y="0" type="line"/>
+      <point x="266" y="0" type="line"/>
+      <point x="96" y="322" type="line"/>
+      <point x="266" y="644" type="line"/>
+      <point x="231" y="644" type="line"/>
+      <point x="62" y="322" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.backgroundImage.alpha</key>
+      <integer>50</integer>
+      <key>com.schriftgestaltung.backgroundImage.crop</key>
+      <array>
+        <real>0.0</real>
+        <real>0.0</real>
+        <real>0.0</real>
+        <real>0.0</real>
+      </array>
+      <key>com.schriftgestaltung.backgroundImage.locked</key>
+      <false/>
+      <key>public.markColor</key>
+      <string>0.67,0.95,0.38,1</string>
+    </dict>
+  </lib>
+</glyph>
