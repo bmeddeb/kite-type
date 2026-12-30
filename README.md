@@ -24,7 +24,15 @@ Everything else is Geist.
 Saving in Fontra changes `sources/`, and the fonts rebuild a few seconds later. `./build.sh`
 does the same by hand.
 
-Working on a remote machine? Forward both ports first, then use the same addresses:
+Working on a remote machine? On a network you trust, give the studio that machine's address and
+open it there. It has no password, so anyone who can reach it can edit the fonts:
+
+```bash
+./studio.sh 192.0.2.10
+```
+
+Browsers block copy and paste of shapes at an address like that. If you need it, or the network
+isn't trusted, run the studio as usual and forward both ports, then use the localhost addresses:
 
 ```bash
 ssh -L 8000:localhost:8000 -L 8001:localhost:8001 your-server
